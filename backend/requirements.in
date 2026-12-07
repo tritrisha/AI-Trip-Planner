@@ -1,0 +1,11 @@
+fastapi
+pydantic
+uvicorn
+pytest
+httpx
+sqlalchemy>=2,<3
+alembic>=1,<2
+psycopg[binary]>=3,<4
+argon2-cffi>=25,<26
+fastembed>=0.7,<1
+python-dotenv>=1,<2

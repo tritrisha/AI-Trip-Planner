@@ -1,0 +1,38 @@
+{
+  "keyword": {
+    "queries": 51,
+    "precision@5": 0.1961,
+    "recall@5": 0.9804,
+    "mrr@5": 0.9804,
+    "ndcg@5": 0.9804,
+    "median_ms": 2.3,
+    "p95_ms": 3.1
+  },
+  "dense": {
+    "queries": 51,
+    "precision@5": 0.1804,
+    "recall@5": 0.902,
+    "mrr@5": 0.7343,
+    "ndcg@5": 0.7764,
+    "median_ms": 30.6,
+    "p95_ms": 44.2
+  },
+  "hybrid": {
+    "queries": 51,
+    "precision@5": 0.1961,
+    "recall@5": 0.9804,
+    "mrr@5": 0.9346,
+    "ndcg@5": 0.9463,
+    "median_ms": 30.5,
+    "p95_ms": 52.7
+  },
+  "hybrid_personalized": {
+    "queries": 51,
+    "precision@5": 0.1882,
+    "recall@5": 0.9412,
+    "mrr@5": 0.7948,
+    "ndcg@5": 0.8313,
+    "median_ms": 31.0,
+    "p95_ms": 45.3
+  }
+}

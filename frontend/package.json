@@ -1,0 +1,16 @@
+{
+  "name": "tripwise-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "next": "^16.5.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}

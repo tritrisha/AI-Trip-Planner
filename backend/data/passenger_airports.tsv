@@ -1,0 +1,3246 @@
+iata	country_code	municipality	latitude	longitude	type
+WKK	US	Aleknagik	59.2826	-158.618	medium_airport
+BBQ	AG	Codrington	17.62119	-61.79835	medium_airport
+HIR	SB	Honiara	-9.428	160.05499	large_airport
+MUA	SB	Munda	-8.32797	157.263	medium_airport
+INU	NR	Yaren	-0.54789	166.91952	medium_airport
+WSI	AU	Sydney	-33.88346	150.71298	large_airport
+AXF	CN	Bayanhot	38.74832	105.58416	medium_airport
+VMU	PG	Baimuru	-7.49695	144.82176	medium_airport
+BUA	PG	Buka Island	-5.4223	154.6727	medium_airport
+OPU	PG	Balimo	-8.05	142.933	medium_airport
+CMU	PG	Kundiawa	-6.02429	144.97099	medium_airport
+DAU	PG	Daru	-9.08676	143.20799	medium_airport
+GKA	PG	Goronka	-6.08169	145.392	medium_airport
+GUR	PG	Gurney	-10.3115	150.334	medium_airport
+PNP	PG	Popondetta	-8.80454	148.30901	medium_airport
+HKN	PG	Kimbe	-5.46385	150.40733	medium_airport
+KMA	PG	Kerema	-7.96361	145.771	medium_airport
+KVG	PG	Kavieng	-2.5794	150.808	medium_airport
+MAG	PG	Madang	-5.20708	145.789	medium_airport
+HGU	PG	Mount Hagen	-5.82821	144.29941	medium_airport
+MDU	PG	Mendi	-6.14774	143.657	medium_airport
+MAS	PG	Manus Island	-2.06189	147.424	medium_airport
+LAE	PG	Lae	-6.56799	146.72654	large_airport
+POM	PG	Port Moresby	-9.44338	147.22	large_airport
+RAB	PG	Kokopo	-4.34046	152.38001	medium_airport
+VAI	PG	Vanimo	-2.6926	141.3028	medium_airport
+WBM	PG	Wapenamanda	-5.63529	143.89223	medium_airport
+WWK	PG	Wewak	-3.58383	143.66901	medium_airport
+JEG	GL	Aasiaat	68.7218	-52.7847	medium_airport
+CNP	GL	Neerlerit Inaat	70.7431	-22.6505	medium_airport
+GOH	GL	Nuuk	64.19107	-51.67914	large_airport
+JAV	GL	Ilulissat	69.24564	-51.05224	large_airport
+KUS	GL	Kulusuk	65.5736	-37.1236	medium_airport
+NAQ	GL	Qaanaaq	77.4886	-69.3887	medium_airport
+SFJ	GL	Kangerlussuaq	67.01045	-50.71529	medium_airport
+JHS	GL	Sisimiut	66.9513	-53.7293	medium_airport
+AEY	IS	Akureyri	65.65657	-18.07202	large_airport
+EGS	IS	Egilsstaðir	65.2833	-14.4014	medium_airport
+GRY	IS	Grímsey/Sandvík	66.5458	-18.0173	medium_airport
+HFN	IS	Höfn	64.2956	-15.2272	medium_airport
+IFJ	IS	Ísafjörður	66.0581	-23.1353	medium_airport
+KEF	IS	Reykjavík	63.985	-22.6056	large_airport
+RKV	IS	Reykjavík	64.12873	-21.93759	medium_airport
+VPN	IS	Vopnafjörður	65.7206	-14.8506	medium_airport
+PRN	XK	Prishtina	42.5728	21.0358	large_airport
+VDC	BR	Vitória da Conquista	-14.90789	-40.9148	medium_airport
+CUK	BZ	Caye Caulker	17.73502	-88.03286	medium_airport
+CYC	BZ	Caye Chapel	17.68379	-88.04498	medium_airport
+CZH	BZ	Corozal	18.3822	-88.4119	medium_airport
+DGA	BZ	Dangriga	16.98251	-88.23099	medium_airport
+SPR	BZ	San Pedro	17.9139	-87.9711	medium_airport
+TZA	BZ	Belize City	17.51724	-88.19577	medium_airport
+YAA	CA	Anahim Lake	52.4515	-125.30378	medium_airport
+XQU	CA	Qualicum Beach	49.33746	-124.39309	medium_airport
+ZEL	CA	Bella Bella	52.185	-128.15699	medium_airport
+BZX	CN	Bazhong	31.73842	106.64487	medium_airport
+HSC	CN	Shaoguan	24.9786	113.421	medium_airport
+JGS	CN	Ji'an	26.8569	114.737	medium_airport
+JNH	CN	Xiuzhou, Hangzhou	30.69806	120.66306	medium_airport
+DDR	CN	Xigazê (Dingri)	28.60457	86.798	medium_airport
+HQL	CN	Tashikuergan	37.66133	75.28888	medium_airport
+LSG	CN	Leshan (Wutongqiao)	29.43863	103.74922	medium_airport
+HET	CN	Hohhot	40.47972	111.57306	large_airport
+ZAT	CN	Zhaotong	27.20584	103.69151	medium_airport
+BFY	CN	Bengbu	33.16629	117.05834	medium_airport
+YAG	CA	Fort Frances	48.65575	-93.44349	medium_airport
+YAM	CA	Sault Ste Marie	46.48322	-84.50847	medium_airport
+XKS	CA	Kasabonika	53.5247	-88.6428	medium_airport
+YAY	CA	St. Anthony	51.39191	-56.08321	medium_airport
+YAZ	CA	Tofino	49.07983	-125.77558	medium_airport
+YBC	CA	Baie-Comeau	49.1325	-68.2044	medium_airport
+QBC	CA	Bella Coola	52.3875	-126.596	medium_airport
+YBY	CA	Bonnyville	54.3042	-110.744	medium_airport
+YBG	CA	Saguenay	48.33012	-70.99201	medium_airport
+YBK	CA	Baker Lake	64.2989	-96.0778	medium_airport
+YBL	CA	Campbell River	49.9508	-125.271	medium_airport
+YBR	CA	Brandon	49.91	-99.9519	medium_airport
+YBX	CA	Blanc-Sablon	51.4436	-57.1853	medium_airport
+YCB	CA	Cambridge Bay	69.1081	-105.138	medium_airport
+YCD	CA	Nanaimo	49.05497	-123.86986	medium_airport
+YCG	CA	Castlegar	49.2964	-117.632	medium_airport
+YDA	CA	Dawson City	64.0431	-139.12801	medium_airport
+YDF	CA	Deer Lake	49.20816	-57.39615	medium_airport
+YDN	CA	Dauphin	51.1008	-100.052	medium_airport
+YEG	CA	Edmonton	53.3097	-113.58	large_airport
+YEV	CA	Inuvik	68.3042	-133.483	medium_airport
+YFB	CA	Iqaluit	63.7564	-68.5558	medium_airport
+YFC	CA	Fredericton	45.8687	-66.52989	medium_airport
+YFS	CA	Fort Simpson	61.7602	-121.237	medium_airport
+YGL	CA	La Grande Rivière	53.6253	-77.7042	medium_airport
+YGP	CA	Gaspé	48.77492	-64.48189	medium_airport
+YGR	CA	Les Îles-de-la-Madeleine	47.42524	-61.77861	medium_airport
+YGV	CA	Havre-Saint-Pierre	50.2819	-63.6114	medium_airport
+YGW	CA	Kuujjuarapik	55.2819	-77.7653	medium_airport
+YHM	CA	Hamilton	43.17131	-79.92942	large_airport
+YHU	CA	Montréal	45.5175	-73.4169	medium_airport
+YHY	CA	Hay River	60.8397	-115.783	medium_airport
+YHZ	CA	Halifax	44.8808	-63.5086	large_airport
+YIF	CA	St-Augustin	51.2117	-58.6583	medium_airport
+YIV	CA	Island Lake	53.8572	-94.6536	medium_airport
+YKA	CA	Kamloops	50.70304	-120.44864	medium_airport
+YKF	CA	Breslau	43.4608	-80.3786	medium_airport
+YKL	CA	Schefferville	54.8053	-66.8053	medium_airport
+YLL	CA	Lloydminster	53.3092	-110.073	medium_airport
+YLK	CA	Barrie	44.48506	-79.55466	medium_airport
+YLW	CA	Kelowna	49.9561	-119.378	large_airport
+YMM	CA	Fort McMurray	56.6533	-111.222	medium_airport
+YMO	CA	Moosonee	51.2911	-80.6078	medium_airport
+YMT	CA	Chibougamau	49.7719	-74.5281	medium_airport
+YMX	CA	Montréal	45.6795	-74.0387	medium_airport
+YNA	CA	Natashquan	50.19011	-61.78898	medium_airport
+YND	CA	Gatineau	45.5217	-75.5636	medium_airport
+YNL	CA	Points North Landing	58.2767	-104.082	medium_airport
+YOJ	CA	High Level	58.6214	-117.165	medium_airport
+YOW	CA	Ottawa	45.3225	-75.6692	large_airport
+YPA	CA	Prince Albert	53.2142	-105.673	medium_airport
+YPE	CA	Peace River	56.2269	-117.447	medium_airport
+YPL	CA	Pickle Lake	51.4464	-90.2142	medium_airport
+YPN	CA	Port-Menier	49.8364	-64.2886	medium_airport
+YPQ	CA	Peterborough	44.23225	-78.36205	medium_airport
+YPR	CA	Prince Rupert	54.2861	-130.44501	medium_airport
+YPW	CA	Powell River	49.8342	-124.5	medium_airport
+YPX	CA	Puvirnituq	60.0506	-77.2869	medium_airport
+YPY	CA	Fort Chipewyan	58.7672	-111.117	medium_airport
+YPZ	CA	Burns Lake	54.3764	-125.951	medium_airport
+YQA	CA	Gravenhurst	44.97538	-79.30655	medium_airport
+YQB	CA	Quebec	46.7911	-71.3933	large_airport
+YQD	CA	The Pas	53.9714	-101.091	medium_airport
+YQG	CA	Windsor	42.2756	-82.9556	large_airport
+YQH	CA	Watson Lake	60.11684	-128.82199	medium_airport
+YQK	CA	Kenora	49.7883	-94.3631	medium_airport
+YQL	CA	Lethbridge	49.6303	-112.8	medium_airport
+YQM	CA	Moncton	46.11319	-64.67719	medium_airport
+YQN	CA	Nakina	50.1828	-86.6964	medium_airport
+YQQ	CA	Comox	49.7108	-124.887	medium_airport
+YQR	CA	Regina	50.43194	-104.66091	medium_airport
+YQT	CA	Thunder Bay	48.3719	-89.3239	medium_airport
+YQU	CA	Grande Prairie	55.1797	-118.885	medium_airport
+YQX	CA	Gander	48.93626	-54.56772	medium_airport
+YQY	CA	Sydney	46.16107	-60.04976	medium_airport
+YQZ	CA	Quesnel	53.0261	-122.51	medium_airport
+YRB	CA	Resolute Bay	74.7169	-94.9694	medium_airport
+YRJ	CA	Roberval	48.51967	-72.26574	medium_airport
+YRL	CA	Red Lake	51.0669	-93.7931	medium_airport
+YRO	CA	Ottawa	45.4605	-75.644	medium_airport
+YRT	CA	Rankin Inlet	62.8114	-92.1158	medium_airport
+YSB	CA	Sudbury	46.625	-80.7989	medium_airport
+YSF	CA	Stony Rapids	59.2503	-105.841	medium_airport
+YSJ	CA	Saint John	45.3161	-65.8903	medium_airport
+YSM	CA	Fort Smith	60.0203	-111.962	medium_airport
+YCM	CA	Niagara-on-the-Lake	43.1916	-79.17169	medium_airport
+YTH	CA	Thompson	55.8011	-97.8642	medium_airport
+YTS	CA	Timmins	48.5697	-81.3767	medium_airport
+YTZ	CA	Toronto	43.62785	-79.39553	medium_airport
+YUL	CA	Montréal	45.46784	-73.74229	large_airport
+YUX	CA	Sanirajak	68.7761	-81.2425	medium_airport
+YUY	CA	Rouyn-Noranda	48.2061	-78.8356	medium_airport
+YVB	CA	Bonaventure	48.0711	-65.4603	medium_airport
+YVC	CA	La Ronge	55.1514	-105.262	medium_airport
+YVO	CA	Val-d'Or	48.0533	-77.7828	medium_airport
+YVP	CA	Kuujjuaq	58.0961	-68.4269	medium_airport
+YVQ	CA	Norman Wells	65.2816	-126.798	medium_airport
+YVR	CA	Vancouver	49.1939	-123.184	large_airport
+YVV	CA	Wiarton	44.7458	-81.1072	medium_airport
+YWG	CA	Winnipeg	49.91	-97.2399	large_airport
+YWK	CA	Wabush	52.9219	-66.8644	medium_airport
+YWL	CA	Williams Lake	52.1831	-122.054	medium_airport
+YXC	CA	Cranbrook	49.6108	-115.782	medium_airport
+YXE	CA	Saskatoon	52.17072	-106.70079	large_airport
+YXH	CA	Medicine Hat	50.0189	-110.721	medium_airport
+YXJ	CA	Fort Saint John	56.2381	-120.74	medium_airport
+YXL	CA	Sioux Lookout	50.1139	-91.9053	medium_airport
+YXS	CA	Prince George	53.88431	-122.66655	medium_airport
+YXT	CA	Terrace	54.4685	-128.57601	medium_airport
+YXU	CA	London	43.03285	-81.149	medium_airport
+YXX	CA	Abbotsford	49.0253	-122.361	medium_airport
+YXY	CA	Whitehorse	60.70853	-135.06571	medium_airport
+YYB	CA	North Bay	46.3636	-79.4228	medium_airport
+YYC	CA	Calgary	51.11882	-114.00993	large_airport
+YYD	CA	Smithers	54.8247	-127.183	medium_airport
+YYE	CA	Fort Nelson	58.8364	-122.597	medium_airport
+YYF	CA	Penticton	49.4631	-119.602	medium_airport
+YYG	CA	Charlottetown	46.28891	-63.12517	medium_airport
+YYJ	CA	Victoria	48.6472	-123.42779	large_airport
+YYL	CA	Lynn Lake	56.8639	-101.076	medium_airport
+YYQ	CA	Churchill	58.7392	-94.065	medium_airport
+YYR	CA	Goose Bay	53.3192	-60.4258	medium_airport
+YYT	CA	St. John's	47.6186	-52.7519	large_airport
+YYY	CA	Mont-Joli	48.6086	-68.2081	medium_airport
+YYZ	CA	Toronto	43.67594	-79.62942	large_airport
+YZF	CA	Yellowknife	62.4628	-114.44	medium_airport
+YZP	CA	Sandspit	53.2543	-131.814	medium_airport
+YZS	CA	Coral Harbour	64.1933	-83.3594	medium_airport
+YZT	CA	Port Hardy	50.6806	-127.367	medium_airport
+YZU	CA	Whitecourt	54.1439	-115.787	medium_airport
+YZV	CA	Sept-Îles	50.2233	-66.2656	medium_airport
+ZBF	CA	South Tetagouche	47.6297	-65.7389	medium_airport
+ZMT	CA	Masset	54.0275	-132.125	medium_airport
+ZSJ	CA	Sandy Lake	53.0642	-93.3444	medium_airport
+BJA	DZ	Béjaïa	36.71255	5.06991	large_airport
+ALG	DZ	Algiers	36.69389	3.21453	large_airport
+DJG	DZ	Djanet	24.28545	9.46365	large_airport
+VVZ	DZ	Illizi	26.7235	8.62265	medium_airport
+QSF	DZ	Sétif	36.17849	5.32991	medium_airport
+TMR	DZ	Tamanrasset	22.81099	5.45083	large_airport
+GJL	DZ	Tahir	36.79413	5.87365	large_airport
+MZW	DZ	Mecheria	33.5359	-0.24235	medium_airport
+AAE	DZ	Annaba	36.82678	7.81334	large_airport
+CZL	DZ	Constantine	36.276	6.62039	large_airport
+TEE	DZ	Tébessi	35.4316	8.12072	medium_airport
+BLJ	DZ	Batna	35.7521	6.30859	large_airport
+TIN	DZ	Tindouf	27.7004	-8.1671	medium_airport
+CFK	DZ	Chlef	36.21661	1.34111	large_airport
+TLM	DZ	Zenata	35.01273	-1.45712	large_airport
+ORN	DZ	Es-Sénia	35.62065	-0.62249	large_airport
+CBH	DZ	Béchar	31.6457	-2.26986	medium_airport
+BMW	DZ	Bordj Badji Mokhtar	21.3778	0.92698	medium_airport
+AZR	DZ	Adrar	27.8376	-0.18641	medium_airport
+BSK	DZ	Biskra	34.79318	5.7389	large_airport
+ELG	DZ	El Menia	30.58073	2.86159	medium_airport
+GHA	DZ	El Atteuf	32.3841	3.79411	medium_airport
+HME	DZ	Hassi Messaoud	31.673	6.14044	medium_airport
+INZ	DZ	In Salah	27.251	2.51202	medium_airport
+TGR	DZ	Touggourt	33.0678	6.08867	medium_airport
+LOO	DZ	Laghouat	33.7644	2.92834	medium_airport
+ELU	DZ	Guemar	33.5114	6.77679	medium_airport
+TMX	DZ	Timimoun	29.2371	0.27603	medium_airport
+OGX	DZ	Ouargla	31.9172	5.41278	medium_airport
+IAM	DZ	In Aménas	28.0515	9.64291	medium_airport
+COO	BJ	Cotonou	6.35723	2.38435	large_airport
+OUA	BF	Ouagadougou	12.3532	-1.51242	large_airport
+BOY	BF	Bobo Dioulasso	11.1601	-4.33097	large_airport
+ACC	GH	Accra	5.60519	-0.16679	large_airport
+TML	GH	Tamale	9.55391	-0.86606	large_airport
+KMS	GH	Kumasi	6.71456	-1.59082	large_airport
+NYI	GH	Sunyani	7.36183	-2.32876	medium_airport
+TKD	GH	Sekondi-Takoradi	4.89606	-1.77476	medium_airport
+ABJ	CI	Abidjan	5.26139	-3.92629	large_airport
+BYK	CI	Bouaké	7.7388	-5.07367	medium_airport
+HGO	CI	Korhogo	9.38718	-5.55666	medium_airport
+SPY	CI		4.74672	-6.66082	medium_airport
+DKA	NG	Katsina	13.0078	7.66045	medium_airport
+ABV	NG	Abuja	9.00679	7.26317	large_airport
+QUO	NG	Uyo	4.8725	8.093	medium_airport
+AKR	NG	Akure	7.24674	5.30101	medium_airport
+ABB	NG	Asaba	6.20417	6.66528	large_airport
+BCU	NG	Bauchi	10.48283	9.744	large_airport
+BNI	NG	Benin	6.31698	5.5995	medium_airport
+CBQ	NG	Calabar	4.97602	8.3472	medium_airport
+ENU	NG	Enegu	6.47372	7.56046	large_airport
+GMO	NG	Gombe	10.29889	10.9	medium_airport
+IBA	NG	Ibadan	7.36246	3.97833	medium_airport
+ILR	NG	Ilorin/Ogbomosho	8.44021	4.49392	large_airport
+QOW	NG	Owerri	5.42706	7.20603	medium_airport
+JOS	NG	Jos	9.63983	8.86905	medium_airport
+KAD	NG	Kaduna	10.696	7.32011	large_airport
+KAN	NG	Kano	12.04561	8.52357	large_airport
+MIU	NG	Maiduguri	11.85416	13.0807	large_airport
+MDI	NG	Makurdi	7.70388	8.61394	medium_airport
+LOS	NG	Lagos	6.57737	3.32116	large_airport
+PHC	NG	Port Harcourt	5.01549	6.94959	large_airport
+SKO	NG	Sokoto	12.91573	5.20755	large_airport
+QRW	NG	Okpe	5.59821	5.8187	medium_airport
+YOL	NG	Yola	9.25755	12.4304	medium_airport
+NIM	NE	Niamey	13.4815	2.18361	large_airport
+ZND	NE	Zinder	13.779	8.98376	medium_airport
+TBJ	TN	Tabarka	36.98	8.87694	medium_airport
+MIR	TN	Monastir	35.7581	10.7547	medium_airport
+NBE	TN	Enfidha	36.07583	10.43861	medium_airport
+TUN	TN	Tunis	36.851	10.2272	large_airport
+DJE	TN	Mellita	33.87372	10.7773	large_airport
+SFA	TN	Sfax	34.718	10.691	medium_airport
+TOE	TN	Tozeur	33.9397	8.11056	medium_airport
+LFW	TG	Lomé	6.16561	1.25451	large_airport
+ANR	BE	Antwerp	51.19067	4.46315	medium_airport
+BRU	BE	Zaventem	50.9014	4.48444	large_airport
+CRL	BE	Charleroi	50.46196	4.45956	large_airport
+LGG	BE	Grâce-Hollogne	50.63857	5.4439	medium_airport
+OST	BE	Oostende	51.1998	2.87467	large_airport
+HDF	DE	Zirchow	53.8787	14.1523	medium_airport
+BER	DE	Berlin	52.36174	13.50234	large_airport
+DRS	DE	Dresden	51.13412	13.76783	large_airport
+ERF	DE	Erfurt	50.97828	10.96071	large_airport
+FRA	DE	Frankfurt am Main	50.02671	8.55835	large_airport
+FMO	DE	Greven	52.13382	7.68848	large_airport
+HAM	DE	Hamburg	53.6304	9.98823	large_airport
+CGN	DE	Köln (Cologne)	50.8659	7.14274	large_airport
+DUS	DE	Düsseldorf	51.2895	6.76678	large_airport
+MUC	DE	Munich	48.3538	11.7861	large_airport
+NUE	DE	Nuremberg	49.4987	11.07806	large_airport
+LEJ	DE	Schkeuditz	51.42066	12.2327	large_airport
+SCN	DE	Saarbrücken	49.21455	7.10973	medium_airport
+STR	DE	Stuttgart	48.6899	9.22196	large_airport
+HAJ	DE	Hannover	52.4611	9.68508	large_airport
+BRE	DE	Bremen	53.04679	8.78932	large_airport
+HHN	DE	Frankfurt am Main (Lautzenhausen)	49.94635	7.26173	large_airport
+MHG	DE	Mannheim	49.47306	8.51417	medium_airport
+LBC	DE	Lübeck	53.8054	10.7192	medium_airport
+FMM	DE	Memmingen	47.98809	10.23825	large_airport
+PAD	DE	Büren	51.61253	8.61746	large_airport
+NRN	DE	Weeze	51.60136	6.14123	large_airport
+DTM	DE	Dortmund	51.5183	7.61224	large_airport
+FDH	DE	Friedrichshafen	47.6713	9.51149	large_airport
+FKB	DE	Rheinmünster	48.7794	8.0805	large_airport
+KSF	DE	Calden	51.41839	9.39164	large_airport
+GWT	DE	Sylt	54.9132	8.34047	medium_airport
+KDL	EE	Kärdla	58.9908	22.8307	medium_airport
+URE	EE	Kuressaare	58.2299	22.5095	medium_airport
+EPU	EE	Pärnu	58.419	24.4728	medium_airport
+TLL	EE	Tallinn	59.41325	24.83264	large_airport
+TAY	EE	Tartu	58.30744	26.68647	medium_airport
+ENF	FI	Enontekio	68.3626	23.4243	medium_airport
+HEL	FI	Helsinki (Vantaa)	60.31836	24.96334	large_airport
+IVL	FI	Ivalo	68.6073	27.4053	large_airport
+JOE	FI	Joensuu	62.65881	29.6194	medium_airport
+JYV	FI	Jyväskylän Maalaiskunta	62.3995	25.6783	medium_airport
+KEM	FI	Kemi / Tornio	65.7787	24.5821	medium_airport
+KAJ	FI	Kajaani	64.2855	27.6924	medium_airport
+KOK	FI	Kokkola / Kruunupyy	63.7212	23.1431	medium_airport
+KAO	FI	Kuusamo	65.9876	29.2394	medium_airport
+KTT	FI	Kittilä	67.701	24.8468	large_airport
+KUO	FI	Kuopio / Siilinjärvi	63.0071	27.7978	large_airport
+LPP	FI	Lappeenranta	61.0446	28.14474	large_airport
+MHQ	FI	Mariehamn	60.1222	19.8982	medium_airport
+OUL	FI	Oulu / Oulunsalo	64.9301	25.3546	large_airport
+POR	FI	Pori	61.4617	21.8	medium_airport
+RVN	FI	Rovaniemi	66.56333	25.82975	large_airport
+SVL	FI	Savonlinna	61.9431	28.9451	medium_airport
+TMP	FI	Tampere / Pirkkala	61.4141	23.6044	large_airport
+TKU	FI	Turku	60.5141	22.2628	large_airport
+VAA	FI	Vaasa	63.05023	21.76254	large_airport
+BFS	GB	Belfast	54.6575	-6.21583	large_airport
+BHD	GB	Belfast	54.6181	-5.8725	medium_airport
+LDY	GB	Derry, Derry and Strabane	55.0428	-7.16111	medium_airport
+BHX	GB	Birmingham, West Midlands	52.4539	-1.74803	large_airport
+MAN	GB	Manchester, Greater Manchester	53.34938	-2.27952	large_airport
+CAL	GB	Campbeltown	55.4372	-5.68639	medium_airport
+EOI	GB	Eday	59.1906	-2.77222	medium_airport
+CWL	GB	Cardiff	51.3967	-3.34333	large_airport
+BRS	GB	Bristol	51.38233	-2.71645	large_airport
+LPL	GB	Liverpool	53.33486	-2.84964	large_airport
+LTN	GB	Luton, Luton	51.8747	-0.36833	large_airport
+BOH	GB	Bournemouth	50.78048	-1.83958	medium_airport
+SOU	GB	Southampton	50.9503	-1.3568	medium_airport
+NQY	GB	Newquay, Cornwall	50.4406	-4.99541	medium_airport
+ACI	GG	Saint Anne	49.7061	-2.21472	medium_airport
+GCI	GG	Saint Peter Port	49.435	-2.60197	medium_airport
+JER	JE	St. Peter	49.2079	-2.19551	medium_airport
+LGW	GB	London	51.14874	-0.18574	large_airport
+LCY	GB	London	51.5053	0.05528	medium_airport
+LHR	GB	London	51.47075	-0.45991	large_airport
+SEN	GB	Southend-on-Sea, Essex	51.57056	0.69363	medium_airport
+HUY	GB	Grimsby, Lincolnshire	53.57615	-0.34954	medium_airport
+LBA	GB	Leeds, West Yorkshire	53.8659	-1.66057	large_airport
+IOM	IM	Castletown, Rushen	54.08308	-4.62387	large_airport
+NCL	GB	Newcastle upon Tyne, Tyne and Wear	55.03796	-1.68958	large_airport
+MME	GB	Darlington, Durham	54.5092	-1.42941	medium_airport
+EMA	GB	Nottingham, Leicestershire	52.8311	-1.32806	large_airport
+KOI	GB	Kirkwall, Orkney Islands	58.9579	-2.90508	medium_airport
+LSI	GB	Lerwick, Shetland	59.8789	-1.29556	medium_airport
+WIC	GB	Wick	58.4589	-3.09306	medium_airport
+ABZ	GB	Aberdeen	57.2019	-2.19778	large_airport
+INV	GB	Inverness, Highland	57.5425	-4.0475	medium_airport
+GLA	GB	Glasgow	55.8719	-4.43306	large_airport
+EDI	GB	Ingliston, Edinburgh	55.95014	-3.37229	large_airport
+ILY	GB	Isle of Islay, Argyll and Bute	55.68271	-6.25753	medium_airport
+PIK	GB	Prestwick, South Ayrshire	55.5015	-4.57718	large_airport
+BEB	GB	Balivanich, Eilean Siar	57.4811	-7.36278	medium_airport
+DND	GB	Dundee	56.4525	-3.02583	medium_airport
+SYY	GB	Stornoway, Western Isles	58.2156	-6.33111	medium_airport
+BRR	GB	Eoligarry, Eilean Siar	57.0228	-7.44306	medium_airport
+TRE	GB	Balemartine, Argyll and Bute	56.4992	-6.86917	medium_airport
+NWI	GB	Norwich, Norfolk	52.6758	1.28278	medium_airport
+STN	GB	London, Essex	51.885	0.235	large_airport
+EXT	GB	Exeter, Devon	50.73426	-3.41398	medium_airport
+MPN	FK	Mount Pleasant	-51.82264	-58.44578	medium_airport
+AMS	NL	Amsterdam	52.3086	4.76389	large_airport
+MST	NL	Maastricht	50.91109	5.7694	large_airport
+EIN	NL	Eindhoven	51.4501	5.37453	large_airport
+GRQ	NL	Groningen	53.11911	6.57765	large_airport
+RTM	NL	Rotterdam	51.9569	4.43722	large_airport
+ORK	IE	Cork	51.8413	-8.49111	large_airport
+CFN	IE	Donegal	55.0442	-8.341	medium_airport
+DUB	IE	Dublin	53.42871	-6.26212	large_airport
+NOC	IE	Charlestown	53.91044	-8.817	large_airport
+KIR	IE	Farranfore	52.1809	-9.52378	medium_airport
+SNN	IE	Shannon	52.702	-8.92482	large_airport
+AAR	DK	Aarhus	56.30333	10.61829	large_airport
+BLL	DK	Billund	55.74034	9.15702	large_airport
+CPH	DK	Copenhagen	55.6179	12.656	large_airport
+EBJ	DK	Esbjerg	55.5259	8.5534	medium_airport
+KRP	DK	Karup	56.29714	9.10431	medium_airport
+ODE	DK	Odense	55.47531	10.32721	large_airport
+RKE	DK	Roskilde	55.5856	12.1314	medium_airport
+RNN	DK	Rønne	55.0633	14.7596	medium_airport
+SGD	DK	Sønderborg	54.9644	9.79173	medium_airport
+FAE	FO	Vágar	62.06326	-7.27578	large_airport
+AAL	DK	Aalborg	57.09476	9.84993	large_airport
+LUX	LU	Luxembourg	49.62685	6.21213	large_airport
+AES	NO	Ålesund	62.56044	6.11085	large_airport
+ANX	NO	Andenes	69.29519	16.13938	medium_airport
+ALF	NO	Alta	69.9761	23.3717	medium_airport
+BNN	NO	Brønnøy	65.4611	12.2175	medium_airport
+BOO	NO	Bodø	67.2692	14.3653	large_airport
+BGO	NO	Bergen	60.2934	5.21814	large_airport
+BJF	NO	Båtsfjord	70.60025	29.69261	medium_airport
+BVG	NO	Berlevåg	70.87152	29.0341	medium_airport
+KRS	NO	Kristiansand(Kjevik)	58.2042	8.08537	large_airport
+BDU	NO	Målselv	69.0558	18.5404	medium_airport
+EVE	NO	Evenes	68.4913	16.6781	large_airport
+FRO	NO	Florø	61.5836	5.02472	medium_airport
+OSL	NO	Oslo (Gardermoen)	60.1939	11.1004	large_airport
+HAU	NO	Karmøy	59.3453	5.20836	medium_airport
+HFT	NO	Hammerfest	70.6797	23.6686	medium_airport
+HVG	NO	Honningsvåg	71.0097	25.9836	medium_airport
+KSU	NO	Kvernberget	63.1118	7.82452	medium_airport
+KKN	NO	Kirkenes	69.7258	29.8913	medium_airport
+LKN	NO	Leknes	68.1525	13.6094	medium_airport
+MEH	NO	Mehamn	71.0297	27.8267	medium_airport
+MOL	NO	Årø	62.7447	7.2625	medium_airport
+MJF	NO	Mosjøen	65.784	13.2149	medium_airport
+LKL	NO	Lakselv	70.0688	24.9735	medium_airport
+OLA	NO	Ørland	63.6989	9.604	medium_airport
+HOV	NO	Ørsta	62.18	6.0741	medium_airport
+MQN	NO	Mo i Rana	66.3639	14.3014	medium_airport
+RVK	NO	Rørvik	64.8383	11.1461	medium_airport
+RRS	NO	Røros	62.5784	11.3423	medium_airport
+LYR	NO	Longyearbyen	78.2461	15.4656	medium_airport
+SVJ	NO	Svolvær	68.2433	14.6692	medium_airport
+SKN	NO	Hadsel	68.57883	15.03342	medium_airport
+SRP	NO	Leirvik	59.7919	5.34085	medium_airport
+SOJ	NO	Sørkjosen	69.7868	20.9594	medium_airport
+VAW	NO	Vardø	70.3554	31.0449	medium_airport
+SSJ	NO	Alstahaug	65.9568	12.4689	medium_airport
+TOS	NO	Tromsø	69.6833	18.9189	large_airport
+TRF	NO	Sandefjord(Torp)	59.1867	10.2586	large_airport
+TRD	NO	Trondheim	63.4578	10.924	large_airport
+VDS	NO	Vadsø	70.0653	29.8447	medium_airport
+SVG	NO	Stavanger	58.8767	5.63778	large_airport
+BZG	PL	Bydgoszcz	53.0968	17.9777	medium_airport
+GDN	PL	Gdańsk	54.3776	18.4662	large_airport
+KRK	PL	Balice	50.0777	19.7848	large_airport
+KTW	PL	Katowice	50.47601	19.0807	large_airport
+LUZ	PL	Lublin	51.24016	22.71346	large_airport
+LCJ	PL	Łódź	51.7219	19.3981	large_airport
+WMI	PL	Nowy Dwór Mazowiecki	52.4511	20.6518	large_airport
+POZ	PL	Poznań	52.4216	16.82336	large_airport
+RDO	PL	Radom	51.38937	21.21474	medium_airport
+RZE	PL	Jasionka	50.10979	22.02416	large_airport
+SZZ	PL	Szczecin(Glewice)	53.5847	14.9022	large_airport
+SZY	PL	Szymany	53.4819	20.9377	medium_airport
+WAW	PL	Warsaw	52.1657	20.9671	large_airport
+WRO	PL	Wrocław	51.10372	16.8821	large_airport
+IEG	PL	Nowe Kramsko	52.1385	15.7986	medium_airport
+RNB	SE	Ronneby	56.2667	15.265	medium_airport
+GOT	SE	Göteborg	57.6628	12.2798	large_airport
+JKG	SE	Jönköping	57.7576	14.0687	medium_airport
+THN	SE	Trollhättan	58.3181	12.345	medium_airport
+MXX	SE	Mora	60.9579	14.5114	medium_airport
+NYO	SE	Nyköping	58.78966	16.91148	large_airport
+SCR	SE	Malung-Sälen	61.16508	12.83352	large_airport
+KLR	SE	Kalmar	56.6855	16.2876	medium_airport
+MMX	SE	Malmö	55.53556	13.37633	large_airport
+HAD	SE	Halmstad	56.6911	12.8202	medium_airport
+VXO	SE	Växjö	56.9291	14.728	medium_airport
+GEV	SE	Gällivare	67.1324	20.8146	medium_airport
+KRF	SE	Nyland	63.0486	17.7689	medium_airport
+LYC	SE	Lycksele	64.5483	18.7162	medium_airport
+SDL	SE	Sundsvall/ Härnösand	62.5281	17.4439	medium_airport
+OER	SE	Örnsköldsvik	63.4083	18.99	medium_airport
+KRN	SE	Kiruna	67.822	20.3368	large_airport
+SFT	SE	Skellefteå	64.6248	21.0769	medium_airport
+UME	SE	Umeå	63.7918	20.2828	large_airport
+VHM	SE	Vilhelmina	64.5791	16.8336	medium_airport
+AJR	SE	Arvidsjaur	65.5903	19.2819	medium_airport
+OSD	SE	Östersund	63.19355	14.50417	medium_airport
+ORB	SE	Örebro	59.2237	15.038	medium_airport
+KSD	SE	Karlstad	59.4447	13.3374	medium_airport
+VST	SE	Stockholm / Västerås	59.5894	16.6336	large_airport
+LLA	SE	Luleå	65.5438	22.122	large_airport
+ARN	SE	Stockholm	59.64849	17.92883	large_airport
+BMA	SE	Stockholm	59.3544	17.9417	medium_airport
+BLE	SE	Borlange	60.422	15.5152	medium_airport
+LPI	SE	Linköping	58.40491	15.6845	large_airport
+NRK	SE	Norrköping	58.5863	16.2506	medium_airport
+TYF	SE	Torsby	60.1576	12.9913	medium_airport
+VBY	SE	Visby	57.6628	18.3462	large_airport
+AGH	SE	Ängelholm	56.2961	12.8471	medium_airport
+FCN	DE	Wurster Nordseeküste	53.76769	8.6592	medium_airport
+RLG	DE	Laage	53.9182	12.2783	medium_airport
+RIX	LV	Riga	56.92075	23.97071	large_airport
+KUN	LT	Kaunas	54.96397	24.08582	large_airport
+PLQ	LT	Palanga	55.9732	21.0939	large_airport
+VNO	LT	Vilnius	54.6341	25.2858	large_airport
+BFN	ZA	Bloemfontein	-29.0927	26.3024	large_airport
+CPT	ZA	Cape Town	-33.97403	18.60433	large_airport
+ELS	ZA	East London	-33.0356	27.8259	large_airport
+GRJ	ZA	George	-34.0056	22.3789	large_airport
+HDS	ZA	Hoedspruit	-24.36186	31.05292	medium_airport
+KIM	ZA	Kimberley	-28.8054	24.76487	large_airport
+MQP	ZA	Mbombela	-25.38333	31.10533	large_airport
+HLA	ZA	Johannesburg	-25.93896	27.92664	large_airport
+DUR	ZA	Durban	-29.61338	31.11794	large_airport
+MGH	ZA	Margate	-30.8574	30.343	medium_airport
+MBD	ZA	Mafeking	-25.7984	25.548	medium_airport
+MZQ	ZA	Mkuze	-27.6261	32.0443	medium_airport
+JNB	ZA	Johannesburg	-26.14008	28.2468	large_airport
+PLZ	ZA	Gqeberha (Port Elizabeth)	-33.98971	25.61735	large_airport
+PHW	ZA	Phalaborwa	-23.9372	31.1554	medium_airport
+PZB	ZA	Pietermaritzburg	-29.649	30.3987	medium_airport
+PTG	ZA	Polokwane	-23.84527	29.45862	large_airport
+RCB	ZA	Richards Bay	-28.741	32.0921	medium_airport
+SIS	ZA	Sishen	-27.6486	22.9993	medium_airport
+SZK	ZA	Skukuza	-24.96085	31.58859	medium_airport
+UTN	ZA	Upington	-28.40025	21.26359	medium_airport
+UTT	ZA	Mthatha	-31.54636	28.67336	medium_airport
+FRW	BW	Francistown	-21.15918	27.46883	large_airport
+BBK	BW	Kasane	-17.83165	25.16619	large_airport
+MUB	BW	Maun	-19.97049	23.43141	large_airport
+GBE	BW	Gaborone	-24.5552	25.9182	large_airport
+BZV	CG	Brazzaville	-4.2517	15.253	large_airport
+PNR	CG	Pointe Noire	-4.81603	11.8866	large_airport
+SHO	SZ	Mpaka	-26.35861	31.71694	large_airport
+BGF	CF	Bangui	4.39848	18.5188	large_airport
+BSG	GQ	Bata	1.90547	9.80568	large_airport
+GEM	GQ	Mengomeyén	1.67644	11.0249	medium_airport
+SSG	GQ	Malabo	3.75527	8.70872	large_airport
+ASI	SH	Cat Hill	-7.97018	-14.39274	medium_airport
+HLE	SH	Jamestown	-15.9589	-5.64607	medium_airport
+MRU	MU	Plaine Magnien	-20.4302	57.6836	large_airport
+RRG	MU	Port Mathurin	-19.75767	63.36103	medium_airport
+DLA	CM	Douala	4.00608	9.71948	large_airport
+MVR	CM	Maroua	10.4514	14.2574	medium_airport
+NGE	CM	N'Gaoundéré	7.35701	13.5592	medium_airport
+GOU	CM	Garoua	9.33479	13.37213	large_airport
+NSI	CM	Yaoundé	3.72256	11.5533	large_airport
+LVI	ZM	Livingstone	-17.82152	25.81964	large_airport
+LUN	ZM	Lusaka	-15.33083	28.45272	large_airport
+MFU	ZM	Mfuwe	-13.2589	31.9366	large_airport
+NLA	ZM	Ndola	-12.96513	28.51562	large_airport
+HAH	KM	Moroni	-11.5337	43.2719	medium_airport
+AJN	KM	Ouani	-12.13105	44.43004	medium_airport
+DZA	YT	Dzaoudzi	-12.80932	45.28182	large_airport
+RUN	RE	Sainte-Marie	-20.89009	55.51889	large_airport
+ZSE	RE	Saint-Pierre	-21.31936	55.42251	large_airport
+TNR	MG	Antananarivo	-18.7969	47.4788	large_airport
+SMS	MG	Vohilava	-17.0939	49.8158	medium_airport
+TMM	MG	Toamasina	-18.11354	49.39226	large_airport
+MOQ	MG	Morondava	-20.2847	44.3176	medium_airport
+DIE	MG	Antisiranana	-12.3494	49.2917	medium_airport
+MJN	MG	Mahajanga	-15.66684	46.35123	large_airport
+NOS	MG	Nosy Be	-13.3121	48.3148	large_airport
+BPY	MG	Besalampy	-16.74453	44.48248	medium_airport
+WMN	MG	Maroantsetra	-15.43774	49.68908	medium_airport
+SVB	MG	Sambava	-14.2786	50.1747	medium_airport
+FTU	MG	Tôlanaro	-25.0381	46.9561	medium_airport
+MNJ	MG	Mananjary	-21.2018	48.3583	medium_airport
+TLE	MG	Toliara	-23.3834	43.7285	medium_airport
+SSY	AO	Mbanza Congo	-6.2699	14.247	medium_airport
+NBJ	AO	Luanda (Ícolo e Bengo)	-9.05073	13.49908	large_airport
+CAB	AO	Cabinda	-5.59839	12.18815	medium_airport
+CBT	AO	Catumbela	-12.4792	13.4869	medium_airport
+DUE	AO	Chitato	-7.40089	20.8185	medium_airport
+VPE	AO	Ngiva	-17.0435	15.6838	medium_airport
+NOV	AO	Huambo	-12.8089	15.7605	medium_airport
+MEG	AO	Malanje	-9.52509	16.3124	medium_airport
+SPP	AO	Menongue	-14.6576	17.7198	medium_airport
+MSZ	AO	Moçâmedes	-15.2612	12.1468	medium_airport
+GXG	AO	Negage	-7.75451	15.2877	medium_airport
+SZA	AO	Soyo	-6.14109	12.3718	medium_airport
+SDD	AO	Lubango	-14.92484	13.57665	medium_airport
+OYE	GA	Oyem	1.54311	11.5814	medium_airport
+POG	GA	Port Gentil	-0.71174	8.75438	large_airport
+MKU	GA	Makokou	0.57921	12.8909	medium_airport
+LBV	GA	Libreville	0.45895	9.41214	large_airport
+MVB	GA	Franceville	-1.65616	13.438	medium_airport
+PCP	ST	São Tomé & Príncipe	1.66115	7.41108	medium_airport
+TMS	ST	São Tomé	0.37817	6.71215	large_airport
+BEW	MZ	Beira	-19.7964	34.9076	large_airport
+VPY	MZ	Chimoio	-19.1513	33.429	medium_airport
+INH	MZ	Inhambane	-23.8764	35.4085	medium_airport
+VXC	MZ	Lichinga	-13.274	35.2663	medium_airport
+MPM	MZ	Maputo	-25.9208	32.5726	large_airport
+MNC	MZ	Nacala	-14.4882	40.7122	medium_airport
+APL	MZ	Nampula	-15.1056	39.2818	large_airport
+POL	MZ	Pemba	-12.9933	40.52487	medium_airport
+UEL	MZ	Quelimane	-17.8555	36.8691	medium_airport
+TET	MZ	Tete	-16.1048	33.6402	large_airport
+VNX	MZ	Vilanculo	-22.0184	35.3133	medium_airport
+SEZ	SC	Victoria	-4.67434	55.5218	large_airport
+PRI	SC	Praslin Island	-4.31926	55.69156	medium_airport
+NDJ	TD	N'Djamena	12.1337	15.034	large_airport
+BUQ	ZW	Bulawayo	-20.01628	28.6229	large_airport
+VFA	ZW	Victoria Falls	-18.09744	25.83687	large_airport
+HRE	ZW	Harare	-17.9318	31.0928	large_airport
+KAB	ZW	Kariba	-16.5198	28.885	medium_airport
+BLZ	MW	Blantyre	-15.67719	34.97232	large_airport
+LLW	MW	Lumbadzi	-13.7894	33.781	large_airport
+MSU	LS	Maseru(Mazenod)	-29.45628	27.55446	large_airport
+MPA	NA	Mpacha	-17.63426	24.17669	medium_airport
+LUD	NA	Luderitz	-26.6874	15.2429	medium_airport
+OND	NA	Ondangwa	-17.8782	15.9526	medium_airport
+OMD	NA	Oranjemund	-28.58532	16.44638	medium_airport
+NDU	NA	Rundu	-17.9565	19.7194	medium_airport
+WVB	NA	Walvis Bay(Rooikop)	-22.97933	14.6471	large_airport
+ERS	NA	Windhoek	-22.60492	17.079	medium_airport
+WDH	NA	Windhoek	-22.4799	17.4709	large_airport
+FIH	CD	Kinshasa	-4.38575	15.4446	large_airport
+FDU	CD	Bandundu	-3.31132	17.3817	medium_airport
+KKW	CD	Kikwit	-5.03577	18.7856	medium_airport
+MDK	CD	Mbandaka	0.0226	18.2887	medium_airport
+BDT	CD	Gbadolite	4.25274	20.97527	medium_airport
+GMA	CD	Gemena	3.23537	19.7713	medium_airport
+FKI	CD	Kisangani	0.48164	25.338	large_airport
+IRP	CD	Isiro	2.82761	27.5883	medium_airport
+BUX	CD	Bunia	1.56574	30.22068	medium_airport
+GOM	CD	Goma	-1.66676	29.23804	large_airport
+KND	CD	Kindu	-2.91918	25.9154	medium_airport
+FBM	CD	Lubumbashi	-11.59149	27.53075	large_airport
+KWZ	CD	Kolwezi	-10.7659	25.5057	medium_airport
+FMI	CD	Kalemie	-5.87556	29.25	medium_airport
+KGA	CD	Kananga	-5.90005	22.4692	medium_airport
+MJM	CD	Mbuji Mayi	-6.12124	23.569	medium_airport
+BKO	ML	Bamako	12.5335	-7.94994	large_airport
+GAQ	ML	Gao	16.24847	-0.00539	medium_airport
+KYS	ML	Kayes	14.48252	-11.39934	medium_airport
+MZI	ML	Sévaré	14.5128	-4.07956	medium_airport
+TOM	ML	Timbuktu	16.7305	-3.00758	large_airport
+BJL	GM	Banjul (Yundum)	13.338	-16.6522	large_airport
+FUE	ES	El Matorral	28.4527	-13.8638	large_airport
+VDE	ES	El Hierro Island	27.8148	-17.8871	medium_airport
+SPC	ES	Sta Cruz de la Palma, La Palma Island	28.6265	-17.7556	medium_airport
+LPA	ES	Gran Canaria Island	27.9319	-15.3866	large_airport
+ACE	ES	San Bartolomé	28.9455	-13.6052	large_airport
+TFS	ES	Tenerife	28.0445	-16.5725	large_airport
+TFN	ES	Tenerife	28.48275	-16.34171	large_airport
+MLN	ES	Melilla	35.2798	-2.95626	medium_airport
+FNA	SL	Freetown (Lungi-Town)	8.61644	-13.1955	large_airport
+OXB	GW	Bissau	11.89426	-15.6536	large_airport
+JJU	GL	Qaqortoq	60.76383	-46.065	medium_airport
+MLW	LR	Monrovia	6.28906	-10.7587	medium_airport
+ROB	LR	Monrovia	6.23379	-10.3623	large_airport
+AGA	MA	Agadir (Temsia)	30.32248	-9.412	large_airport
+TTA	MA	Tan Tan	28.44756	-11.16175	medium_airport
+OZG	MA	Zagora	30.26579	-5.86081	large_airport
+UAR	MA	Bouarfa	32.51431	-1.98306	medium_airport
+FEZ	MA	Saïss	33.9273	-4.97796	large_airport
+ERH	MA	Errachidia	31.9475	-4.39833	medium_airport
+OUD	MA	Ahl Angad	34.78956	-1.92604	large_airport
+SMW	EH	Smara	26.73199	-11.68365	medium_airport
+BEM	MA	Oulad Yaich	32.4019	-6.3159	large_airport
+RBA	MA	Rabat	34.0515	-6.75152	large_airport
+VIL	EH	Dakhla	23.7183	-15.932	large_airport
+ESU	MA	Essaouira	31.3975	-9.68167	medium_airport
+EUN	EH	El Aaiún	27.14247	-13.22495	large_airport
+CMN	MA	Casablanca	33.3675	-7.58997	large_airport
+NDR	MA	Al Aaroui	34.9888	-3.02821	large_airport
+RAK	MA	Marrakesh	31.60481	-8.03579	large_airport
+OZZ	MA	Ouarzazate	30.9391	-6.90943	large_airport
+AHU	MA	Al Hoceima	35.1771	-3.83952	medium_airport
+TTU	MA	Tétouan	35.5943	-5.32002	large_airport
+TNG	MA	Tangier	35.73174	-5.92146	large_airport
+DSS	SN	Dakar	14.67088	-17.07283	large_airport
+ZIG	SN	Ziguinchor	12.55559	-16.2833	medium_airport
+CSK	SN	Cap Skirring	12.39533	-16.748	medium_airport
+NKC	MR	Nouakchott	18.31	-15.96972	large_airport
+NDB	MR	Nouadhibou	20.9324	-17.0302	large_airport
+OUZ	MR	Zouérate	22.75735	-12.48223	medium_airport
+CKY	GN	Conakry	9.57689	-13.612	large_airport
+SID	CV	Espargos	16.7414	-22.9494	large_airport
+BVC	CV	Rabil	16.1365	-22.8889	large_airport
+MMO	CV	Vila do Maio	15.1559	-23.2137	medium_airport
+RAI	CV	Praia	14.94113	-23.48473	large_airport
+SNE	CV	Preguiça	16.58885	-24.28413	medium_airport
+VXE	CV	São Pedro	16.83336	-25.05531	large_airport
+ADD	ET	Addis Ababa	8.97789	38.7993	large_airport
+AMH	ET	Arba Minch	6.03939	37.5905	medium_airport
+AXU	ET	Axum	14.1468	38.7728	medium_airport
+BJR	ET	Bahir Dar	11.6081	37.3216	medium_airport
+DIR	ET	Dire Dawa	9.62355	41.85503	large_airport
+GMB	ET	Gambela	8.12876	34.5631	medium_airport
+GDQ	ET	Azezo	12.5199	37.434	medium_airport
+GDE	ET	Gode	5.93513	43.5786	medium_airport
+JIJ	ET	Jijiga	9.33191	42.91181	large_airport
+BCO	ET	Jinka	5.74965	36.56016	medium_airport
+JIM	ET	Jimma	7.66609	36.8166	medium_airport
+ABK	ET	Kebri Dahar	6.73258	44.24134	medium_airport
+AWA	ET	Hawassa	7.10061	38.39646	large_airport
+MQX	ET	Mekele	13.4674	39.5335	medium_airport
+ASO	ET	Asosa	10.0185	34.5863	medium_airport
+BJM	BI	Bujumbura	-3.32402	29.3185	large_airport
+GID	BI	Gitega	-3.41721	29.91131	medium_airport
+BSA	SO	Bosaso	11.27524	49.13923	large_airport
+HGA	SO	Hargeisa	9.51408	44.08347	large_airport
+BBO	SO	Berbera	10.38504	44.93672	medium_airport
+MGQ	SO	Mogadishu	2.01444	45.3047	large_airport
+JIB	DJ	Djibouti City	11.5473	43.1595	large_airport
+DBB	EG	El Alamein	30.92432	28.46161	large_airport
+AAC	EG	El Arish	31.05532	33.82796	large_airport
+ATZ	EG	Asyut	27.04596	31.01276	large_airport
+HBE	EG	Alexandria	30.93249	29.69644	large_airport
+ABS	EG	Abu Simbel	22.37592	31.61173	medium_airport
+CAI	EG	Cairo	30.11153	31.39669	large_airport
+CCE	EG	New Cairo	30.06465	31.83997	medium_airport
+HRG	EG	Hurghada	27.17678	33.79669	large_airport
+LXR	EG	Luxor	25.67102	32.70645	large_airport
+RMF	EG	Marsa Alam	25.55555	34.59245	large_airport
+MUH	EG	Marsa Matruh	31.32431	27.22227	large_airport
+PSD	EG	Port Said	31.27929	32.24058	large_airport
+HMB	EG	Suhaj	26.34251	31.74302	large_airport
+SSH	EG	Sharm El Sheikh	27.97727	34.39472	large_airport
+ASW	EG	Aswan	23.96108	32.82038	large_airport
+SPX	EG	Al Jiza	30.10818	30.89573	large_airport
+TCP	EG	Taba	29.5945	34.77575	medium_airport
+ASM	ER	Asmara	15.2919	38.9107	medium_airport
+JUB	SS	Juba	4.87201	31.6011	large_airport
+ASV	KE	Ol Tukai	-2.64479	37.25292	medium_airport
+EDL	KE	Eldoret	0.40446	35.2389	large_airport
+NBO	KE	Nairobi	-1.31889	36.92823	large_airport
+KIS	KE	Kisumu	-0.08614	34.7289	large_airport
+LAU	KE	Lamu	-2.25243	40.91289	medium_airport
+MYD	KE	Malindi	-3.22931	40.1017	medium_airport
+MBA	KE	Mombasa	-4.03483	39.5942	large_airport
+MRE	KE	Serena	-1.40459	35.00835	medium_airport
+NYK	KE	Gathiuru	-0.06235	37.0413	medium_airport
+WIL	KE	Nairobi	-1.32172	36.8148	medium_airport
+WJR	KE	Wajir	1.73324	40.0916	medium_airport
+AKF	LY	Kufra	24.1787	23.314	medium_airport
+BEN	LY	Benina	32.0968	20.2695	large_airport
+MJI	LY	Tripoli	32.89177	13.28788	large_airport
+LAQ	LY	Al Albraq	32.78904	21.95486	large_airport
+SEB	LY	Sabha	26.99245	14.46616	medium_airport
+LTD	LY	Ghadames	30.14548	9.70209	medium_airport
+KGL	RW	Kigali	-1.96863	30.1395	large_airport
+KME	RW	Kamembe	-2.46224	28.9079	medium_airport
+DOG	SD	Dongola	19.15367	30.43007	medium_airport
+ELF	SD	El Fasher	13.6149	25.3246	medium_airport
+KSL	SD	Kassala	15.3875	36.3288	medium_airport
+UYL	SD	Nyala	12.0535	24.9562	medium_airport
+EBD	SD	El-Obeid	13.1532	30.2327	medium_airport
+PZU	SD	Port Sudan	19.43456	37.23412	large_airport
+KRT	SD	Khartoum	15.5895	32.5532	large_airport
+MAK	SS	Malakal	9.55874	31.65194	medium_airport
+WUU	SS	Wau	7.72583	27.975	medium_airport
+ARK	TZ	Arusha	-3.36779	36.6333	medium_airport
+DAR	TZ	Dar es Salaam	-6.8735	39.20729	large_airport
+DOD	TZ	Dodoma	-6.17056	35.75604	medium_airport
+MBI	TZ	Mbeya	-8.91994	33.27398	medium_airport
+JRO	TZ	Arusha	-3.42705	37.07353	large_airport
+MYW	TZ	Mtwara	-10.3362	40.182	medium_airport
+MWZ	TZ	Mwanza	-2.44656	32.93605	large_airport
+TGT	TZ	Tanga	-5.09236	39.0712	medium_airport
+ZNZ	TZ	Zanzibar	-6.22202	39.2249	large_airport
+RUA	UG	Arua	3.04915	30.91171	medium_airport
+EBB	UG	Entebbe	0.04239	32.4435	large_airport
+ULU	UG	Gulu	2.80556	32.2718	medium_airport
+SRT	UG	Soroti	1.72769	33.6228	medium_airport
+DHX	ID	Kediri	-7.74953	111.94683	medium_airport
+UGU	ID	Bilogai	-3.7395	137.03118	medium_airport
+AYJ	IN	Faizabad	26.74774	82.16366	medium_airport
+AVR	IN	Amravati	20.81461	77.71776	medium_airport
+SDW	IN	Chipi	16.00255	73.52985	medium_airport
+NMI	IN	Navi Mumbai	18.9846	73.06525	large_airport
+HGI	IN	Hollongi	26.96683	93.63879	medium_airport
+DXN	IN	Gautam Buddha Nagar	28.17987	77.61184	large_airport
+AHA	IN	Ambikapur	22.98753	83.19612	medium_airport
+BLD	US	Boulder City	35.94716	-114.8588	medium_airport
+ABE	US	Allentown/Bethlehem	40.65177	-75.4428	medium_airport
+ABI	US	Abilene	32.4113	-99.6819	medium_airport
+ABQ	US	Albuquerque	35.03998	-106.60892	large_airport
+ABR	US	Aberdeen	45.4491	-98.4218	medium_airport
+ABY	US	Albany	31.53295	-84.19621	medium_airport
+ACK	US	Nantucket	41.2531	-70.0602	medium_airport
+ACT	US	Waco	31.6113	-97.2305	medium_airport
+ACV	US	Arcata/Eureka	40.9781	-124.109	medium_airport
+ACY	US	Atlantic City	39.4562	-74.57751	medium_airport
+AEX	US	Alexandria	31.32583	-92.5467	medium_airport
+AGS	US	Augusta	33.3699	-81.9645	medium_airport
+AIA	US	Alliance	42.05254	-102.80397	medium_airport
+ALB	US	Albany	42.7483	-73.8017	large_airport
+ALO	US	Waterloo	42.5571	-92.4003	medium_airport
+ALS	US	Alamosa	37.4349	-105.867	medium_airport
+ALW	US	Walla Walla	46.0949	-118.288	medium_airport
+AMA	US	Amarillo	35.21786	-101.70644	medium_airport
+AOO	US	Altoona	40.2964	-78.32	medium_airport
+APF	US	Naples	26.1526	-81.7753	medium_airport
+APN	US	Alpena	45.0781	-83.5603	medium_airport
+ART	US	Watertown	43.9919	-76.0217	medium_airport
+ASE	US	Aspen	39.2232	-106.869	medium_airport
+ATL	US	Atlanta	33.6367	-84.4281	large_airport
+ATW	US	Appleton	44.25852	-88.519	medium_airport
+ATY	US	Watertown	44.914	-97.1547	medium_airport
+AUG	US	Augusta	44.3206	-69.7973	medium_airport
+AUS	US	Austin	30.19753	-97.66201	large_airport
+AVL	US	Asheville	35.43549	-82.54185	medium_airport
+AVP	US	Wilkes-Barre/Scranton	41.33706	-75.72423	medium_airport
+AZO	US	Kalamazoo	42.2321	-85.54964	medium_airport
+BKG	US	Branson	36.53208	-93.20054	medium_airport
+BDL	US	Hartford	41.93856	-72.68802	large_airport
+BED	US	Bedford	42.47	-71.289	medium_airport
+BFD	US	Bradford	41.8031	-78.6401	medium_airport
+BFF	US	Scottsbluff	41.874	-103.596	medium_airport
+BFI	US	Seattle	47.52704	-122.29995	medium_airport
+BFL	US	Bakersfield	35.4336	-119.057	medium_airport
+BGM	US	Binghamton	42.2087	-75.9798	medium_airport
+BGR	US	Bangor	44.80636	-68.82667	medium_airport
+BHB	US	Bar Harbor	44.45	-68.3615	medium_airport
+BHM	US	Birmingham	33.56288	-86.75071	large_airport
+BIH	US	Bishop	37.3731	-118.364	medium_airport
+BIL	US	Billings	45.80893	-108.54124	medium_airport
+BIS	US	Bismarck	46.77273	-100.74687	medium_airport
+BKW	US	Beaver	37.7873	-81.1242	medium_airport
+BLI	US	Bellingham	48.7928	-122.538	medium_airport
+BLV	US	Belleville	38.5452	-89.8352	medium_airport
+BMI	US	Bloomington/Normal	40.4771	-88.9159	medium_airport
+BNA	US	Nashville	36.1245	-86.6782	large_airport
+BOI	US	Boise	43.5644	-116.223	large_airport
+BOS	US	Boston	42.36197	-71.0079	large_airport
+BPT	US	Beaumont/Port Arthur	29.9508	-94.0207	medium_airport
+BQK	US	Brunswick	31.2588	-81.4665	medium_airport
+BRD	US	Brainerd	46.40286	-94.12973	medium_airport
+BRL	US	Burlington	40.7832	-91.1255	medium_airport
+BRO	US	Brownsville	25.90724	-97.42524	medium_airport
+BTM	US	Butte	45.9548	-112.497	medium_airport
+BTR	US	Baton Rouge	30.5332	-91.1496	medium_airport
+BTV	US	Burlington	44.4719	-73.1533	medium_airport
+BUF	US	Buffalo	42.9405	-78.7322	large_airport
+BUR	US	Burbank	34.20283	-118.35805	large_airport
+BWI	US	Baltimore	39.1754	-76.6683	large_airport
+BZN	US	Bozeman	45.77885	-111.15371	medium_airport
+CAE	US	Columbia	33.93817	-81.12302	medium_airport
+CAK	US	Akron	40.9161	-81.4422	medium_airport
+CCR	US	Concord	37.9897	-122.057	medium_airport
+CDC	US	Cedar City	37.701	-113.099	medium_airport
+CDR	US	Chadron	42.8376	-103.095	medium_airport
+CEC	US	Crescent City	41.77893	-124.2364	medium_airport
+CEZ	US	Cortez	37.303	-108.628	medium_airport
+CGI	US	Cape Girardeau	37.2253	-89.5708	medium_airport
+CHA	US	Chattanooga	35.0353	-85.2038	medium_airport
+CHO	US	Charlottesville	38.1386	-78.4529	medium_airport
+CHS	US	Charleston	32.89616	-80.03815	large_airport
+CID	US	Cedar Rapids	41.8847	-91.7108	medium_airport
+CIU	US	Kincheloe	46.24204	-84.46208	medium_airport
+CKB	US	Bridgeport	39.2966	-80.2281	medium_airport
+CLE	US	Cleveland	41.4117	-81.8498	large_airport
+CLL	US	College Station	30.5886	-96.3638	medium_airport
+CLT	US	Charlotte	35.214	-80.9431	large_airport
+CMH	US	Columbus	39.998	-82.8919	large_airport
+CMI	US	Savoy	40.03982	-88.27625	medium_airport
+CMX	US	Hancock	47.1684	-88.4891	medium_airport
+CNM	US	Carlsbad	32.3375	-104.263	medium_airport
+CNY	US	Moab	38.755	-109.755	medium_airport
+COD	US	Cody	44.5202	-109.024	medium_airport
+COS	US	Colorado Springs	38.8058	-104.701	large_airport
+COU	US	Columbia	38.8181	-92.2196	medium_airport
+CPR	US	Casper	42.90738	-106.46161	medium_airport
+CRP	US	Corpus Christi	27.7704	-97.5012	medium_airport
+CLD	US	Carlsbad	33.1283	-117.28	medium_airport
+CRW	US	Charleston	38.3731	-81.5932	medium_airport
+CSG	US	Columbus	32.51642	-84.9396	medium_airport
+CVG	US	Cincinnati / Covington	39.0488	-84.6678	large_airport
+CVN	US	Clovis	34.42659	-103.07879	medium_airport
+CWA	US	Mosinee	44.77745	-89.67024	medium_airport
+CYS	US	Cheyenne	41.1557	-104.812	medium_airport
+DAB	US	Daytona Beach	29.18255	-81.05946	medium_airport
+DAL	US	Dallas	32.84478	-96.84765	large_airport
+DAY	US	Dayton	39.9024	-84.2194	medium_airport
+DBQ	US	Dubuque	42.402	-90.7095	medium_airport
+DCA	US	Washington	38.8521	-77.0377	large_airport
+DDC	US	Dodge City	37.7634	-99.9656	medium_airport
+DEC	US	Decatur	39.8346	-88.8657	medium_airport
+DEN	US	Denver	39.86003	-104.67379	large_airport
+DFW	US	Dallas-Fort Worth	32.8968	-97.038	large_airport
+DHN	US	Dothan	31.3213	-85.4496	medium_airport
+DIK	US	Dickinson	46.79753	-102.80191	medium_airport
+DLH	US	Duluth	46.84187	-92.19875	medium_airport
+DOV	US	Dover	39.1295	-75.466	medium_airport
+DRO	US	Durango	37.1515	-107.754	medium_airport
+DSM	US	Des Moines	41.53403	-93.65672	large_airport
+DSI	US	Destin	30.4001	-86.4715	medium_airport
+DTW	US	Detroit	42.21377	-83.35379	large_airport
+DUJ	US	Dubois	41.1783	-78.8987	medium_airport
+DVL	US	Devils Lake	48.11545	-98.9088	medium_airport
+EAR	US	Kearney	40.727	-99.0068	medium_airport
+EAT	US	Wenatchee	47.3989	-120.207	medium_airport
+EAU	US	Eau Claire	44.8658	-91.4843	medium_airport
+ECP	US	Panama City Beach	30.35711	-85.79541	medium_airport
+EGE	US	Eagle	39.6426	-106.918	medium_airport
+EKO	US	Elko	40.8249	-115.792	medium_airport
+ELD	US	El Dorado	33.221	-92.8133	medium_airport
+ELM	US	Elmira/Corning	42.1599	-76.8916	medium_airport
+ELP	US	El Paso	31.80991	-106.37561	large_airport
+ERI	US	Erie	42.08313	-80.17387	medium_airport
+ESC	US	Escanaba	45.7232	-87.08862	medium_airport
+EUG	US	Eugene	44.1246	-123.212	medium_airport
+EVV	US	Evansville	38.037	-87.5324	medium_airport
+EWB	US	New Bedford	41.6761	-70.9569	medium_airport
+EWN	US	New Bern	35.073	-77.0429	medium_airport
+EWR	US	Newark	40.6894	-74.17055	large_airport
+EYW	US	Key West	24.55612	-81.75958	medium_airport
+FAR	US	Fargo	46.9207	-96.8158	medium_airport
+FAT	US	Fresno	36.77577	-119.71802	large_airport
+FAY	US	Fayetteville	34.9912	-78.8803	medium_airport
+FRD	US	Friday Harbor	48.52365	-123.02465	medium_airport
+FLG	US	Flagstaff	35.13976	-111.66983	medium_airport
+FLL	US	Fort Lauderdale	26.0726	-80.1527	large_airport
+FLO	US	Florence	34.1854	-79.7239	medium_airport
+FNT	US	Flint	42.96929	-83.74335	medium_airport
+FOD	US	Fort Dodge	42.55262	-94.19124	medium_airport
+FSD	US	Sioux Falls	43.58546	-96.74115	medium_airport
+FSM	US	Fort Smith	35.3366	-94.3674	medium_airport
+FTW	US	Fort Worth	32.81992	-97.36082	medium_airport
+FWA	US	Fort Wayne	40.9789	-85.19446	medium_airport
+GCC	US	Gillette	44.3489	-105.539	medium_airport
+GCK	US	Garden City	37.9275	-100.724	medium_airport
+GCN	US	Grand Canyon - Tusayan	35.9524	-112.147	medium_airport
+GDV	US	Glendive	47.13766	-104.80691	medium_airport
+GEG	US	Spokane	47.6199	-117.534	large_airport
+GFK	US	Grand Forks	47.9493	-97.1761	medium_airport
+GGG	US	Longview	32.384	-94.7115	medium_airport
+GGW	US	Glasgow	48.2125	-106.615	medium_airport
+GJT	US	Grand Junction	39.12666	-108.52939	medium_airport
+GLH	US	Greenville	33.4829	-90.9856	medium_airport
+GNV	US	Gainesville	29.6901	-82.2718	medium_airport
+FCA	US	Kalispell	48.3105	-114.256	medium_airport
+GPT	US	Gulfport	30.40558	-89.06984	medium_airport
+GRB	US	Green Bay	44.48346	-88.1308	medium_airport
+GRI	US	Grand Island	40.9675	-98.3096	medium_airport
+GRK	US	Fort Cavazos	31.0672	-97.8289	medium_airport
+GRR	US	Grand Rapids	42.8808	-85.5228	large_airport
+GSO	US	Greensboro	36.09937	-79.93726	large_airport
+GSP	US	Greenville/Greer/Spartanburg	34.8957	-82.2189	medium_airport
+GTF	US	Great Falls	47.482	-111.371	medium_airport
+GTR	US	Columbus/W Point/Starkville	33.4503	-88.5914	medium_airport
+GUC	US	Gunnison	38.53467	-106.93457	medium_airport
+GUP	US	Gallup	35.51165	-108.78817	medium_airport
+GYY	US	Gary	41.61709	-87.41321	medium_airport
+DSY	KH	Ta Noun	10.91424	103.22665	large_airport
+KTI	KH	Phnom Penh (Boeng Khyang)	11.35999	104.92127	large_airport
+HDN	US	Hayden	40.4812	-107.218	medium_airport
+HGR	US	Hagerstown	39.70877	-77.72801	medium_airport
+HHR	US	Hawthorne	33.9228	-118.335	medium_airport
+HIB	US	Hibbing	47.38483	-92.83691	medium_airport
+HII	US	Lake Havasu City	34.57051	-114.35774	medium_airport
+HLN	US	Helena	46.6068	-111.983	medium_airport
+HOB	US	Hobbs	32.6875	-103.217	medium_airport
+HOT	US	Hot Springs	34.4788	-93.09626	medium_airport
+HOU	US	Houston	29.64534	-95.27681	large_airport
+HPN	US	White Plains	41.067	-73.7076	medium_airport
+HRL	US	Harlingen	26.2285	-97.6544	medium_airport
+HRO	US	Harrison	36.2615	-93.1547	medium_airport
+HSV	US	Huntsville	34.63624	-86.77438	medium_airport
+HTS	US	Huntington	38.3667	-82.558	medium_airport
+HVN	US	New Haven	41.26287	-72.88769	medium_airport
+HVR	US	Havre	48.54139	-109.76286	medium_airport
+HHH	US	Hilton Head Island	32.2244	-80.6975	medium_airport
+HYA	US	Hyannis	41.6693	-70.2804	medium_airport
+HYS	US	Hays	38.84452	-99.27315	medium_airport
+IAD	US	Dulles	38.9445	-77.4558	large_airport
+IAG	US	Niagara Falls	43.1073	-78.9462	medium_airport
+IAH	US	Houston	29.9844	-95.3414	large_airport
+ICT	US	Wichita	37.65031	-97.42858	medium_airport
+IDA	US	Idaho Falls	43.5146	-112.071	medium_airport
+ILG	US	Wilmington	39.6787	-75.6065	medium_airport
+ILM	US	Wilmington	34.27235	-77.90512	medium_airport
+IMT	US	Kingsford	45.81911	-88.11456	medium_airport
+IND	US	Indianapolis	39.7173	-86.2944	large_airport
+INL	US	International Falls	48.5662	-93.4031	medium_airport
+IPL	US	Imperial	32.83539	-115.57403	medium_airport
+IPT	US	Williamsport	41.24213	-76.92245	medium_airport
+IRK	US	Kirksville	40.0935	-92.5449	medium_airport
+ISP	US	Islip	40.79632	-73.1017	medium_airport
+ITH	US	Ithaca	42.491	-76.4584	medium_airport
+AZA	US	Mesa	33.3078	-111.655	medium_airport
+JAC	US	Jackson	43.6073	-110.738	medium_airport
+JAN	US	Jackson	32.3112	-90.0759	medium_airport
+JAX	US	Jacksonville	30.49247	-81.68781	large_airport
+JBR	US	Jonesboro	35.8317	-90.6464	medium_airport
+JFK	US	New York	40.63945	-73.77932	large_airport
+JLN	US	Joplin	37.1518	-94.4983	medium_airport
+JMS	US	Jamestown	46.9297	-98.6782	medium_airport
+USA	US	Concord	35.3878	-80.7091	medium_airport
+JST	US	Johnstown	40.3161	-78.8339	medium_airport
+LAF	US	West Lafayette	40.41287	-86.93936	medium_airport
+LAL	US	Lakeland	27.98927	-82.02071	medium_airport
+LAN	US	Lansing	42.77758	-84.58572	medium_airport
+LAR	US	Laramie	41.3121	-105.675	medium_airport
+LAS	US	Las Vegas	36.08336	-115.15182	large_airport
+LAW	US	Lawton	34.5677	-98.4166	medium_airport
+LAX	US	Los Angeles	33.9425	-118.408	large_airport
+LBB	US	Lubbock	33.6636	-101.823	medium_airport
+LBE	US	Latrobe	40.2759	-79.4048	medium_airport
+LBF	US	North Platte	41.1262	-100.684	medium_airport
+LBL	US	Liberal	37.0442	-100.96	medium_airport
+LCH	US	Lake Charles	30.1261	-93.2233	medium_airport
+LCK	US	Columbus	39.8138	-82.9278	medium_airport
+LEB	US	Lebanon	43.6261	-72.3042	medium_airport
+LEX	US	Lexington	38.03507	-84.60674	medium_airport
+LFT	US	Lafayette	30.2053	-91.9876	medium_airport
+LGA	US	New York	40.7772	-73.8726	large_airport
+LGB	US	Long Beach	33.81652	-118.14989	large_airport
+LIT	US	Little Rock	34.72922	-92.22359	medium_airport
+LNK	US	Lincoln	40.84488	-96.76178	medium_airport
+LNS	US	Lancaster	40.1217	-76.2961	medium_airport
+LRD	US	Laredo	27.5438	-99.4616	medium_airport
+LRU	US	Las Cruces	32.2894	-106.922	medium_airport
+LSE	US	La Crosse	43.879	-91.2567	medium_airport
+LUK	US	Cincinnati	39.10236	-84.41894	medium_airport
+LWB	US	Lewisburg	37.85791	-80.40044	medium_airport
+LWS	US	Lewiston	46.3745	-117.015	medium_airport
+LYH	US	Lynchburg	37.3267	-79.2004	medium_airport
+MAF	US	Midland	31.9425	-102.202	medium_airport
+MBS	US	Freeland	43.53318	-84.0831	medium_airport
+MCE	US	Merced	37.2847	-120.514	medium_airport
+MCI	US	Kansas City	39.3017	-94.71389	large_airport
+MCK	US	McCook	40.20779	-100.59279	medium_airport
+MCN	US	Macon	32.6928	-83.6492	medium_airport
+MCO	US	Orlando	28.4294	-81.309	large_airport
+MCW	US	Mason City	43.1598	-93.32972	medium_airport
+MDT	US	Harrisburg	40.19284	-76.76233	medium_airport
+MDW	US	Chicago	41.786	-87.7524	large_airport
+MEI	US	Meridian	32.3326	-88.7519	medium_airport
+MEM	US	Memphis	35.04384	-89.97634	large_airport
+MFE	US	McAllen	26.17614	-98.23797	medium_airport
+MFR	US	Medford	42.3742	-122.873	medium_airport
+MGC	US	Michigan City	41.7033	-86.8212	medium_airport
+MGM	US	Montgomery	32.3006	-86.394	medium_airport
+MGW	US	Morgantown	39.6433	-79.9176	medium_airport
+MHK	US	Manhattan	39.141	-96.6708	medium_airport
+MHT	US	Manchester	42.9326	-71.4357	medium_airport
+MIA	US	Miami	25.79601	-80.28975	large_airport
+MKE	US	Milwaukee	42.9472	-87.8966	large_airport
+MKG	US	Muskegon	43.1695	-86.2382	medium_airport
+MKL	US	Jackson	35.5999	-88.9156	medium_airport
+MLB	US	Melbourne	28.10201	-80.64109	medium_airport
+MLI	US	Moline	41.4485	-90.5075	medium_airport
+MLU	US	Monroe	32.5109	-92.0377	medium_airport
+MMH	US	Mammoth Lakes	37.62538	-118.84306	medium_airport
+MOB	US	Mobile	30.6912	-88.2428	medium_airport
+MOT	US	Minot	48.25801	-101.27912	medium_airport
+MRY	US	Monterey	36.58678	-121.84418	medium_airport
+MSL	US	Muscle Shoals	34.74512	-87.61298	medium_airport
+MSN	US	Madison	43.1399	-89.3375	medium_airport
+MSO	US	Missoula	46.91582	-114.09111	medium_airport
+MSP	US	Minneapolis	44.88008	-93.22174	large_airport
+MSS	US	Massena	44.93616	-74.8443	medium_airport
+MSY	US	New Orleans	29.9934	-90.26467	large_airport
+MTJ	US	Montrose	38.5098	-107.894	medium_airport
+MWA	US	Marion	37.75121	-89.01657	medium_airport
+MWL	US	Mineral Wells	32.7816	-98.0602	medium_airport
+MYL	US	McCall	44.88884	-116.10111	medium_airport
+MYR	US	Myrtle Beach	33.6797	-78.9283	large_airport
+YUM	US	Yuma	32.65094	-114.60938	medium_airport
+OAJ	US	Richlands	34.8292	-77.6121	medium_airport
+OAK	US	Oakland	37.72008	-122.22118	large_airport
+OGD	US	Ogden	41.1959	-112.012	medium_airport
+OGS	US	Ogdensburg	44.6819	-75.4655	medium_airport
+OKC	US	Oklahoma City	35.39339	-97.59825	large_airport
+OLF	US	Wolf Point	48.0945	-105.575	medium_airport
+OLM	US	Olympia	46.9694	-122.903	medium_airport
+OMA	US	Omaha	41.3032	-95.8941	large_airport
+ONT	US	Ontario	34.056	-117.601	large_airport
+OPF	US	Miami	25.907	-80.2784	medium_airport
+ORD	US	Chicago	41.9786	-87.9048	large_airport
+ORF	US	Norfolk	36.89534	-76.201	large_airport
+ORH	US	Worcester	42.2673	-71.8757	medium_airport
+ESD	US	Eastsound	48.7082	-122.91	medium_airport
+OTH	US	North Bend	43.4171	-124.246	medium_airport
+OWB	US	Owensboro	37.7401	-87.1668	medium_airport
+OCE	US	Ocean City	38.3104	-75.124	medium_airport
+PAE	US	Everett	47.9063	-122.282	medium_airport
+PAH	US	Paducah	37.0608	-88.7738	medium_airport
+PBG	US	Plattsburgh	44.6509	-73.4681	medium_airport
+DJT	US	West Palm Beach	26.6832	-80.0956	large_airport
+PDK	US	Atlanta	33.87633	-84.30213	medium_airport
+PDT	US	Pendleton	45.6951	-118.841	medium_airport
+PDX	US	Portland	45.5887	-122.598	large_airport
+PGA	US	Page	36.92423	-111.44772	medium_airport
+PGD	US	Punta Gorda	26.9202	-81.9905	medium_airport
+PGV	US	Greenville	35.63553	-77.38426	medium_airport
+PHF	US	Newport News	37.1319	-76.493	medium_airport
+PHL	US	Philadelphia	39.8719	-75.2411	large_airport
+PHX	US	Phoenix	33.4353	-112.0059	large_airport
+PIA	US	Peoria	40.66384	-89.69263	medium_airport
+PIB	US	Moselle	31.4671	-89.3371	medium_airport
+PIE	US	Pinellas Park	27.9102	-82.6874	large_airport
+PIH	US	Pocatello	42.9098	-112.596	medium_airport
+PIR	US	Pierre	44.3827	-100.286	medium_airport
+PIT	US	Pittsburgh	40.4915	-80.2329	large_airport
+PKB	US	Parkersburg (Williamstown)	39.3451	-81.4392	medium_airport
+PLN	US	Pellston	45.5709	-84.7967	medium_airport
+PNS	US	Pensacola	30.47272	-87.18664	large_airport
+PQI	US	Presque Isle	46.689	-68.0448	medium_airport
+PRC	US	Prescott	34.6535	-112.41988	medium_airport
+PSC	US	Pasco	46.2647	-119.119	medium_airport
+PSM	US	Portsmouth	43.0779	-70.8233	medium_airport
+PSP	US	Palm Springs	33.8297	-116.507	large_airport
+PUB	US	Pueblo	38.2891	-104.497	medium_airport
+PUW	US	Pullman	46.7416	-117.11163	medium_airport
+PVD	US	Providence/Warwick	41.72504	-71.42567	large_airport
+PVU	US	Provo	40.21889	-111.72244	medium_airport
+PWM	US	Portland	43.6462	-70.3093	large_airport
+RAP	US	Rapid City	44.0453	-103.057	medium_airport
+RDD	US	Redding	40.509	-122.293	medium_airport
+RDM	US	Redmond	44.2541	-121.15	medium_airport
+RDU	US	Raleigh/Durham	35.87866	-78.7873	large_airport
+RFD	US	Chicago/Rockford	42.1954	-89.0972	medium_airport
+RHI	US	Rhinelander	45.6312	-89.4675	medium_airport
+RIC	US	Richmond	37.5052	-77.3197	large_airport
+RIW	US	Riverton	43.0642	-108.46	medium_airport
+RKD	US	Rockland	44.0601	-69.0992	medium_airport
+RKS	US	Rock Springs	41.5942	-109.065	medium_airport
+RNO	US	Reno	39.4991	-119.768	large_airport
+ROA	US	Roanoke	37.3255	-79.9754	medium_airport
+ROC	US	Rochester	43.1189	-77.6724	large_airport
+ROW	US	Roswell	33.3016	-104.531	medium_airport
+RST	US	Rochester	43.9083	-92.5	medium_airport
+RSW	US	Fort Myers	26.53468	-81.75282	large_airport
+RUT	US	Rutland	43.5294	-72.9496	medium_airport
+SAF	US	Santa Fe	35.6171	-106.089	medium_airport
+SAN	US	San Diego	32.7336	-117.19	large_airport
+SAT	US	San Antonio	29.5337	-98.4698	large_airport
+SAV	US	Savannah	32.12659	-81.19998	large_airport
+MQT	US	Gwinn	46.3515	-87.39588	medium_airport
+SBA	US	Santa Barbara	34.4262	-119.84	medium_airport
+SBD	US	San Bernardino	34.09672	-117.2366	large_airport
+SBN	US	South Bend	41.7083	-86.31692	medium_airport
+SBP	US	San Luis Obispo	35.2368	-120.642	medium_airport
+SBY	US	Salisbury	38.3405	-75.5103	medium_airport
+SCK	US	Stockton	37.89328	-121.23808	medium_airport
+SDF	US	Louisville	38.1706	-85.73508	large_airport
+SDY	US	Sidney	47.70514	-104.19442	medium_airport
+SEA	US	Seattle	47.44794	-122.31028	large_airport
+SFB	US	Orlando	28.77428	-81.23463	large_airport
+SFO	US	San Francisco	37.61981	-122.37482	large_airport
+SGF	US	Springfield	37.24505	-93.3886	medium_airport
+UST	US	St Augustine	29.9592	-81.3398	medium_airport
+SGU	US	St George	37.03639	-113.51031	medium_airport
+SHD	US	Weyers Cave	38.2638	-78.8964	medium_airport
+SHR	US	Sheridan	44.7692	-106.98	medium_airport
+SHV	US	Shreveport	32.44475	-93.82674	medium_airport
+SJC	US	San Jose	37.36245	-121.92919	large_airport
+SJT	US	San Angelo	31.3577	-100.496	medium_airport
+TSM	US	Taos	36.45249	-105.67749	medium_airport
+SLC	US	Salt Lake City	40.78886	-111.97987	large_airport
+SLE	US	Salem	44.9095	-123.003	medium_airport
+SLK	US	Saranac Lake	44.38691	-74.20463	medium_airport
+SLN	US	Salina	38.791	-97.6522	medium_airport
+SMF	US	Sacramento	38.6954	-121.591	large_airport
+SMN	US	Salmon	45.12223	-113.88196	medium_airport
+SMX	US	Santa Maria	34.8989	-120.457	medium_airport
+SNA	US	Santa Ana	33.67506	-117.86928	large_airport
+SOW	US	Show Low	34.26406	-110.00709	medium_airport
+SPI	US	Springfield	39.8441	-89.6779	medium_airport
+SPS	US	Wichita Falls	33.9888	-98.4919	medium_airport
+SQL	US	San Carlos	37.51313	-122.25084	medium_airport
+SRQ	US	Sarasota/Bradenton	27.39463	-82.55436	large_airport
+STC	US	Saint Cloud	45.5466	-94.0599	medium_airport
+STL	US	St Louis	38.7487	-90.37	large_airport
+STS	US	Santa Rosa	38.509	-122.813	medium_airport
+SUN	US	Hailey	43.5044	-114.296	medium_airport
+SUX	US	Sioux City	42.3976	-96.38224	medium_airport
+SVC	US	Silver City	32.6367	-108.15474	medium_airport
+SWF	US	Newburgh	41.50421	-74.1089	medium_airport
+SWO	US	Stillwater	36.16213	-97.08558	medium_airport
+SYR	US	Syracuse	43.1112	-76.1063	large_airport
+TBN	US	Fort Leonard Wood	37.7416	-92.1407	medium_airport
+TEB	US	Teterboro	40.8501	-74.0608	medium_airport
+TEX	US	Telluride	37.9538	-107.908	medium_airport
+TIW	US	Tacoma	47.26741	-122.5773	medium_airport
+TLH	US	Tallahassee	30.40121	-84.35433	medium_airport
+TOL	US	Toledo	41.5868	-83.8078	medium_airport
+TPA	US	Tampa	27.9755	-82.5332	large_airport
+TRI	US	Blountville	36.4752	-82.4074	medium_airport
+TKF	US	Truckee	39.31863	-120.14056	medium_airport
+TTN	US	Ewing Township	40.2767	-74.8135	medium_airport
+TUL	US	Tulsa	36.19708	-95.88622	large_airport
+TUP	US	Tupelo	34.2681	-88.7699	medium_airport
+TUS	US	Tucson	32.115	-110.93805	large_airport
+TVC	US	Traverse City	44.7414	-85.5822	medium_airport
+TVF	US	Thief River Falls	48.0657	-96.185	medium_airport
+TWF	US	Twin Falls	42.4818	-114.488	medium_airport
+TXK	US	Texarkana	33.4537	-93.991	medium_airport
+TYR	US	Tyler	32.3541	-95.4024	medium_airport
+TYS	US	Knoxville/Maryville	35.811	-83.994	large_airport
+UIN	US	Quincy	39.9427	-91.1946	medium_airport
+SCE	US	State College	40.84937	-77.84852	medium_airport
+NPT	US	Newport	41.53221	-71.28104	medium_airport
+VCT	US	Victoria	28.8526	-96.9185	medium_airport
+VEL	US	Vernal	40.43621	-109.51166	medium_airport
+VLD	US	Valdosta	30.7825	-83.2767	medium_airport
+VPS	US	Valparaiso	30.48131	-86.51584	medium_airport
+VRB	US	Vero Beach	27.6556	-80.4179	medium_airport
+WST	US	Westerly	41.3496	-71.8034	medium_airport
+WYS	US	West Yellowstone	44.6884	-111.118	medium_airport
+XNA	US	Fayetteville/Springdale/Rogers	36.2819	-94.3068	medium_airport
+XWA	US	Williston	48.26086	-103.75116	medium_airport
+YKM	US	Yakima	46.5682	-120.544	medium_airport
+BOR	LA	Ton Phueng	20.32399	100.16539	medium_airport
+TIA	AL	Rinas	41.4147	19.7206	large_airport
+BOJ	BG	Burgas	42.56992	27.51517	large_airport
+PDV	BG	Plovdiv	42.0678	24.8508	large_airport
+SOF	BG	Sofia	42.69636	23.41767	large_airport
+VAR	BG	Varna	43.2321	27.8251	large_airport
+ECN	CY	Tymbou (Kirklar)	35.15306	33.50735	large_airport
+LCA	CY	Larnaca	34.8751	33.6249	large_airport
+PFO	CY	Paphos	34.718	32.4857	large_airport
+DBV	HR	Dubrovnik	42.56225	18.26554	large_airport
+OSI	HR	Osijek(Klisa)	45.46236	18.81128	medium_airport
+PUY	HR	Pula	44.8935	13.9222	large_airport
+RJK	HR	Rijeka(Omišalj)	45.21638	14.57085	large_airport
+BWK	HR	Gornji Humac	43.28445	16.67836	medium_airport
+SPU	HR	Split	43.5389	16.298	large_airport
+ZAG	HR	Velika Gorica	45.7429	16.0688	large_airport
+ZAD	HR	Zadar	44.09699	15.35356	large_airport
+ALC	ES	Alicante	38.2822	-0.55816	large_airport
+LEI	ES	Almería	36.8439	-2.3701	medium_airport
+OVD	ES	Ranón	43.5636	-6.03462	large_airport
+ODB	ES	Córdoba	37.842	-4.84888	medium_airport
+BIO	ES	Bilbao	43.3011	-2.91061	large_airport
+BCN	ES	Barcelona	41.2971	2.07846	large_airport
+BJZ	ES	Badajoz	38.8913	-6.82133	medium_airport
+CDT	ES	Castellón de la Plana	40.21389	0.07333	medium_airport
+LCG	ES	Culleredo	43.3021	-8.37726	medium_airport
+ILD	ES	Lleida	41.72819	0.53502	medium_airport
+GRO	ES	Girona	41.90464	2.76177	large_airport
+GRX	ES	Granada	37.1887	-3.77736	medium_airport
+IBZ	ES	Ibiza (Eivissa)	38.8729	1.37312	large_airport
+XRY	ES	Jerez de la Frontera	36.7446	-6.06011	medium_airport
+LEN	ES	La Virgen del Camino	42.59071	-5.65341	medium_airport
+RJL	ES	Logroño	42.46095	-2.32224	medium_airport
+MAD	ES	Madrid	40.49341	-3.57225	large_airport
+AGP	ES	Málaga	36.67823	-4.50021	large_airport
+MAH	ES	Mahón (Maó)	39.8626	4.21865	large_airport
+RMU	ES	Corvera	37.80285	-1.12488	large_airport
+PMI	ES	Palma de Mallorca	39.5517	2.73881	large_airport
+PNA	ES	Pamplona	42.77	-1.64633	medium_airport
+REU	ES	Reus	41.14751	1.16835	large_airport
+SLM	ES	Salamanca	40.9521	-5.50199	medium_airport
+EAS	ES	Hondarribia	43.3565	-1.79061	medium_airport
+SCQ	ES	Santiago de Compostela	42.8963	-8.41514	large_airport
+LEU	ES	La Seu d'Urgell Pyrenees and Andorra	42.3386	1.40917	medium_airport
+VLC	ES	Valencia	39.48916	-0.48096	large_airport
+VLL	ES	Valladolid	41.7061	-4.85194	medium_airport
+VIT	ES	Alava	42.8828	-2.72447	medium_airport
+VGO	ES	Vigo	42.2318	-8.62677	medium_airport
+SDR	ES	Santander	43.4271	-3.82001	medium_airport
+ZAZ	ES	Zaragoza	41.6662	-1.04155	large_airport
+SVQ	ES	Seville	37.418	-5.89311	large_airport
+BOD	FR	Bordeaux	44.82865	-0.71536	large_airport
+EGC	FR	Bergerac	44.8253	0.51861	medium_airport
+LRH	FR	La Rochelle	46.1792	-1.19528	medium_airport
+PIS	FR	Poitiers/Biard	46.5877	0.30667	medium_airport
+LIG	FR	Limoges/Bellegarde	45.8628	1.17944	medium_airport
+TLS	FR	Toulouse/Blagnac	43.6291	1.36382	large_airport
+PUF	FR	Pau/Pyrénées (Uzein)	43.38	-0.41861	medium_airport
+LDE	FR	Tarbes/Lourdes/Pyrénées	43.1787	-0.00644	medium_airport
+BIQ	FR	Biarritz	43.46837	-1.52322	medium_airport
+DCM	FR	Castres	43.5563	2.28918	medium_airport
+RDZ	FR	Rodez/Marcillac	44.4079	2.48267	medium_airport
+DLE	FR	Dole	47.03896	5.42759	medium_airport
+ETZ	FR	Goin	48.9821	6.25132	medium_airport
+BIA	FR	Bastia	42.5527	9.48373	large_airport
+CLY	FR	Calvi	42.53042	8.79298	medium_airport
+FSC	FR	Figari	41.50185	9.09709	large_airport
+AJA	FR	Ajaccio	41.9236	8.80292	medium_airport
+CMF	FR	Chambéry	45.6381	5.88023	medium_airport
+CFE	FR	Clermont-Ferrand	45.7867	3.16917	large_airport
+LYS	FR	Colombier-Saugnieu, Rhône	45.726	5.09014	large_airport
+NCY	FR	Annecy	45.92895	6.0987	medium_airport
+GNB	FR	Grenoble	45.3629	5.32937	medium_airport
+AUR	FR	Aurillac	44.8914	2.42194	medium_airport
+CCF	FR	Carcassonne	43.216	2.30632	medium_airport
+MRS	FR	Marignane, Bouches-du-Rhône	43.43809	5.2125	large_airport
+NCE	FR	Nice, Alpes-Maritimes	43.6584	7.21587	large_airport
+PGF	FR	Perpignan/Rivesaltes	42.7404	2.87067	medium_airport
+MPL	FR	Montpellier/Méditerranée	43.5762	3.96301	large_airport
+BZR	FR	Béziers	43.3235	3.3539	medium_airport
+AVN	FR	Avignon	43.9073	4.90183	medium_airport
+BVA	FR	Beauvais	49.4544	2.11278	large_airport
+XCR	FR	Chalons en Champagne	48.77333	4.20611	medium_airport
+TUF	FR	Tours, Indre-et-Loire	47.4322	0.72761	medium_airport
+CDG	FR	Paris (Roissy-en-France, Val-d'Oise)	49.00896	2.55412	large_airport
+ORY	FR	Paris (Orly, Val-de-Marne)	48.7295	2.35896	large_airport
+LIL	FR	Lesquin	50.56656	3.10243	large_airport
+BES	FR	Brest	48.4479	-4.41854	large_airport
+DOL	FR	Deauville	49.36524	0.15448	medium_airport
+CFR	FR	Caen	49.17678	-0.45488	medium_airport
+RNS	FR	Saint-Jacques-de-la-Lande, Ille-et-Vilaine	48.0695	-1.73479	medium_airport
+NTE	FR	Nantes	47.1532	-1.61073	large_airport
+BSL	FR	Bâle / Mulhouse	47.60068	7.52112	large_airport
+BVE	FR	Brive	45.03972	1.48556	medium_airport
+SXB	FR	Strasbourg	48.5383	7.62823	large_airport
+TLN	FR	Hyères, Var	43.0973	6.14603	medium_airport
+FNI	FR	Nîmes/Garons	43.7574	4.41635	medium_airport
+FSP	PM	Saint-Pierre	46.76265	-56.17499	medium_airport
+AXD	GR	Alexandroupolis	40.8559	25.9563	medium_airport
+ATH	GR	Spata-Artemida	37.9364	23.9445	large_airport
+VOL	GR	Nea Anchialos	39.2196	22.7943	medium_airport
+JKH	GR	Chios Island	38.3432	26.1406	medium_airport
+IOA	GR	Ioannina	39.6964	20.8225	medium_airport
+HER	GR	Heraklion	35.3397	25.1803	large_airport
+EFL	GR	Kefallinia Island	38.1201	20.5005	large_airport
+KLX	GR	Kalamata	37.0683	22.0255	medium_airport
+KGS	GR	Kos Island	36.79452	27.09115	large_airport
+AOK	GR	Karpathos Island	35.4214	27.146	medium_airport
+CFU	GR	Kerkyra (Corfu)	39.60145	19.91218	large_airport
+KVA	GR	Kavala	40.9133	24.6192	large_airport
+KZI	GR	Kozani	40.2861	21.8408	medium_airport
+JMK	GR	Mykonos	37.4351	25.3481	medium_airport
+MJT	GR	Mytilene	39.05741	26.59863	medium_airport
+PVK	GR	Preveza	38.9255	20.7653	medium_airport
+RHO	GR	Rhodes	36.4054	28.0862	large_airport
+GPA	GR	Patras	38.1511	21.4256	medium_airport
+CHQ	GR	Souda	35.53121	24.15067	large_airport
+JSI	GR	Skiathos	39.1771	23.5037	medium_airport
+SMI	GR	Samos Island	37.69	26.9117	medium_airport
+JTR	GR	Santorini Island	36.40004	25.47864	large_airport
+JSH	GR	Crete Island	35.2161	26.1013	medium_airport
+SKG	GR	Thessaloniki	40.51928	22.97001	large_airport
+ZTH	GR	Zakynthos	37.7509	20.8843	large_airport
+BUD	HU	Budapest	47.43018	19.26239	large_airport
+DEB	HU	Debrecen	47.48947	21.61628	large_airport
+PEV	HU	Pécs	45.98889	18.24204	large_airport
+SOB	HU	Sármellék	46.68639	17.15908	medium_airport
+CRV	IT	Isola di Capo Rizzuto (KR)	38.9972	17.0802	medium_airport
+BRI	IT	Bari	41.1389	16.7606	large_airport
+FOG	IT	Foggia (FG)	41.4336	15.53457	medium_airport
+PSR	IT	Pescara	42.43108	14.18298	large_airport
+BDS	IT	Brindisi	40.6576	17.947	large_airport
+SUF	IT	Lamezia Terme (CZ)	38.90621	16.24601	large_airport
+CIY	IT	Comiso	36.99583	14.60889	medium_airport
+CTA	IT	Catania	37.4668	15.0664	large_airport
+LMP	IT	Lampedusa	35.4979	12.6181	medium_airport
+PNL	IT	Pantelleria (TP)	36.8165	11.9689	medium_airport
+PMO	IT	Palermo	38.176	13.091	large_airport
+REG	IT	Reggio Calabria	38.0712	15.6516	medium_airport
+TPS	IT	Trapani (TP)	37.9114	12.488	medium_airport
+AHO	IT	Alghero	40.6321	8.29077	medium_airport
+CAG	IT	Cagliari	39.2515	9.05428	large_airport
+OLB	IT	Olbia (SS)	40.89895	9.51846	large_airport
+MXP	IT	Ferno (VA)	45.6306	8.72811	large_airport
+BGY	IT	Orio al Serio (BG)	45.66936	9.70885	large_airport
+TRN	IT	Caselle Torinese (TO)	45.2008	7.64963	large_airport
+GOA	IT	Genova (GE)	44.41204	8.84073	large_airport
+LIN	IT	Segrate (MI)	45.4451	9.27674	large_airport
+PMF	IT	Parma (PR)	44.82635	10.29705	medium_airport
+CUF	IT	Levaldigi (CN)	44.54746	7.62305	medium_airport
+BZO	IT	Bolzano (BZ)	46.45925	11.32612	medium_airport
+BLQ	IT	Bologna	44.5354	11.2887	large_airport
+TSF	IT	Treviso (TV)	45.6484	12.1944	large_airport
+FRL	IT	Forlì (FC)	44.1948	12.0701	medium_airport
+VBS	IT	Montichiari (BS)	45.4289	10.3306	medium_airport
+TRS	IT	Ronchi dei Legionari/Trieste	45.82786	13.46667	large_airport
+RMI	IT	Rimini (RN)	44.02002	12.6122	large_airport
+VRN	IT	Caselle (VR)	45.39496	10.8873	large_airport
+AOI	IT	Falconara Marittima (AN)	43.6163	13.3623	medium_airport
+VCE	IT	Venezia (VE)	45.5053	12.3519	large_airport
+CIA	IT	Rome	41.79877	12.59533	large_airport
+FCO	IT	Rome	41.80453	12.252	large_airport
+QSR	IT	Salerno	40.6204	14.9113	medium_airport
+EBA	IT	Campo nell'Elba (LI)	42.76087	10.23981	medium_airport
+NAP	IT	Napoli	40.886	14.2908	large_airport
+PSA	IT	Pisa (PI)	43.6839	10.3927	large_airport
+FLR	IT	Firenze (FI)	43.80856	11.20282	large_airport
+PEG	IT	Perugia (PG)	43.0959	12.5132	large_airport
+LJU	SI	Zgornji Brnik	46.2237	14.4576	large_airport
+MBX	SI	Maribor	46.47986	15.68613	medium_airport
+JCL	CZ	České Budějovice	48.94817	14.42832	large_airport
+KLV	CZ	Karlovy Vary	50.203	12.915	medium_airport
+OSR	CZ	Mošnov	49.6963	18.1111	large_airport
+PED	CZ	Pardubice	50.01505	15.73981	large_airport
+PRG	CZ	Prague	50.10087	14.25991	large_airport
+BRQ	CZ	Brno	49.15128	16.69397	medium_airport
+TLV	IL	Tel Aviv	32.0114	34.8867	large_airport
+ETM	IL	Eilat	29.72701	35.01412	large_airport
+HFA	IL	Haifa	32.81022	35.04372	medium_airport
+MLA	MT	Valletta	35.84593	14.49155	large_airport
+GRZ	AT	Feldkirchen bei Graz	46.9911	15.4396	large_airport
+INN	AT	Innsbruck	47.26028	11.34389	large_airport
+KLU	AT	Klagenfurt am Wörthersee	46.6425	14.3377	large_airport
+LNZ	AT	Linz	48.23536	14.18813	large_airport
+SZG	AT	Salzburg	47.7933	13.0043	large_airport
+VIE	AT	Vienna	48.1103	16.5697	large_airport
+SMA	PT	Vila do Porto	36.9714	-25.1706	medium_airport
+BGC	PT	Bragança	41.8578	-6.70713	medium_airport
+CAT	PT	Cascais	38.725	-9.35523	medium_airport
+FLW	PT	Santa Cruz das Flores	39.4553	-31.1314	medium_airport
+FAO	PT	Faro	37.01591	-7.97094	large_airport
+GRW	PT	Santa Cruz da Graciosa	39.0922	-28.0298	medium_airport
+HOR	PT	Horta	38.5199	-28.7159	medium_airport
+TER	PT	Praia da Vitória	38.7618	-27.0908	medium_airport
+FNC	PT	Funchal	32.69781	-16.77461	large_airport
+PDL	PT	Ponta Delgada	37.7412	-25.6979	large_airport
+PIX	PT	Pico Island	38.5543	-28.4413	medium_airport
+PRM	PT	Portimão	37.1493	-8.58396	medium_airport
+OPO	PT	Porto	41.2481	-8.68139	large_airport
+PXO	PT	Vila Baleira	33.0734	-16.35	medium_airport
+LIS	PT	Lisbon	38.7813	-9.13592	large_airport
+SJZ	PT	Velas	38.6655	-28.1758	medium_airport
+VRL	PT	Vila Real	41.2743	-7.72047	medium_airport
+VSE	PT	Viseu	40.7255	-7.88899	medium_airport
+BNX	BA	Mahovljani	44.9414	17.2975	large_airport
+OMO	BA	Mostar	43.28249	17.8461	large_airport
+SJJ	BA	Sarajevo	43.8246	18.3315	large_airport
+TZL	BA	Dubrave Gornje	44.45986	18.72363	large_airport
+ARW	RO	Arad	46.17614	21.26432	medium_airport
+BCM	RO	Bacău	46.5219	26.9103	large_airport
+BAY	RO	Tăuții-Măgherăuș	47.65844	23.46445	medium_airport
+BBU	RO	Bucharest	44.50313	26.10294	large_airport
+GHV	RO	Brașov (Ghimbav)	45.70558	25.52287	large_airport
+CND	RO	Constanța	44.3622	28.4883	large_airport
+CLJ	RO	Cluj-Napoca	46.78604	23.68573	large_airport
+CRA	RO	Craiova	44.3181	23.8886	large_airport
+IAS	RO	Iaşi	47.17963	27.62143	large_airport
+OMR	RO	Oradea	47.0253	21.9025	large_airport
+OTP	RO	Otopeni	44.57179	26.10328	large_airport
+SBZ	RO	Sibiu	45.78584	24.08667	large_airport
+SUJ	RO	Satu Mare	47.7033	22.8857	medium_airport
+SCV	RO	Suceava	47.6875	26.3541	large_airport
+TGM	RO	Recea	46.4677	24.4125	medium_airport
+TSR	RO	Timişoara	45.8099	21.3379	large_airport
+GVA	CH	Geneva	46.2381	6.10895	large_airport
+LUG	CH	Agno	46.0043	8.91058	medium_airport
+BRN	CH	Bern	46.91274	7.49882	medium_airport
+ZRH	CH	Zurich	47.45806	8.54806	large_airport
+ACH	CH	St. Gallen	47.485	9.56077	medium_airport
+ESB	TR	Ankara	40.1281	32.9951	large_airport
+AYT	TR	Antalya	36.8987	30.8005	large_airport
+GZT	TR	Gaziantep	36.9472	37.4787	large_airport
+KFS	TR	Kastamonu	41.3142	33.7958	medium_airport
+KYA	TR	Konya	37.979	32.5619	large_airport
+MZH	TR	Amasya	40.8294	35.522	medium_airport
+VAS	TR	Sivas	39.8138	36.9035	medium_airport
+ONQ	TR	Zonguldak	41.5064	32.0886	medium_airport
+MLX	TR	Malatya	38.4353	38.091	medium_airport
+ASR	TR	Kayseri	38.7704	35.4954	large_airport
+TJK	TR	Tokat	40.32472	36.39056	medium_airport
+DNZ	TR	Denizli	37.7856	29.7013	medium_airport
+NAV	TR	Nevşehir	38.7719	34.5345	large_airport
+BZI	TR	Balıkesir	39.6193	27.926	medium_airport
+CKZ	TR	Çanakkale	40.1377	26.4268	medium_airport
+ADB	TR	Gaziemir	38.2924	27.157	large_airport
+YEI	TR	Yenişehir	40.2552	29.5626	medium_airport
+DLM	TR	Dalaman	36.7131	28.7925	large_airport
+TEQ	TR	Çorlu	41.1382	27.9191	medium_airport
+AOE	TR	Eskişehir	39.81164	30.51927	large_airport
+KZR	TR	Altıntaş	39.11111	30.1304	medium_airport
+EZS	TR	Elazığ	38.59797	39.28348	medium_airport
+OGU	TR	Ordu	40.96687	38.08599	medium_airport
+DIY	TR	Diyarbakır	37.8939	40.201	medium_airport
+ERC	TR	Erzincan	39.7102	39.527	medium_airport
+ERZ	TR	Erzurum	39.9565	41.1702	medium_airport
+KSY	TR	Kars	40.5622	43.115	medium_airport
+TZX	TR	Trabzon	40.9951	39.7897	medium_airport
+VAN	TR	Van	38.4682	43.3323	medium_airport
+BAL	TR	Batman	37.929	41.1166	medium_airport
+MSR	TR	Muş	38.7478	41.6612	medium_airport
+NOP	TR	Sinop	42.01831	35.07177	medium_airport
+KCM	TR	Kahramanmaraş	37.53883	36.95352	medium_airport
+AJI	TR	Ağrı	39.65564	43.02574	medium_airport
+ADF	TR	Adıyaman	37.7314	38.4689	medium_airport
+MQM	TR	Mardin	37.2233	40.6317	medium_airport
+GNY	TR	Şanlıurfa	37.44566	38.89559	large_airport
+IGD	TR	Iğdır	39.97663	43.87665	medium_airport
+BGG	TR	Bingöl	38.86013	40.59449	medium_airport
+NKT	TR	Şırnak	37.3647	42.0582	medium_airport
+YKO	TR	Hakkari	37.5497	44.2381	medium_airport
+HTY	TR	Antakya	36.36079	36.28559	medium_airport
+COV	TR	Tarsus	36.89148	35.07124	large_airport
+ISE	TR	Isparta	37.8554	30.3684	medium_airport
+EDO	TR	Edremit	39.55253	27.01019	large_airport
+BJV	TR	Bodrum	37.24931	27.66401	large_airport
+GZP	TR	Gazipaşa	36.29883	32.29702	medium_airport
+SZF	TR	Samsun	41.25399	36.56755	medium_airport
+SAW	TR	Pendik, Istanbul	40.8986	29.3092	large_airport
+IST	TR	Istanbul	41.27487	28.73214	large_airport
+RZV	TR	Rize	41.17977	40.8488	medium_airport
+RMO	MD	Chişinău	46.92774	28.9317	large_airport
+OHD	MK	Ohrid	41.18	20.7423	large_airport
+SKP	MK	Ilinden	41.95809	21.62258	large_airport
+GIB	GI	Gibraltar	36.15168	-5.34978	large_airport
+BEG	RS	Belgrade	44.8184	20.3091	large_airport
+KVO	RS	Kraljevo	43.81752	20.58666	medium_airport
+INI	RS	Niš	43.33654	21.85624	large_airport
+TGD	ME	Podgorica	42.3594	19.2519	large_airport
+TIV	ME	Tivat	42.4047	18.7233	medium_airport
+LZG	CN	Nanchong (Langzhong)	31.50191	106.03442	medium_airport
+BTS	SK	Bratislava	48.1702	17.2127	large_airport
+KSC	SK	Košice	48.6631	21.2411	medium_airport
+SLD	SK	Sliač	48.6378	19.1341	medium_airport
+TAT	SK	Poprad	49.07099	20.24139	medium_airport
+GDT	TC	Cockburn Town	21.4445	-71.1423	medium_airport
+NCA	TC	North Caicos	21.91609	-71.94295	medium_airport
+PLS	TC	Providenciales	21.7737	-72.26832	large_airport
+XSC	TC	South Caicos	21.5157	-71.5285	medium_airport
+BRX	DO	Barahona	18.2515	-71.1204	medium_airport
+AZS	DO	Samana	19.26926	-69.7374	medium_airport
+JBQ	DO	La Isabela	18.5725	-69.9856	medium_airport
+LRM	DO	La Romana	18.45222	-68.91111	large_airport
+PUJ	DO	Punta Cana	18.56709	-68.36456	large_airport
+POP	DO	Puerto Plata	19.7579	-70.57	medium_airport
+SDQ	DO	Santo Domingo	18.4297	-69.6689	large_airport
+STI	DO	Santiago	19.40406	-70.60443	large_airport
+GUA	GT	Guatemala City	14.5829	-90.52751	large_airport
+PBR	GT	Puerto Barrios	15.7309	-88.5838	medium_airport
+RER	GT	Retalhuleu	14.52143	-91.697	medium_airport
+FRS	GT	San Benito	16.91371	-89.86614	medium_airport
+LCE	HN	La Ceiba	15.7425	-86.853	medium_airport
+SAP	HN	San Pedro Sula	15.4526	-87.9236	large_airport
+GJA	HN	Guanaja	16.4454	-85.9066	medium_airport
+RTB	HN	Coxen Hole	16.3168	-86.523	large_airport
+XPL	HN	Palmerola	14.3824	-87.6212	large_airport
+TGU	HN	Tegucigalpa	14.0609	-87.2172	medium_airport
+OCJ	JM	Boscobel	18.40408	-76.96975	medium_airport
+KIN	JM	Kingston	17.9357	-76.7875	large_airport
+MBJ	JM	Montego Bay	18.50342	-77.91323	large_airport
+KTP	JM	Tinson Pen	17.9886	-76.8238	medium_airport
+ACA	MX	Acapulco	16.75713	-99.75311	large_airport
+AGU	MX	Aguascalientes	21.69959	-102.31837	large_airport
+HUX	MX	Huatulco	15.77544	-96.26046	large_airport
+CME	MX	Ciudad del Carmen	18.65152	-91.79936	medium_airport
+CUL	MX	Culiacán	24.76504	-107.47523	large_airport
+CTM	MX	Chetumal	18.50499	-88.32802	medium_airport
+CEN	MX	Ciudad Obregón	27.3926	-109.833	medium_airport
+CPE	MX	Campeche	19.81597	-90.50012	medium_airport
+CJS	MX	Ciudad Juárez	31.63667	-106.42853	large_airport
+CUU	MX	Chihuahua	28.70265	-105.96376	large_airport
+CVM	MX	Ciudad Victoria	23.7033	-98.9565	medium_airport
+CZM	MX	Cozumel	20.51492	-86.92854	large_airport
+DGO	MX	Durango	24.12547	-104.52794	medium_airport
+TPQ	MX	Tepic	21.41983	-104.84247	medium_airport
+GDL	MX	Guadalajara	20.52334	-103.31011	large_airport
+GYM	MX	Guaymas	27.969	-110.925	medium_airport
+HMO	MX	Hermosillo	29.09281	-111.05302	large_airport
+CLQ	MX	Colima	19.277	-103.577	medium_airport
+SLW	MX	Saltillo	25.53786	-100.92835	medium_airport
+IZT	MX	Ixtepec	16.44596	-95.09371	medium_airport
+LMM	MX	Los Mochis	25.6855	-109.08116	medium_airport
+BJX	MX	Silao	20.9927	-101.48028	large_airport
+LAP	MX	La Paz	24.07233	-110.36266	medium_airport
+LTO	MX	Loreto	25.98955	-111.34841	large_airport
+MAM	MX	Matamoros	25.7699	-97.5253	medium_airport
+MID	MX	Mérida	20.93049	-89.64546	large_airport
+MXL	MX	Mexicali	32.63063	-115.24281	medium_airport
+MLM	MX	Morelia	19.8499	-101.025	large_airport
+MTT	MX	Cosoleacaque	18.1034	-94.5807	medium_airport
+MEX	MX	Mexico City	19.43582	-99.07033	large_airport
+MTY	MX	Monterrey	25.77852	-100.10699	large_airport
+MZT	MX	Mazatlàn	23.16282	-106.26452	large_airport
+NLD	MX	Nuevo Laredo	27.4439	-99.5705	medium_airport
+OAX	MX	Oaxaca	16.99877	-96.72609	large_airport
+PAZ	MX	Poza Rica	20.6027	-97.4608	medium_airport
+PBC	MX	Puebla	19.15846	-98.37158	large_airport
+PDS	MX	Piedras Negras	28.62787	-100.53524	medium_airport
+UPN	MX	Uruapan	19.3967	-102.039	medium_airport
+PVR	MX	Puerto Vallarta	20.67991	-105.25439	large_airport
+PXM	MX	Puerto Escondido	15.87681	-97.0891	medium_airport
+QRO	MX	Querétaro	20.61878	-100.18645	large_airport
+REX	MX	Reynosa	26.0089	-98.2285	medium_airport
+SJD	MX	San José del Cabo	23.15192	-109.72073	large_airport
+CSW	MX	Cabo San Lucas	22.94907	-109.93948	medium_airport
+NLU	MX	Mexico City	19.74382	-99.01507	large_airport
+SLP	MX	San Luis Potosí	22.26203	-100.93569	medium_airport
+TRC	MX	Torreón	25.56227	-103.40461	medium_airport
+TGZ	MX	Tuxtla Gutiérrez	16.56161	-93.02573	medium_airport
+TIJ	MX	Tijuana	32.54104	-116.96998	large_airport
+TQO	MX	Tulum	20.1721	-87.66027	large_airport
+TAM	MX	Ciudad Madero	22.29262	-97.86706	medium_airport
+TLC	MX	Toluca	19.3369	-99.56583	large_airport
+TAP	MX	Tapachula	14.79455	-92.36987	medium_airport
+CUN	MX	Cancún	21.04082	-86.87347	large_airport
+VSA	MX	Villahermosa	17.99428	-92.8182	large_airport
+VER	MX	Veracruz	19.13959	-96.1886	large_airport
+ZCL	MX	Zacatecas	22.89494	-102.68715	medium_airport
+ZIH	MX	Ixtapa	17.60177	-101.46063	large_airport
+ZLO	MX	Manzanillo	19.1448	-104.559	medium_airport
+BEF	NI	Bluefields	11.991	-83.7741	medium_airport
+MGA	NI	Managua	12.1415	-86.1682	large_airport
+PUZ	NI	Puerto Cabezas	14.0472	-83.3867	medium_airport
+BOC	PA	Isla Colón	9.34085	-82.2508	medium_airport
+CTD	PA	Chitré	7.98784	-80.40984	medium_airport
+CHX	PA	Changuinola	9.45896	-82.51506	medium_airport
+DAV	PA	David	8.38898	-82.43642	medium_airport
+ONX	PA	Colón	9.35664	-79.8674	medium_airport
+BLB	PA	Panamá City	8.91479	-79.5996	medium_airport
+PAC	PA	Albrook	8.97334	-79.5556	medium_airport
+PTY	PA	Tocumen	9.07136	-79.3835	large_airport
+FON	CR	La Fortuna	10.46931	-84.57907	medium_airport
+GLF	CR	Golfito	8.65401	-83.1822	medium_airport
+LIR	CR	Liberia	10.5933	-85.5444	large_airport
+LIO	CR	Limón	9.95796	-83.022	medium_airport
+NOB	CR	Nicoya	9.97649	-85.653	medium_airport
+SJO	CR	San José (Alajuela)	9.99386	-84.2088	large_airport
+PJM	CR	Puerto Jimenez	8.53333	-83.3	medium_airport
+SYQ	CR	San Jose	9.95705	-84.1398	medium_airport
+XQP	CR	Quepos	9.44316	-84.1298	medium_airport
+SAL	SV	San Salvador (San Luis Talpa)	13.44447	-89.05578	large_airport
+ILS	SV	San Salvador	13.6995	-89.1199	medium_airport
+CYA	HT	Les Cayes	18.2711	-73.7883	medium_airport
+CAP	HT	Cap Haitien	19.72555	-72.20071	large_airport
+JEE	HT	Carrefour Sanon	18.6631	-74.1703	medium_airport
+PAP	HT	Port-au-Prince	18.58002	-72.2926	large_airport
+BCA	CU	Baracoa	20.3653	-74.5062	medium_airport
+BYM	CU	Bayamo	20.3964	-76.6214	medium_airport
+CCC	CU	Cayo Coco	22.461	-78.3284	medium_airport
+CFG	CU	Cienfuegos	22.15	-80.4142	medium_airport
+CYO	CU	Cayo Largo del Sur	21.6165	-81.546	medium_airport
+CMW	CU	Camaguey	21.41991	-77.84804	large_airport
+SCU	CU	Santiago	19.97474	-75.8355	large_airport
+HAV	CU	Havana	22.9892	-82.4091	large_airport
+HOG	CU	Holguin	20.78515	-76.31553	large_airport
+MZO	CU	Manzanillo	20.28861	-77.08755	medium_airport
+GER	CU	Nueva Gerona	21.8347	-82.7838	medium_airport
+SNU	CU	Santa Clara	22.49222	-79.94312	large_airport
+TND	CU	Trinidad	21.7883	-79.9972	medium_airport
+VRA	CU	Matanzas	23.0344	-81.4353	large_airport
+VTU	CU	Las Tunas	20.9876	-76.9358	medium_airport
+CYB	KY	West End	19.687	-79.8828	medium_airport
+GCM	KY	George Town	19.2928	-81.3577	large_airport
+ASD	BS	Andros Town	24.6979	-77.7956	medium_airport
+TZN	BS	Andros	24.1587	-77.5898	medium_airport
+MHH	BS	Marsh Harbour	26.51071	-77.08426	medium_airport
+SAQ	BS	Andros Island	25.0538	-78.049	medium_airport
+AXP	BS	Spring Point	22.4418	-73.9709	medium_airport
+TCB	BS	Treasure Cay	26.7453	-77.3913	medium_airport
+CCZ	BS	Chub Cay	25.4171	-77.8809	medium_airport
+BIM	BS	South Bimini	25.6999	-79.2647	medium_airport
+ATC	BS	Arthur's Town	24.6294	-75.6738	medium_airport
+TBI	BS	Cat Island	24.3153	-75.4523	medium_airport
+CRI	BS	Colonel Hill	22.7456	-74.1824	medium_airport
+GGT	BS	Moss Town	23.5626	-75.878	medium_airport
+ELH	BS	North Eleuthera	25.47582	-76.68078	medium_airport
+GHB	BS	Governor's Harbour	25.2847	-76.331	medium_airport
+RSD	BS	Rock Sound	24.89165	-76.1776	medium_airport
+FPO	BS	Freeport	26.558	-78.69558	large_airport
+IGA	BS	Matthew Town	20.975	-73.6669	medium_airport
+LGI	BS	Deadman's Cay	23.179	-75.0936	medium_airport
+SML	BS	Stella Maris	23.58303	-75.26887	medium_airport
+MYG	BS	Abraham Bay Settlement	22.3795	-73.01349	medium_airport
+NAS	BS	Nassau	25.039	-77.4662	large_airport
+ZSA	BS	San Salvador	24.06304	-74.52323	large_airport
+BZE	BZ	Belize City	17.53995	-88.30356	large_airport
+PLJ	BZ	Placencia	16.53696	-88.36151	medium_airport
+RAR	CK	Avarua	-21.2027	-159.806	large_airport
+NAN	FJ	Nadi	-17.76182	177.43784	large_airport
+SUV	FJ	Nausori	-18.04423	178.56149	large_airport
+LBS	FJ	Labasa	-16.4667	179.34	medium_airport
+TBU	TO	Nuku'alofa	-21.24144	-175.14916	large_airport
+HPA	TO	Lifuka	-19.777	-174.341	medium_airport
+VAV	TO	Vava'u Island	-18.5853	-173.96201	large_airport
+PHG	NG	Port Harcourt	4.84611	7.02139	medium_airport
+FUN	TV	Funafuti	-8.52388	179.19698	medium_airport
+TRW	KI	South Tarawa	1.38164	173.147	large_airport
+IUE	NU	Alofi	-19.08011	-169.92349	medium_airport
+NLH	CN	Ninglang	27.5403	100.7593	medium_airport
+WLS	WF	Wallis Island	-13.23944	-176.19865	large_airport
+PHH	NP	Pokhara	28.1838	84.0147	large_airport
+APW	WS	Apia	-13.83	-172.008	large_airport
+PPG	AS	Pago Pago	-14.331	-170.71001	large_airport
+PPT	PF	Papeete	-17.55347	-149.60694	large_airport
+RUR	PF		-22.43359	-151.36073	medium_airport
+TUB	PF		-23.3654	-149.524	medium_airport
+AAA	PF	Anaa	-17.3526	-145.51	medium_airport
+FGU	PF	Fangatau	-15.82004	-140.88807	medium_airport
+TIH	PF	Tuherahera	-15.1196	-148.231	medium_airport
+FAV	PF		-16.0547	-145.65793	medium_airport
+XMH	PF		-14.43536	-146.06843	medium_airport
+GMR	PF		-23.0799	-134.89	medium_airport
+KKR	PF	Raitahiti	-15.6633	-146.885	medium_airport
+MKP	PF	Makemo	-16.5839	-143.65801	medium_airport
+TKP	PF		-14.7095	-145.246	medium_airport
+AXR	PF		-15.2483	-146.617	medium_airport
+MVT	PF		-14.87272	-148.714	medium_airport
+AHE	PF	Ahe Atoll	-14.4281	-146.257	medium_airport
+TKX	PF		-14.4558	-145.02499	medium_airport
+NHV	PF	Nuku Hiva	-8.7956	-140.229	medium_airport
+AUQ	PF	Hiva Oa Island	-9.76594	-139.00971	medium_airport
+BOB	PF	Motu Mute	-16.4444	-151.75101	medium_airport
+RGI	PF		-14.9543	-147.661	medium_airport
+HUH	PF	Fare	-16.68708	-151.02159	medium_airport
+MOZ	PF	Moorea-Maiao	-17.48979	-149.76178	medium_airport
+HOI	PF	Otepa	-18.0748	-140.946	medium_airport
+MAU	PF		-16.4265	-152.244	medium_airport
+RFP	PF	Uturoa	-16.7229	-151.466	medium_airport
+SON	VU	Luganville	-15.505	167.22	medium_airport
+VLI	VU	Port Vila	-17.6993	168.32001	large_airport
+TAH	VU	Tanna Island	-19.4551	169.224	medium_airport
+TGJ	NC	Tiga	-21.09641	167.80379	medium_airport
+KNQ	NC	Koné	-21.05355	164.83877	medium_airport
+ILP	NC	Île des Pins	-22.5889	167.45599	medium_airport
+LIF	NC	Lifou	-20.77456	167.23933	medium_airport
+GEA	NC	Nouméa	-22.25771	166.47282	medium_airport
+MEE	NC	Maré	-21.48244	168.03847	medium_airport
+TOU	NC	Touho	-20.79013	165.25952	medium_airport
+UVE	NC	Ouvéa	-20.64093	166.57302	medium_airport
+NOU	NC	Nouméa (La Tontouta)	-22.0146	166.213	large_airport
+AKL	NZ	Auckland	-37.01199	174.78633	large_airport
+TUO	NZ	Taupo	-38.7397	176.084	medium_airport
+CHC	NZ	Christchurch	-43.48903	172.53206	large_airport
+CHT	NZ	Te One	-43.81189	-176.46514	medium_airport
+DUD	NZ	Dunedin	-45.92902	170.19776	medium_airport
+GIS	NZ	Gisborne	-38.6633	177.978	medium_airport
+HKK	NZ		-42.7136	170.985	medium_airport
+HLZ	NZ	Hamilton	-37.86696	175.33195	medium_airport
+KKE	NZ	Kerikeri	-35.25915	173.91332	medium_airport
+KAT	NZ	Awanui	-35.06984	173.28705	medium_airport
+NPL	NZ	New Plymouth	-39.0086	174.179	medium_airport
+NPE	NZ	Napier	-39.4658	176.86999	medium_airport
+NSN	NZ	Nelson	-41.29671	173.22432	medium_airport
+IVC	NZ	Invercargill	-46.4124	168.313	medium_airport
+PMR	NZ	Palmerston North	-40.3206	175.617	medium_airport
+ZQN	NZ	Queenstown	-45.0192	168.74638	large_airport
+ROT	NZ	Rotorua	-38.1092	176.317	medium_airport
+TRG	NZ	Tauranga	-37.6719	176.196	medium_airport
+TIU	NZ		-44.3028	171.22501	medium_airport
+BHE	NZ	Blenheim	-41.5183	173.87	medium_airport
+WKA	NZ	Wanaka	-44.72209	169.24629	medium_airport
+WHK	NZ	Whakatāne	-37.92222	176.91696	medium_airport
+WLG	NZ	Wellington	-41.32684	174.80686	large_airport
+WRE	NZ	Whangarei	-35.76925	174.36371	medium_airport
+WSZ	NZ	Westport	-41.73711	171.57903	medium_airport
+WAG	NZ	Wanganui	-39.96347	175.02444	medium_airport
+HEA	AF	Guzara	34.21	62.2283	large_airport
+KBL	AF	Kabul	34.5659	69.2123	large_airport
+KDH	AF	Kandahar	31.50577	65.84796	large_airport
+KHT	AF	Khost	33.2846	69.80734	medium_airport
+MZR	AF	Mazar-i-Sharif	36.70412	67.21046	large_airport
+BAH	BH	Manama	26.2673	50.63764	large_airport
+OCS	GQ	Corisco Island	0.91094	9.33027	large_airport
+AHB	SA	Abha	18.2404	42.6566	large_airport
+HOF	SA	Hofuf	25.2853	49.4852	large_airport
+ULH	SA	Al-Ula	26.48363	38.11705	large_airport
+ABT	SA	Al-Baha	20.29851	41.63615	medium_airport
+BHH	SA	Bisha	19.9844	42.6209	medium_airport
+DMM	SA	Ad Dammam	26.4691	49.79821	large_airport
+DWD	SA	Dawadmi	24.4499	44.1212	medium_airport
+GIZ	SA	Jizan	16.9011	42.5858	medium_airport
+ELQ	SA	Qassim	26.3028	43.7744	large_airport
+URY	SA	Gurayat	31.41241	37.2789	medium_airport
+HAS	SA	Hail	27.4379	41.6863	large_airport
+JED	SA	Jeddah	21.68024	39.15744	large_airport
+KMC	SA	King Khaled Military City	27.9009	45.5282	medium_airport
+MED	SA	Medina	24.5534	39.7051	large_airport
+EAM	SA	Najran	17.6114	44.4192	medium_airport
+NUM	SA	Sharma	27.92426	35.29358	large_airport
+AQI	SA	Qaisumah	28.33573	46.12711	large_airport
+RAH	SA	Rafha	29.6264	43.4906	medium_airport
+RUH	SA	Riyadh	24.9576	46.6988	large_airport
+RAE	SA	Arar	30.9066	41.1382	medium_airport
+SHW	SA	Sharurah	17.4669	47.1214	medium_airport
+AJF	SA	Al-Jawf	29.7833	40.1009	large_airport
+TUU	SA	Tabuk	28.3711	36.62486	large_airport
+TIF	SA	Taif	21.48474	40.54407	large_airport
+TUI	SA	Turaif	31.69219	38.73154	medium_airport
+WAE	SA	Wadi Al Dawasir	20.5043	45.1996	medium_airport
+EJH	SA	Al Wajh	26.1986	36.4764	medium_airport
+YNB	SA	Yanbu	24.1442	38.0634	large_airport
+ABD	IR	Abadan	30.36789	48.23007	large_airport
+DEF	IR	Dezful	32.4344	48.3976	medium_airport
+GCH	IR	Gachsaran	30.33387	50.8338	medium_airport
+MRX	IR	Mahshahr	30.5562	49.1519	medium_airport
+AWZ	IR	Ahvaz	31.3364	48.76379	large_airport
+AEU	IR	Abu Musa	25.8757	55.033	medium_airport
+BUZ	IR	Bushehr	28.9448	50.8346	medium_airport
+KIH	IR	Kish Island	26.52543	53.98046	large_airport
+BDH	IR	Bandar Lengeh	26.53228	54.82484	medium_airport
+PGU	IR	Khiyaroo	27.3796	52.7377	medium_airport
+KHK	IR	Khark	29.2605	50.32219	medium_airport
+KSH	IR	Kermanshah	34.3459	47.1581	medium_airport
+KHD	IR		33.4354	48.2829	medium_airport
+SDG	IR		35.2459	47.0092	medium_airport
+KKS	IR	Kashan	33.8953	51.577	medium_airport
+IFN	IR	Isfahan	32.75514	51.88388	large_airport
+RAS	IR	Rasht	37.32333	49.61778	medium_airport
+HDM	IR	Hamadan	34.86642	48.56069	medium_airport
+IKA	IR	Tehran	35.4161	51.1522	large_airport
+THR	IR	Tehran	35.68917	51.31439	large_airport
+PYK	IR	Karaj	35.7761	50.8267	large_airport
+BND	IR	Bandar Abbas	27.2183	56.3778	large_airport
+KER	IR	Kerman	30.27128	56.94969	large_airport
+BXR	IR	Bam	29.0842	58.45	medium_airport
+GSM	IR	Qeshm(Dayrestan)	26.75464	55.90235	large_airport
+RJN	IR	Rafsanjan	30.29835	56.04898	medium_airport
+XBJ	IR	Birjand	32.89652	59.28126	large_airport
+MHD	IR	Mashhad	36.23482	59.64295	large_airport
+BJB	IR	Bojnord	37.493	57.3082	medium_airport
+AFZ	IR	Sabzevar	36.1681	57.5952	medium_airport
+NSH	IR	Nowshahr	36.66429	51.46273	medium_airport
+RZR	IR	Ramsar	36.90701	50.68732	medium_airport
+SRY	IR	Sari	36.64441	53.18876	medium_airport
+LRR	IR	Lar	27.6747	54.3833	medium_airport
+LFM	IR	Lamerd	27.3727	53.1888	medium_airport
+SYZ	IR	Shiraz	29.5392	52.5898	large_airport
+ADU	IR	Ardabil	38.3257	48.4244	medium_airport
+OMH	IR	Urmia	37.6681	45.0687	medium_airport
+TBZ	IR	Tabriz	38.1339	46.235	large_airport
+AZD	IR	Yazd	31.9049	54.2765	medium_airport
+ZBR	IR	Konarak	25.44319	60.38217	medium_airport
+ZAH	IR	Zahedan	29.4757	60.9062	large_airport
+AMM	JO	Amman	31.7226	35.9932	large_airport
+ADJ	JO	Amman	31.9727	35.9916	large_airport
+AQJ	JO	Aqaba	29.6116	35.0181	large_airport
+KWI	KW	Kuwait City	29.22449	47.96981	large_airport
+BEY	LB	Beirut	33.81983	35.48744	large_airport
+DQM	OM	Duqm	19.50194	57.63417	large_airport
+AUH	AE	Abu Dhabi	24.44097	54.64924	large_airport
+AAN	AE	Al Ain	24.2617	55.6092	large_airport
+DXB	AE	Dubai	25.24979	55.37099	large_airport
+DWC	AE	Dubai(Jebel Ali)	24.89617	55.16235	large_airport
+FJR	AE	Fujairah	25.10841	56.32806	large_airport
+RKT	AE	Ras Al Khaimah	25.6135	55.9388	large_airport
+SHJ	AE	Sharjah	25.3286	55.5172	large_airport
+KHS	OM	Khasab	26.171	56.2406	medium_airport
+MCT	OM	Muscat/Seeb	23.60022	58.28527	large_airport
+SLL	OM	Salalah	17.0387	54.0913	large_airport
+OHS	OM	Suhar	24.38604	56.62541	large_airport
+BHV	PK	Bahawalpur	29.3481	71.718	medium_airport
+CJL	PK	Chitral	35.88621	71.79992	medium_airport
+DEA	PK	Dera Ghazi Khan	29.961	70.4859	medium_airport
+LYP	PK	Faisalabad	31.36492	72.99532	large_airport
+GWD	PK	Gurandani	25.29673	62.49882	large_airport
+GIL	PK	Gilgit	35.9188	74.3336	medium_airport
+ISB	PK	Attock	33.549	72.82566	large_airport
+KHI	PK	Karachi	24.9065	67.1608	large_airport
+LHE	PK	Lahore	31.5216	74.4036	large_airport
+MUX	PK	Multan	30.2032	71.4191	large_airport
+WNS	PK	Nawabashah	26.2194	68.3901	medium_airport
+PEW	PK	Peshawar	33.9939	71.5146	large_airport
+UET	PK	Quetta	30.2514	66.9378	large_airport
+RYK	PK	Rahim Yar Khan	28.3839	70.2796	medium_airport
+KDU	PK	Skardu	35.33866	75.53865	large_airport
+SKZ	PK	Sukkur	27.722	68.7917	medium_airport
+SKT	PK	Sialkot	32.53594	74.36462	large_airport
+TUK	PK	Turbat	25.98477	63.02886	large_airport
+PZH	PK	Fort Sandeman	31.3584	69.4636	medium_airport
+BGW	IQ	Baghdad	33.2625	44.2346	large_airport
+EBL	IQ	Arbil	36.23605	43.94662	large_airport
+KIK	IQ	Kirkuk	35.4695	44.3489	large_airport
+BSR	IQ	Basra	30.5491	47.6621	large_airport
+NJF	IQ	Najaf	31.99112	44.40502	large_airport
+ISU	IQ	Sulaymaniyah	35.56049	45.31514	medium_airport
+ALP	SY	Aleppo	36.18126	37.22687	large_airport
+DAM	SY	Damascus	33.4115	36.5156	large_airport
+KAC	SY	Qamishli	37.0206	41.1914	medium_airport
+LTK	SY	Latakia	35.4011	35.9487	medium_airport
+DOH	QA	Doha	25.27306	51.60806	large_airport
+ADE	YE	Aden	12.82956	45.02998	large_airport
+AAY	YE	Al Ghaydah	16.19334	52.17419	medium_airport
+RIY	YE	Mukalla(Riyan)	14.66224	49.37529	large_airport
+SAH	YE	Sanaa	15.4763	44.2197	large_airport
+SCT	YE	Mori	12.63209	53.90617	medium_airport
+GXF	YE	Seiyun	15.96589	48.78815	large_airport
+TAI	YE	Taiz	13.686	44.1391	medium_airport
+BTI	US	Barter Island	70.134	-143.582	medium_airport
+BET	US	Bethel	60.7798	-161.838	medium_airport
+BRW	US	Utqiaġvik	71.2854	-156.76601	medium_airport
+CDB	US	Cold Bay	55.20787	-162.72503	medium_airport
+CDV	US	Cordova	60.4918	-145.478	medium_airport
+DRG	US	Deering	66.0689	-162.76691	medium_airport
+ADK	US	Adak	51.88356	-176.64278	medium_airport
+DLG	US	Dillingham	59.0447	-158.505	medium_airport
+ADQ	US	Kodiak	57.75	-152.494	medium_airport
+DUT	US	Unalaska	53.89881	-166.545	medium_airport
+EMK	US	Emmonak	62.7861	-164.491	medium_airport
+ENA	US	Kenai	60.57095	-151.24517	medium_airport
+FAI	US	Fairbanks	64.8151	-147.856	medium_airport
+ABL	US	Ambler	67.10553	-157.85534	medium_airport
+GAL	US	Galena	64.7362	-156.937	medium_airport
+GKN	US	Gulkana	62.15586	-145.45466	medium_airport
+GAM	US	Gambell	63.76769	-171.7333	medium_airport
+GST	US	Gustavus	58.4253	-135.707	medium_airport
+HCR	US	Holy Cross	62.1883	-159.77499	medium_airport
+HSL	US	Huslia	65.6979	-156.351	medium_airport
+HNS	US	Haines	59.24392	-135.52392	medium_airport
+HOM	US	Homer	59.64446	-151.47923	medium_airport
+EGX	US	Egegik	58.18439	-157.37487	medium_airport
+IAN	US	Kiana	66.97613	-160.43901	medium_airport
+ILI	US	Iliamna	59.7544	-154.911	medium_airport
+UTO	US	Utopia Creek	65.9928	-153.70399	medium_airport
+JNU	US	Juneau	58.35493	-134.57442	medium_airport
+AKN	US	King Salmon	58.67784	-156.65196	medium_airport
+AKP	US	Anaktuvuk Pass	68.1336	-151.743	medium_airport
+KTN	US	Ketchikan	55.3556	-131.714	medium_airport
+KLW	US	Klawock	55.5792	-133.076	medium_airport
+LUR	US	Cape Lisburne	68.8751	-166.11	medium_airport
+MCG	US	McGrath	62.9529	-155.606	medium_airport
+MRI	US	Anchorage	61.21279	-149.84399	medium_airport
+MYU	US	Mekoryuk	60.37234	-166.26975	medium_airport
+ANC	US	Anchorage	61.179	-149.99256	large_airport
+ANI	US	Aniak	61.5816	-159.543	medium_airport
+ANV	US	Anvik	62.6467	-160.19099	medium_airport
+OME	US	Nome	64.5122	-165.44501	medium_airport
+ORT	US	Northway	62.9613	-141.929	medium_airport
+OTZ	US	Kotzebue	66.8847	-162.599	medium_airport
+STG	US	St George	56.57735	-169.66382	medium_airport
+PSG	US	Petersburg	56.8017	-132.94501	medium_airport
+PTH	US	Port Heiden	56.95789	-158.63022	medium_airport
+PTU	US	Platinum	59.01767	-161.82793	medium_airport
+NUI	US	Nuiqsut	70.21	-151.006	medium_airport
+ARC	US	Arctic Village	68.1147	-145.57899	medium_airport
+RBY	US	Ruby	64.7272	-155.47	medium_airport
+SVA	US	Savoonga	63.6864	-170.493	medium_airport
+SCC	US	Deadhorse	70.1947	-148.465	medium_airport
+SDP	US	Sand Point	55.31391	-160.5221	medium_airport
+SIT	US	Sitka	57.0471	-135.362	medium_airport
+SNP	US	St Paul Island	57.16631	-170.22255	medium_airport
+ATK	US	Atqasuk	70.46704	-157.43601	medium_airport
+UNK	US	Unalakleet	63.8884	-160.799	medium_airport
+VDZ	US	Valdez	61.13271	-146.24657	medium_airport
+WRG	US	Wrangell	56.4843	-132.37	medium_airport
+AIN	US	Wainwright	70.638	-159.99499	medium_airport
+YAK	US	Yakutat	59.50872	-139.66044	medium_airport
+FYU	US	Fort Yukon	66.57165	-145.24999	medium_airport
+ROP	MP	Rota Island	14.17327	145.2411	large_airport
+SPN	MP	I Fadang, Saipan	15.11938	145.72885	medium_airport
+GUM	GU	Hagåtña	13.485	144.79728	large_airport
+TIQ	MP	Tinian Island	14.99921	145.61936	medium_airport
+HNM	US	Hana	20.7956	-156.01401	medium_airport
+JHM	US	Lahaina	20.9629	-156.673	medium_airport
+KOA	US	Kailua-Kona	19.73878	-156.0456	large_airport
+LIH	US	Lihue, Kauai	21.97439	-159.33715	large_airport
+MKK	US	Kaunakakai	21.1529	-157.09599	medium_airport
+MUE	US	Waimea (Kamuela)	20.0013	-155.668	medium_airport
+HNL	US	Honolulu, Oahu	21.31839	-157.92567	large_airport
+LNY	US	Lanai City	20.78568	-156.95132	medium_airport
+OGG	US	Kahului	20.89626	-156.43184	large_airport
+ITO	US	Hilo	19.72135	-155.04543	medium_airport
+MAJ	MH	Majuro Atoll	7.06511	171.27166	large_airport
+KWA	MH	Kwajalein	8.72012	167.73199	medium_airport
+CXI	KI	Kiritimati	1.98628	-157.35001	large_airport
+PIZ	US	Point Lay	69.7329	-163.00501	medium_airport
+TKK	FM	Weno Island	7.46187	151.843	large_airport
+PNI	FM	Pohnpei Island	6.98508	158.20992	medium_airport
+ROR	PW	Babelthuap Island	7.36697	134.54408	large_airport
+KSA	FM	Okat	5.35698	162.95799	large_airport
+YAP	FM	Yap Island	9.49891	138.08299	large_airport
+AWK	UM	Wake Island	19.28244	166.63664	medium_airport
+KNH	TW	Shang-I	24.4279	118.359	medium_airport
+LZN	TW	Matsu (Nangan)	26.15966	119.95838	medium_airport
+TTT	TW	Taitung City	22.75486	121.10179	medium_airport
+KHH	TW	Kaohsiung (Xiaogang)	22.5771	120.35	large_airport
+CYI	TW	Shuishang	23.46258	120.39054	medium_airport
+KYD	TW	Orchid Island	22.027	121.535	medium_airport
+RMQ	TW	Taichung (Qingshui)	24.2647	120.621	large_airport
+MFK	TW	Matsu (Beigan)	26.22414	120.00268	medium_airport
+TNN	TW	Tainan (Rende)	22.9504	120.206	large_airport
+MZG	TW	Huxi	23.5687	119.628	large_airport
+TSA	TW	Taipei (Songshan)	25.06724	121.55282	large_airport
+TPE	TW	Taoyuan	25.0777	121.233	large_airport
+HUN	TW	Hualien City	24.02316	121.61799	large_airport
+NRT	JP	Narita	35.76858	140.38871	large_airport
+MMJ	JP	Matsumoto	36.1668	137.923	medium_airport
+IBR	JP	Omitama	36.18146	140.41443	large_airport
+KIX	JP	Osaka	34.4273	135.244	large_airport
+SHM	JP	Shirahama	33.6622	135.364	medium_airport
+UKB	JP	Kobe	34.6328	135.224	large_airport
+TJH	JP	Toyooka	35.5128	134.787	medium_airport
+OBO	JP	Obihiro	42.7333	143.217	medium_airport
+CTS	JP	Sapporo	42.77475	141.69041	large_airport
+HKD	JP	Hakodate	41.77	140.82201	large_airport
+KUH	JP	Kushiro	43.041	144.19299	medium_airport
+MMB	JP	Ōzora	43.8806	144.164	medium_airport
+SHB	JP	Nakashibetsu	43.5775	144.96001	medium_airport
+OKD	JP	Sapporo	43.11745	141.38134	medium_airport
+WKJ	JP	Wakkanai	45.4042	141.80099	medium_airport
+AXJ	JP	Amakusa	32.4825	130.159	medium_airport
+IKI	JP	Iki	33.749	129.785	medium_airport
+UBJ	JP	Ube	33.93	131.27901	medium_airport
+TSJ	JP	Tsushima	34.2849	129.33099	medium_airport
+MBE	JP	Monbetsu	44.3039	143.40401	medium_airport
+AKJ	JP	Higashikagura	43.6708	142.44701	medium_airport
+OIR	JP	Okushiri Island	42.0717	139.433	medium_airport
+RIS	JP	Rishiri	45.242	141.186	medium_airport
+KUM	JP	Yakushima	30.3856	130.659	medium_airport
+FUJ	JP	Goto	32.6663	128.83299	medium_airport
+FUK	JP	Fukuoka	33.5859	130.451	large_airport
+TNE	JP	Tanegashima	30.6051	130.991	medium_airport
+KOJ	JP	Kagoshima	31.8034	130.71899	large_airport
+KMI	JP	Miyazaki	31.8772	131.449	large_airport
+OIT	JP	Oita	33.4794	131.737	medium_airport
+KKJ	JP	Kitakyushu	33.8459	131.035	large_airport
+HSG	JP	Saga	33.1497	130.302	large_airport
+KMJ	JP	Kumamoto	32.8373	130.855	large_airport
+NGS	JP	Nagasaki	32.9169	129.914	large_airport
+NGO	JP	Tokoname	34.8584	136.80499	large_airport
+ASJ	JP	Amami	28.4306	129.713	medium_airport
+OKE	JP	Wadomari	27.4316	128.70556	medium_airport
+KKX	JP	Kikai	28.3213	129.92799	medium_airport
+TKN	JP	Amagi	27.83638	128.88136	medium_airport
+NKM	JP	Nagoya	35.25576	136.92409	medium_airport
+KMQ	JP	Kanazawa	36.39341	136.40689	large_airport
+OKI	JP	Okinoshima	36.17839	133.32357	medium_airport
+FSZ	JP	Makinohara / Shimada	34.79502	138.19098	large_airport
+TOY	JP	Toyama	36.64842	137.18736	medium_airport
+NTQ	JP	Wajima	37.2931	136.96201	medium_airport
+HIJ	JP	Hiroshima	34.4361	132.91901	large_airport
+OKJ	JP	Okayama	34.7569	133.855	large_airport
+IZO	JP	Izumo	35.4136	132.89	medium_airport
+YGJ	JP	Yonago	35.4922	133.23599	medium_airport
+IWK	JP	Iwakuni	34.14633	132.24724	medium_airport
+KCZ	JP	Nankoku	33.54522	133.67017	large_airport
+MYJ	JP	Matsuyama	33.82689	132.70011	large_airport
+ITM	JP	Osaka	34.78085	135.44083	large_airport
+TTJ	JP	Tottori	35.53006	134.16502	medium_airport
+TKS	JP	Tokushima	34.13256	134.60782	large_airport
+TAK	JP	Takamatsu	34.21496	134.01545	large_airport
+IWJ	JP	Masuda	34.6764	131.78999	medium_airport
+AOJ	JP	Aomori	40.73378	140.68948	large_airport
+GAJ	JP	Higashine	38.4119	140.371	medium_airport
+SDS	JP	Sado	38.0602	138.414	medium_airport
+FKS	JP	Sukagawa	37.2274	140.431	medium_airport
+HNA	JP	Hanamaki	39.4286	141.135	medium_airport
+AXT	JP	Akita	39.6156	140.21899	medium_airport
+MSJ	JP	Misawa	40.7032	141.368	medium_airport
+KIJ	JP	Niigata	37.95417	139.11219	large_airport
+ONJ	JP	Kitaakita	40.1919	140.371	medium_airport
+SDJ	JP	Natori	38.1397	140.91701	large_airport
+SYO	JP	Shonai	38.8122	139.787	medium_airport
+HAC	JP	Hachijojima	33.11484	139.78564	medium_airport
+OIM	JP	Izu Oshima	34.782	139.36	medium_airport
+MYE	JP	Miyakejima	34.0736	139.56	medium_airport
+HND	JP	Tokyo	35.54968	139.78696	large_airport
+MWX	KR	Muan (Piseo-ri)	34.99141	126.38281	large_airport
+KWJ	KR	Gwangju	35.12317	126.80544	medium_airport
+KUV	KR	Gunsan	35.9038	126.616	medium_airport
+RSU	KR	Yeosu	34.8423	127.617	medium_airport
+WJU	KR	Wonju	37.43711	127.96005	medium_airport
+YNY	KR	Gonghang-ro	38.06048	128.66982	large_airport
+CJU	KR	Jeju City	33.51206	126.49255	large_airport
+PUS	KR	Busan	35.1795	128.938	large_airport
+HIN	KR	Sacheon	35.08859	128.07175	medium_airport
+USN	KR	Ulsan	35.5935	129.35201	medium_airport
+ICN	KR	Seoul	37.4691	126.451	large_airport
+GMP	KR	Seoul	37.5583	126.791	large_airport
+KPO	KR	Pohang	35.98795	129.42038	medium_airport
+TAE	KR	Daegu	35.89439	128.65699	large_airport
+CJJ	KR	Cheongju	36.71556	127.50029	large_airport
+OKA	JP	Naha	26.19244	127.6398	large_airport
+ISG	JP	Ishigaki	24.39639	124.245	medium_airport
+UEO	JP	Kumejima	26.36344	126.71384	medium_airport
+MMD	JP	Minamidaito	25.8465	131.263	medium_airport
+MMY	JP	Miyakojima	24.7828	125.295	medium_airport
+KTD	JP	Kitadaitōjima	25.9447	131.327	medium_airport
+SHI	JP	Miyakojima	24.8267	125.145	medium_airport
+TRA	JP	Tarama	24.65379	124.67545	medium_airport
+RNJ	JP	Yoron	27.04385	128.40165	medium_airport
+OGN	JP	Yonaguni	24.4673	122.97983	medium_airport
+SFS	PH	Olongapo	14.79483	120.27188	large_airport
+CRK	PH	Mabalacat	15.186	120.56	large_airport
+LAO	PH	Laoag City	18.17509	120.53101	large_airport
+DRP	PH	Legazpi	13.11191	123.67683	large_airport
+MNL	PH	Manila (Pasay)	14.5086	121.02	large_airport
+CBO	PH	Datu Odin Sinsuat	7.16475	124.20994	medium_airport
+DVO	PH	Davao	7.12552	125.646	large_airport
+BXU	PH	Butuan	8.9515	125.4788	medium_airport
+DPL	PH	Dipolog	8.60198	123.34188	medium_airport
+CGM	PH	Mambajao	9.25389	124.70911	medium_airport
+JOL	PH	Jolo	6.05367	121.011	medium_airport
+TWT	PH	Bongao	5.0482	119.74334	medium_airport
+OZC	PH	Ozamiz	8.17851	123.842	medium_airport
+PAG	PH	Pagadian	7.82563	123.45964	medium_airport
+GES	PH	General Santos	6.05721	125.09624	large_airport
+SUG	PH	Surigao City	9.75584	125.48095	medium_airport
+CGY	PH	Laguindingan	8.6122	124.4565	large_airport
+ZAM	PH	Zamboanga	6.92242	122.06	large_airport
+TAG	PH	Panglao	9.57305	123.77014	large_airport
+SJI	PH	San Jose	12.3615	121.047	medium_airport
+WNP	PH	Naga	13.5849	123.27	medium_airport
+BSO	PH	Basco	20.4513	121.98	medium_airport
+TUG	PH	Tuguegarao City	17.64337	121.73315	medium_airport
+VRC	PH	Virac	13.5764	124.206	medium_airport
+CYZ	PH	Cauayan City	16.9299	121.753	medium_airport
+TAC	PH	Tacloban City	11.22776	125.02778	medium_airport
+BCD	PH	Bacolod City	10.77624	123.01888	large_airport
+CYP	PH	Calbayog City	12.07257	124.54508	medium_airport
+DGT	PH	Dumaguete City	9.33418	123.30191	medium_airport
+MPH	PH	Caticlan	11.9245	121.954	medium_airport
+CRM	PH	Catarman	12.50161	124.63526	medium_airport
+ILO	PH	Cabatuan	10.83302	122.49336	large_airport
+MBT	PH	Masbate	12.36968	123.63009	medium_airport
+KLO	PH	Kalibo	11.6794	122.376	large_airport
+CEB	PH	Cebu City/Lapu-Lapu City	10.30926	123.97974	large_airport
+PPS	PH	Puerto Princesa	9.74204	118.75911	large_airport
+RXS	PH	Roxas City	11.5977	122.752	medium_airport
+TBH	PH	Tablas Island	12.311	122.085	medium_airport
+USU	PH	Coron	12.12186	120.1008	medium_airport
+RSI	SA	Hanak	25.62797	37.08891	large_airport
+PRA	AR	Parana	-31.7948	-60.4804	medium_airport
+ROS	AR	Rosario	-32.9036	-60.785	large_airport
+SFN	AR	Santa Fe	-31.7117	-60.8117	medium_airport
+AEP	AR	Buenos Aires	-34.55942	-58.41554	large_airport
+COR	AR	Cordoba	-31.31235	-64.20833	large_airport
+EZE	AR	Buenos Aires (Ezeiza)	-34.8222	-58.5358	large_airport
+MDZ	AR	Mendoza	-32.8317	-68.7929	large_airport
+AFA	AR	San Rafael	-34.5883	-68.4039	medium_airport
+CTC	AR	Catamarca	-28.59312	-65.7512	medium_airport
+SDE	AR	Santiago del Estero	-27.76556	-64.31	medium_airport
+IRJ	AR	La Rioja	-29.3816	-66.7958	medium_airport
+RHD	AR	Termas de Río Hondo	-27.4966	-64.93595	medium_airport
+TUC	AR	San Miguel de Tucumán	-26.8374	-65.1042	large_airport
+UAQ	AR	San Juan	-31.5715	-68.4182	medium_airport
+LUQ	AR	San Luis	-33.2732	-66.3564	medium_airport
+CNQ	AR	Corrientes	-27.4455	-58.7619	medium_airport
+RES	AR	Resistencia	-27.44991	-59.05613	large_airport
+FMA	AR	Formosa	-26.2127	-58.2281	medium_airport
+IGR	AR	Puerto Iguazu	-25.7373	-54.4734	medium_airport
+PSS	AR	Posadas	-27.3858	-55.9707	medium_airport
+SLA	AR	Salta	-24.856	-65.4862	large_airport
+JUJ	AR	San Salvador de Jujuy	-24.3928	-65.0978	large_airport
+CRD	AR	Comodoro Rivadavia	-45.78694	-67.46336	large_airport
+EQS	AR	Esquel	-42.908	-71.1395	medium_airport
+LHS	AR	Las Heras	-46.53852	-68.96532	medium_airport
+REL	AR	Rawson	-43.2105	-65.2703	medium_airport
+VDM	AR	Viedma / Carmen de Patagones	-40.8692	-63.0004	medium_airport
+PMY	AR	Puerto Madryn	-42.7592	-65.1027	medium_airport
+FTE	AR	El Calafate	-50.28027	-72.0534	medium_airport
+PUD	AR	Puerto Deseado	-47.7353	-65.9041	medium_airport
+RGA	AR	Rio Grande	-53.7777	-67.7494	medium_airport
+RGL	AR	Rio Gallegos	-51.60879	-69.30895	large_airport
+USH	AR	Ushuaia	-54.8433	-68.2958	medium_airport
+PMQ	AR	Perito Moreno	-46.5379	-70.9787	medium_airport
+BHI	AR	Bahía Blanca	-38.725	-62.1693	medium_airport
+SST	AR	Santa Teresita	-36.5423	-56.7218	medium_airport
+MDQ	AR	Mar del Plata	-37.9342	-57.5733	medium_airport
+NQN	AR	Neuquén	-38.949	-68.1557	large_airport
+NEC	AR	Necochea	-38.49075	-58.81634	medium_airport
+RSA	AR	Santa Rosa	-36.5883	-64.2757	medium_airport
+BRC	AR	San Carlos de Bariloche	-41.1512	-71.1575	large_airport
+CPC	AR	Chapelco/San Martin de los Andes	-40.0754	-71.1373	medium_airport
+JTC	BR	Bauru	-22.16076	-49.07032	medium_airport
+AQA	BR	Araraquara	-21.812	-48.133	medium_airport
+AJU	BR	Aracaju	-10.98394	-37.07287	medium_airport
+AFL	BR	Alta Floresta	-9.86639	-56.1063	medium_airport
+ARU	BR	Araçatuba	-21.14148	-50.42457	medium_airport
+AAX	BR	Araxá	-19.5632	-46.9604	medium_airport
+BEL	BR	Belém	-1.37928	-48.47621	large_airport
+BSB	BR	Brasília	-15.86917	-47.92083	large_airport
+BVB	BR	Boa Vista	2.84615	-60.69065	large_airport
+CAC	BR	Cascavel	-25.00032	-53.50121	medium_airport
+CNF	BR	Belo Horizonte	-19.63571	-43.96693	large_airport
+CGR	BR	Campo Grande	-20.47	-54.67399	medium_airport
+XAP	BR	Chapecó	-27.1342	-52.6566	medium_airport
+CKS	BR	Parauapebas	-6.11784	-50.00337	medium_airport
+CAW	BR	Campos dos Goytacazes	-21.6983	-41.3017	medium_airport
+CMG	BR	Corumbá	-19.01193	-57.67277	medium_airport
+CWB	BR	Curitiba	-25.5285	-49.1758	large_airport
+CXJ	BR	Caxias Do Sul	-29.19718	-51.18765	medium_airport
+CGB	BR	Cuiabá	-15.6529	-56.1167	large_airport
+CZS	BR	Cruzeiro Do Sul	-7.59991	-72.7695	medium_airport
+PPB	BR	Presidente Prudente	-22.1751	-51.4246	medium_airport
+MAO	BR	Manaus	-3.03861	-60.0497	large_airport
+IGU	BR	Foz do Iguaçu	-25.59417	-54.48944	large_airport
+FLN	BR	Florianópolis	-27.67028	-48.5525	large_airport
+FEN	BR	Fernando de Noronha	-3.85453	-32.42302	medium_airport
+FOR	BR	Fortaleza	-3.77583	-38.53222	large_airport
+GIG	BR	Rio De Janeiro	-22.81	-43.25056	large_airport
+GYN	BR	Goiânia	-16.632	-49.2207	large_airport
+GRU	BR	São Paulo	-23.43127	-46.46995	large_airport
+GVR	BR	Governador Valadares	-18.89588	-41.98287	medium_airport
+ATM	BR	Altamira	-3.25314	-52.25394	medium_airport
+ITB	BR	Itaituba	-4.24213	-56.00065	medium_airport
+IOS	BR	Ilhéus	-14.81593	-39.03346	medium_airport
+IPN	BR	Ipatinga	-19.4707	-42.4876	medium_airport
+IMP	BR	Imperatriz	-5.53129	-47.46	medium_airport
+JJD	BR	Cruz	-2.90643	-40.35734	medium_airport
+JDF	BR	Juiz de Fora	-21.79148	-43.38607	medium_airport
+JPA	BR	João Pessoa	-7.14869	-34.95055	large_airport
+JOI	BR	Joinville	-26.2245	-48.7974	medium_airport
+CPV	BR	Campina Grande	-7.26966	-35.89606	medium_airport
+VCP	BR	Campinas	-23.0074	-47.1345	large_airport
+LAJ	BR	Lages	-27.7821	-50.2815	medium_airport
+LDB	BR	Londrina	-23.33438	-51.12837	medium_airport
+MAB	BR	Marabá	-5.36859	-49.138	medium_airport
+MGF	BR	Maringá	-23.47606	-52.01619	medium_airport
+MOC	BR	Montes Claros	-16.70692	-43.8189	medium_airport
+MII	BR	Marília	-22.1969	-49.92648	medium_airport
+MCZ	BR	Maceió	-9.51256	-35.79184	large_airport
+MCP	BR	Macapá	0.05066	-51.0722	medium_airport
+MVF	BR	Mossoró	-5.20192	-37.3643	medium_airport
+MNX	BR	Manicoré	-5.81138	-61.2783	medium_airport
+NVT	BR	Navegantes	-26.87943	-48.65098	large_airport
+GEL	BR	Santo Ângelo	-28.2825	-54.16962	medium_airport
+POA	BR	Porto Alegre	-29.99398	-51.16748	large_airport
+PHB	BR	Parnaíba	-2.89375	-41.732	medium_airport
+PFB	BR	Passo Fundo	-28.24398	-52.32777	medium_airport
+PGZ	BR	Ponta Grossa	-25.18448	-50.14382	medium_airport
+PMW	BR	Palmas	-10.2915	-48.357	medium_airport
+PET	BR	Pelotas	-31.71719	-52.3278	medium_airport
+PNZ	BR	Petrolina	-9.36242	-40.5691	medium_airport
+PMG	BR	Ponta Porã	-22.5496	-55.7026	medium_airport
+BPS	BR	Porto Seguro	-16.43843	-39.08058	large_airport
+PVH	BR	Porto Velho	-8.70849	-63.90234	large_airport
+RBR	BR	Rio Branco	-9.86903	-67.89398	large_airport
+ROO	BR	Rondonópolis	-16.58429	-54.7248	medium_airport
+REC	BR	Recife	-8.12747	-34.92296	large_airport
+SDU	BR	Rio de Janeiro	-22.9104	-43.16282	large_airport
+RAO	BR	Ribeirão Preto	-21.13431	-47.77405	medium_airport
+NAT	BR	Natal	-5.76982	-35.36661	large_airport
+SJK	BR	São José Dos Campos	-23.2292	-45.8615	medium_airport
+SLZ	BR	São Luís	-2.58639	-44.23501	large_airport
+RIA	BR	Santa Maria	-29.7114	-53.6882	medium_airport
+STM	BR	Santarém	-2.42242	-54.79306	medium_airport
+CGH	BR	São Paulo	-23.62766	-46.6546	large_airport
+SJP	BR	São José do Rio Preto	-20.81711	-49.40696	medium_airport
+SSA	BR	Salvador	-12.90861	-38.3225	large_airport
+TMT	BR	Oriximiná	-1.4896	-56.3968	medium_airport
+THE	BR	Teresina	-5.06025	-42.82371	medium_airport
+TFF	BR	Tefé	-3.38294	-64.7241	medium_airport
+TBT	BR	Tabatinga	-4.25567	-69.9358	medium_airport
+TUR	BR	Tucuruí	-3.78601	-49.7203	medium_airport
+SJL	BR	São Gabriel da Cachoeira	-0.14835	-66.9855	medium_airport
+PAV	BR	Paulo Afonso	-9.40088	-38.2506	medium_airport
+URG	BR	Uruguaiana	-29.7822	-57.0382	medium_airport
+UDI	BR	Uberlândia	-18.88358	-48.22594	medium_airport
+UBA	BR	Uberaba	-19.76504	-47.9648	medium_airport
+BVH	BR	Vilhena	-12.6944	-60.0983	medium_airport
+VIX	BR	Vitória	-20.258	-40.285	large_airport
+IZA	BR	Juiz de Fora	-21.51309	-43.17307	medium_airport
+ARI	CL	Arica	-18.3485	-70.3387	medium_airport
+CPO	CL	Copiapo	-27.2612	-70.7792	medium_airport
+BBA	CL	Balmaceda	-45.91597	-71.6895	medium_airport
+CJC	CL	Calama	-22.4982	-68.9036	medium_airport
+PUQ	CL	Punta Arenas	-53.0026	-70.8546	large_airport
+IQQ	CL	Iquique	-20.53627	-70.18137	large_airport
+SCL	CL	Santiago	-33.39025	-70.7947	large_airport
+ESR	CL	El Salvador	-26.3111	-69.7652	medium_airport
+ANF	CL	Antofagasta	-23.44527	-70.44523	large_airport
+CCP	CL	Concepcion	-36.77235	-73.06283	large_airport
+IPC	CL	Isla De Pascua	-27.16541	-109.42103	large_airport
+ZOS	CL	Osorno	-40.6112	-73.061	medium_airport
+PNT	CL	Puerto Natales	-51.67067	-72.52908	medium_airport
+ZCO	CL	Temuco	-38.9259	-72.6515	large_airport
+LSC	CL	La Serena-Coquimbo	-29.9162	-71.1995	medium_airport
+PMC	CL	Puerto Montt	-41.44309	-73.09407	large_airport
+ZAL	CL	Valdivia	-39.65	-73.0861	medium_airport
+OCC	EC	Coca	-0.46289	-76.9868	medium_airport
+CUE	EC	Cuenca	-2.88947	-78.9844	medium_airport
+GPS	EC	Isla Baltra	-0.45376	-90.2659	medium_airport
+GYE	EC	Guayaquil	-2.15742	-79.8836	large_airport
+LTX	EC	Latacunga	-0.90683	-78.6158	medium_airport
+XMS	EC	Macas	-2.29917	-78.1208	medium_airport
+MEC	EC	Manta	-0.94608	-80.6788	medium_airport
+UIO	EC	Quito	-0.1254	-78.35431	large_airport
+ETR	EC	Santa Rosa	-3.44199	-79.99696	medium_airport
+SNC	EC	Salinas/La Libertad	-2.21006	-80.98507	large_airport
+ESM	EC	Tachina	0.97852	-79.6266	large_airport
+TUA	EC	Tulcán	0.80951	-77.7081	medium_airport
+ASU	PY	Asunción	-25.24016	-57.51923	large_airport
+ENO	PY	Encarnación	-27.22754	-55.83758	large_airport
+AGT	PY	Ciudad del Este	-25.4555	-54.8436	large_airport
+AXM	CO	Armenia	4.45278	-75.7664	medium_airport
+PUU	CO	Puerto Asís	0.50523	-76.5008	medium_airport
+BGA	CO	Bucaramanga	7.1265	-73.1848	medium_airport
+BOG	CO	Bogota	4.70159	-74.1469	large_airport
+BAQ	CO	Barranquilla	10.8896	-74.7808	large_airport
+BSC	CO	Bahía Solano	6.20292	-77.3947	medium_airport
+BUN	CO	Buenaventura	3.81963	-76.9898	medium_airport
+CUC	CO	Cúcuta	7.92757	-72.5115	medium_airport
+CTG	CO	Cartagena	10.4424	-75.513	large_airport
+CLO	CO	Cali	3.54272	-76.3819	large_airport
+TCO	CO	Tumaco	1.81442	-78.7492	medium_airport
+CZU	CO	Corozal	9.33274	-75.2856	medium_airport
+EJA	CO	Barrancabermeja	7.02433	-73.8068	medium_airport
+FLA	CO	Florencia	1.58919	-75.5644	medium_airport
+GPI	CO	Guapi	2.57013	-77.89797	medium_airport
+IBE	CO	Ibagué	4.42161	-75.1333	medium_airport
+IPI	CO	Ipiales	0.86195	-77.67178	medium_airport
+APO	CO	Carepa	7.81196	-76.7164	medium_airport
+LET	CO	Leticia	-4.19115	-69.942	medium_airport
+EOH	CO	Medellín	6.21969	-75.5906	medium_airport
+MTR	CO	Montería	8.82374	-75.8258	medium_airport
+MVP	CO	Mitú	1.25366	-70.2339	medium_airport
+MZL	CO	Manizales	5.0296	-75.4647	medium_airport
+NVA	CO	Neiva	2.95015	-75.294	medium_airport
+PCR	CO	Puerto Carreño	6.18472	-67.4932	medium_airport
+PDA	CO	Puerto Inírida	3.85353	-67.9062	medium_airport
+PEI	CO	Pereira	4.81267	-75.7395	medium_airport
+PPN	CO	Popayán	2.45436	-76.60925	medium_airport
+PSO	CO	Chachagüí	1.39672	-77.29093	medium_airport
+PVA	CO	Providencia	13.35746	-81.35798	medium_airport
+MDE	CO	Medellín	6.16454	-75.4231	large_airport
+RCH	CO	Riohacha	11.5262	-72.926	medium_airport
+SJE	CO	San José Del Guaviare	2.57969	-72.6394	medium_airport
+SMR	CO	Santa Marta	11.1196	-74.2306	medium_airport
+ADZ	CO	San Andrés	12.5836	-81.7112	large_airport
+SVI	CO	San Vicente Del Caguán	2.15217	-74.7663	medium_airport
+TME	CO	Tame	6.45108	-71.7603	medium_airport
+AUC	CO	Arauca	7.06888	-70.7369	medium_airport
+UIB	CO	Quibdó	5.69076	-76.6412	medium_airport
+VUP	CO	Valledupar	10.435	-73.2495	medium_airport
+VVC	CO	Villavicencio	4.16787	-73.6138	medium_airport
+EYP	CO	Yopal	5.31911	-72.384	medium_airport
+SRE	BO	Sucre	-19.24684	-65.14961	large_airport
+CBB	BO	Cochabamba	-17.42111	-66.1771	large_airport
+CIJ	BO	Cobija	-11.03911	-68.78277	medium_airport
+SRZ	BO	Santa Cruz	-17.8116	-63.1715	medium_airport
+GYA	BO	Guayaramerín	-10.88856	-65.38096	medium_airport
+LPB	BO	La Paz / El Alto	-16.51027	-68.18942	large_airport
+ORU	BO	Oruro	-17.95615	-67.07583	large_airport
+PSZ	BO	Puerto Suárez	-18.9753	-57.8206	medium_airport
+RIB	BO	Riberalta	-11.00935	-66.07547	medium_airport
+TJA	BO	Tarija	-21.5557	-64.7013	medium_airport
+TDD	BO	Trinidad	-14.8187	-64.918	medium_airport
+UYU	BO	Quijarro	-20.4413	-66.85755	large_airport
+VVI	BO	Santa Cruz	-17.6448	-63.1354	large_airport
+PBM	SR	Paramaribo	5.45283	-55.1878	large_airport
+CAY	GF	Matoury	4.81996	-52.36133	large_airport
+MPY	GF	Maripasoula	3.65591	-54.03943	medium_airport
+LDX	GF	Saint-Laurent-du-Maroni	5.48189	-54.03496	medium_airport
+PCL	PE	Pucallpa	-8.37806	-74.57449	large_airport
+CHM	PE	Chimbote	-9.14961	-78.5238	medium_airport
+CIX	PE	Chiclayo	-6.78922	-79.82825	large_airport
+AYP	PE	Ayacucho	-13.1548	-74.2044	medium_airport
+LIM	PE	Lima	-12.0219	-77.11431	large_airport
+JAE	PE	Jaén	-5.59248	-78.774	medium_airport
+JAU	PE	Jauja	-11.7831	-75.4734	medium_airport
+JUL	PE	Juliaca	-15.46769	-70.15653	large_airport
+CJA	PE	Cajamarca	-7.13918	-78.4894	medium_airport
+ILQ	PE	Ilo	-17.695	-71.344	medium_airport
+TBP	PE	Tumbes	-3.55207	-80.38109	medium_airport
+YMS	PE	Yurimaguas	-5.89377	-76.1182	medium_airport
+HUU	PE	Huánuco	-9.87881	-76.2048	medium_airport
+CHH	PE	Chachapoyas	-6.20191	-77.85619	medium_airport
+IQT	PE	Iquitos	-3.78474	-73.3088	large_airport
+AQP	PE	Arequipa	-16.34079	-71.56949	large_airport
+TRU	PE	Trujillo	-8.08238	-79.10882	large_airport
+TPP	PE	Tarapoto	-6.50874	-76.3732	medium_airport
+TCQ	PE	Tacna	-18.0533	-70.2758	medium_airport
+PEM	PE	Puerto Maldonado	-12.6136	-69.2286	medium_airport
+PIU	PE	Piura	-5.20575	-80.6164	medium_airport
+TYL	PE	Talara	-4.57664	-81.2541	medium_airport
+NZC	PE	Nazca	-14.854	-74.9615	medium_airport
+CUZ	PE	Cusco	-13.5357	-71.9388	large_airport
+PDP	UY	Punta del Este	-34.8551	-55.0943	medium_airport
+MVD	UY	Ciudad de la Costa	-34.83565	-56.0265	large_airport
+RVY	UY	Rivera/Santana do Livramento	-30.9746	-55.4762	medium_airport
+BLA	VE	Barcelona	10.11111	-64.69222	large_airport
+BNS	VE	Barinas	8.615	-70.21417	medium_airport
+BRM	VE	Barquisimeto	10.04275	-69.35862	large_airport
+CAJ	VE	Canaima	6.23199	-62.85485	medium_airport
+CUP	VE	Carúpano	10.66001	-63.26168	medium_airport
+CZE	VE	Coro	11.41494	-69.6809	medium_airport
+CUM	VE	Cumaná	10.45033	-64.13047	medium_airport
+LSP	VE	Paraguaná	11.78078	-70.1515	medium_airport
+MAR	VE	Maracaibo	10.55754	-71.72931	large_airport
+PMV	VE	Isla Margarita	10.9126	-63.9666	large_airport
+CCS	VE	Maiquetía	10.60221	-66.99117	large_airport
+MUN	VE	Maturín	9.74902	-63.15335	medium_airport
+PZO	VE	Guyana City	8.28853	-62.7604	large_airport
+SVZ	VE	San Antonio del Tachira	7.84081	-72.43988	medium_airport
+SNV	VE	Santa Elena de Uairén	4.5547	-61.14523	medium_airport
+STD	VE	Santo Domingo	7.56538	-72.0351	medium_airport
+SOM	VE	El Tigre	8.94515	-64.15108	medium_airport
+VLN	VE	Valencia	10.14973	-67.9284	large_airport
+VIG	VE	El Vigía	8.62414	-71.67267	medium_airport
+VLV	VE	Valera	9.34048	-70.58406	medium_airport
+AUX	BR	Araguaína	-7.22787	-48.2405	medium_airport
+GEO	GY	Georgetown	6.49855	-58.2541	large_airport
+OGL	GY	Ogle	6.80588	-58.10766	medium_airport
+KAI	GY	Kaieteur Falls	5.17735	-59.48898	medium_airport
+LTM	GY	Lethem	3.37276	-59.7894	medium_airport
+ANU	AG	Osbourn	17.1367	-61.7927	large_airport
+BGI	BB	Bridgetown	13.07467	-59.49103	large_airport
+DCF	DM	Canefield	15.33669	-61.39211	medium_airport
+DOM	DM	Marigot	15.54667	-61.30108	medium_airport
+FDF	MQ	Fort-de-France	14.591	-61.0032	large_airport
+SFG	MF	Grand Case	18.10006	-63.04744	medium_airport
+SBH	BL	Gustavia	17.9044	-62.84333	medium_airport
+GBJ	GP	Grand-Bourg	15.86893	-61.27009	medium_airport
+PTP	GP	Pointe-à-Pitre	16.26544	-61.53275	large_airport
+GND	GD	Saint George's	12.004	-61.7853	large_airport
+STT	VI	Charlotte Amalie	18.33724	-64.97335	large_airport
+STX	VI	Christiansted	17.70141	-64.80261	medium_airport
+BQN	PR	Aguadilla	18.4949	-67.1294	medium_airport
+CPX	PR	Culebra	18.31295	-65.30389	medium_airport
+SIG	PR	San Juan	18.4568	-66.0981	medium_airport
+MAZ	PR	Mayaguez	18.2557	-67.1485	medium_airport
+PSE	PR	Ponce	18.0083	-66.563	medium_airport
+NRR	PR	Ceiba	18.24726	-65.63979	medium_airport
+SJU	PR	San Juan	18.4394	-66.0018	large_airport
+VQS	PR	Vieques	18.1348	-65.4936	medium_airport
+SKB	KN	Basseterre	17.31085	-62.71912	large_airport
+NEV	KN	Charlestown	17.2057	-62.5899	medium_airport
+SLU	LC	Castries	14.0202	-60.9929	medium_airport
+UVF	LC	Vieux Fort	13.7332	-60.9526	large_airport
+BKN	TM	Balkanabat	39.68105	54.20601	medium_airport
+AUA	AW	Oranjestad	12.50106	-70.01428	large_airport
+BON	BQ	Kralendijk	12.131	-68.2685	large_airport
+CUR	CW	Willemstad	12.1889	-68.9598	large_airport
+EUX	BQ	Oranjestad	17.4965	-62.9794	medium_airport
+SXM	SX	Sint Maarten	18.041	-63.1089	large_airport
+SAB	BQ	Zion's Hill	17.64533	-63.22051	medium_airport
+AXA	AI	The Valley	18.20477	-63.05383	medium_airport
+MNI	MS	Gerald's Park	16.79183	-62.1932	large_airport
+TAB	TT	Scarborough	11.14957	-60.8313	large_airport
+POS	TT	Port of Spain	10.59535	-61.33757	large_airport
+EIS	VG	Beef Island	18.44549	-64.54171	large_airport
+VIJ	VG	Spanish Town	18.44663	-64.42793	medium_airport
+SVD	VC	Kingstown	13.15972	-61.1488	large_airport
+BQU	VC	Bequia	12.9884	-61.262	medium_airport
+CIW	VC	Canouan	12.699	-61.3424	medium_airport
+MQS	VC	Lovell	12.8879	-61.1802	medium_airport
+UNI	VC	Union Island	12.60013	-61.41195	medium_airport
+BDA	BM	Hamilton	32.3638	-64.67824	large_airport
+ALA	KZ	Almaty	43.35427	77.04283	large_airport
+BXH	KZ	Balkhash	46.89425	75.00453	medium_airport
+TDK	KZ	Taldykorgan	45.12255	78.44276	medium_airport
+NQZ	KZ	Astana	51.02703	71.46709	large_airport
+KOV	KZ	Kokshetau	53.3291	69.5946	large_airport
+PPK	KZ	Petropavl	54.77562	69.18742	large_airport
+DMB	KZ	Taraz	42.8536	71.3036	large_airport
+BSZ	KG	Bishkek	43.0613	74.4776	large_airport
+OSS	KG	Osh	40.609	72.7933	large_airport
+IKG	KG	Karakol	42.5081	78.4078	medium_airport
+CIT	KZ	Shymkent	42.36502	69.47564	large_airport
+HSA	KZ	Turkıstan	43.31109	68.55035	large_airport
+DZN	KZ	Zhezkazgan	47.70895	67.73809	large_airport
+KGF	KZ	Karaganda	49.6708	73.3344	large_airport
+BXY	KZ	Baikonur	45.62199	63.21077	large_airport
+KZO	KZ	Kyzylorda	44.7069	65.5925	large_airport
+URA	KZ	Uralsk	51.15198	51.54365	large_airport
+UKK	KZ	Ust-Kamenogorsk (Oskemen)	50.03503	82.49606	large_airport
+PWQ	KZ	Pavlodar	52.19498	77.07309	large_airport
+PLX	KZ	Semey	50.3513	80.2344	large_airport
+SCO	KZ	Aktau	43.86009	51.09086	large_airport
+GUW	KZ	Atyrau	47.12132	51.82034	large_airport
+AKX	KZ	Aktobe	50.24812	57.20414	large_airport
+KSN	KZ	Kostanay	53.2069	63.5503	large_airport
+GYD	AZ	Baku	40.47278	50.05093	large_airport
+GNJ	AZ	Ganja	40.73869	46.32038	large_airport
+NAJ	AZ	Nakhchivan	39.1888	45.4584	large_airport
+GBB	AZ	Gabala	40.80862	47.72539	medium_airport
+LHL	AZ	Lachin	39.88379	46.36314	medium_airport
+IKU	KG	Tamchy	42.58558	76.70118	large_airport
+LWN	AM	Gyumri	40.7504	43.8593	large_airport
+EVN	AM	Yerevan	40.14894	44.39789	large_airport
+YKS	RU	Yakutsk	62.0933	129.771	large_airport
+NER	RU	Neryungri	56.9139	124.914	medium_airport
+MQJ	RU	Khonuu	66.45086	143.26155	medium_airport
+OLZ	RU	Olyokminsk	60.40183	120.47609	medium_airport
+USR	RU	Ust-Nera	64.55	143.115	medium_airport
+VYI	RU	Vilyuisk	63.75667	121.69334	medium_airport
+ULK	RU	Lensk	60.72359	114.82532	medium_airport
+PYJ	RU	Yakutia	66.4004	112.03	medium_airport
+MJZ	RU	Mirny	62.5347	114.039	medium_airport
+SYS	RU	Saskylakh	71.9279	114.08	medium_airport
+SEK	RU	Srednekolymsk	67.4805	153.7364	medium_airport
+CKH	RU	Chokurdah	70.6231	147.90199	medium_airport
+CYX	RU	Cherskiy	68.7406	161.338	medium_airport
+IKS	RU	Tiksi	71.6977	128.903	medium_airport
+ZKP	RU	Zyryanka	65.7485	150.8889	medium_airport
+ZIX	RU	Zhigansk	66.7965	123.361	medium_airport
+KHX	UG	Kihihi	-0.7165	29.6997	medium_airport
+KUT	GE	Kopitnari	42.17745	42.48535	large_airport
+BUS	GE	Batumi	41.60939	41.60032	large_airport
+SUI	GE	Sukhumi	42.8582	41.1281	large_airport
+TBS	GE	Tbilisi	41.6692	44.9547	large_airport
+BQS	RU	Blagoveschensk	50.42672	127.4155	medium_airport
+KHV	RU	Khabarovsk	48.52834	135.18859	medium_airport
+KXK	RU	Komsomolsk-on-Amur	50.409	136.93401	medium_airport
+DYR	RU	Anadyr	64.7349	177.741	medium_airport
+KPW	RU	Keperveem	67.845	166.14	medium_airport
+GDX	RU	Magadan	59.911	150.72	medium_airport
+PWE	RU	Apapelgino	69.7833	170.597	medium_airport
+NLI	RU	Nikolayevsk-na-Amure Airport	53.155	140.64999	medium_airport
+OHO	RU	Okhotsk	59.41007	143.0565	medium_airport
+PKC	RU	Petropavlovsk-Kamchatsky	53.16872	158.45107	large_airport
+UUS	RU	Yuzhno-Sakhalinsk	46.88546	142.71747	large_airport
+VVO	RU	Artyom	43.39626	132.14816	large_airport
+HTA	RU	Chita	52.02484	113.30584	large_airport
+BTK	RU	Bratsk	56.3696	101.70182	medium_airport
+IKT	RU	Irkutsk	52.26671	104.39556	large_airport
+UKX	RU	Ust-Kut	56.8567	105.73	medium_airport
+UUD	RU	Ulan Ude	51.80861	107.43965	large_airport
+ARH	RU	Archangelsk	64.6003	40.7167	medium_airport
+NNM	RU	Naryan Mar	67.64	53.1219	medium_airport
+AMV	RU	Amderma	69.76371	61.55671	medium_airport
+KSZ	RU	Kotlas	61.2358	46.6975	medium_airport
+LED	RU	St. Petersburg	59.8003	30.2625	large_airport
+MMK	RU	Murmansk	68.7817	32.7508	large_airport
+PKV	RU	Pskov	57.78132	28.39384	medium_airport
+PES	RU	Petrozavodsk	61.8852	34.1547	medium_airport
+CEE	RU	Cherepovets	59.2736	38.0158	medium_airport
+VUS	RU	Velikiy Ustyug	60.7883	46.26	medium_airport
+BQT	BY	Brest	52.10814	23.89676	large_airport
+GME	BY	Gomel	52.527	31.0167	medium_airport
+KGD	RU	Kaliningrad	54.89161	20.59856	large_airport
+MSQ	BY	Minsk	53.88807	28.03996	large_airport
+MVQ	BY	Mogilev	53.9549	30.0951	medium_airport
+ABA	RU	Abakan	53.74	91.385	large_airport
+BAX	RU	Barnaul	53.36129	83.5397	large_airport
+KEJ	RU	Kemerovo	55.2701	86.1072	large_airport
+EIE	RU	Yeniseysk	58.4742	92.1125	medium_airport
+VEO	RU	Severo-Yeniseysk	60.3733	93.0117	medium_airport
+VAQ	RU	Vanavara	60.35623	102.30964	medium_airport
+KJA	RU	Krasnoyarsk	56.17574	92.48579	large_airport
+KCY	RU	Krasnoyarsk	56.17758	92.54588	medium_airport
+KYZ	RU	Kyzyl	51.6694	94.4006	medium_airport
+OVB	RU	Novosibirsk	55.01976	82.61867	large_airport
+OMS	RU	Omsk	54.96312	73.31242	large_airport
+TOF	RU	Tomsk	56.3803	85.2083	large_airport
+NOZ	RU	Novokuznetsk	53.8114	86.8772	medium_airport
+HTG	RU	Khatanga	71.9781	102.491	medium_airport
+IAA	RU	Igarka	67.4372	86.6219	medium_airport
+NSK	RU	Norilsk	69.30795	87.32591	large_airport
+GDZ	RU	Gelendzhik	44.58209	38.01248	medium_airport
+KRR	RU	Krasnodar	45.03446	39.17421	large_airport
+GRV	RU	Grozny	43.38811	45.69977	large_airport
+MCX	RU	Makhachkala	42.8168	47.6523	large_airport
+MRV	RU	Mineralnyye Vody	44.2251	43.0819	large_airport
+NAL	RU	Nalchik	43.5129	43.6366	medium_airport
+OGZ	RU	Beslan	43.2051	44.6066	medium_airport
+IGT	RU	Sunzha	43.32327	45.01257	medium_airport
+STW	RU	Stavropol	45.1092	42.1128	medium_airport
+AER	RU	Sochi	43.4499	39.9566	large_airport
+ASF	RU	Astrakhan	46.28284	48.01051	large_airport
+ESL	RU	Elista	46.3739	44.3309	medium_airport
+VOG	RU	Volgograd	48.78134	44.33919	large_airport
+CEK	RU	Chelyabinsk	55.30314	61.50493	large_airport
+MQF	RU	Magnitogorsk	53.39199	58.75523	large_airport
+SBT	RU	Sabetta	71.21917	72.05222	medium_airport
+BVJ	RU	Bovanenkovo	70.31528	68.33361	medium_airport
+SLY	RU	Salekhard	66.5908	66.611	medium_airport
+HMA	RU	Khanty-Mansiysk	61.0285	69.0861	medium_airport
+NYA	RU	Nyagan	62.11	65.615	medium_airport
+EYK	RU		63.6869	66.6986	medium_airport
+OVS	RU	Sovetskiy	61.32662	63.60191	medium_airport
+URJ	RU	Uray	60.1033	64.8267	medium_airport
+IJK	RU	Izhevsk	56.83452	53.46217	medium_airport
+KVX	RU	Kirov	58.50388	49.34783	medium_airport
+NYM	RU	Nadym	65.4809	72.6989	medium_airport
+NUX	RU	Novy Urengoy	66.0694	76.5203	medium_airport
+NJC	RU	Nizhnevartovsk	60.9493	76.4836	large_airport
+PEE	RU	Perm	57.9145	56.0212	large_airport
+KGP	RU	Kogalym	62.1904	74.5338	medium_airport
+NOJ	RU	Noyabrsk	63.1833	75.27	medium_airport
+SGC	RU	Surgut	61.3405	73.40578	large_airport
+SVX	RU	Yekaterinburg	56.7431	60.8027	large_airport
+RMZ	RU	Tobolsk	58.05971	68.348	medium_airport
+TJM	RU	Tyumen	57.17898	65.3277	large_airport
+KRO	RU	Kurgan	55.4753	65.4156	medium_airport
+ASB	TM	Ashgabat	37.9868	58.361	large_airport
+KRW	TM	Turkmenbaşy	40.06283	53.00509	medium_airport
+MYP	TM	Mary	37.62353	61.89567	medium_airport
+TAZ	TM	Daşoguz	41.75985	59.83615	large_airport
+CRZ	TM	Türkmenabat	38.93066	63.56398	large_airport
+DYU	TJ	Dushanbe	38.54375	68.82298	large_airport
+TJU	TJ	Kulob	37.9881	69.805	large_airport
+LBD	TJ	Khujand	40.2154	69.6947	large_airport
+KQT	TJ	Bokhtar	37.86632	68.86447	large_airport
+NMA	UZ	Namangan	40.98462	71.5578	large_airport
+AZN	UZ	Andijan	40.7277	72.294	medium_airport
+FEG	UZ	Fergana	40.3588	71.745	medium_airport
+NCU	UZ	Nukus	42.4884	59.6233	large_airport
+UGC	UZ	Urgench	41.58274	60.64338	large_airport
+NVI	UZ	Navoi	40.1176	65.17266	medium_airport
+BHK	UZ	Bukhara	39.77532	64.48228	large_airport
+SKD	UZ	Samarkand	39.70184	66.98147	large_airport
+TMJ	UZ	Termez	37.28726	67.31187	medium_airport
+TVT	UZ	Tashkent	41.31289	69.39553	medium_airport
+TAS	UZ	Tashkent	41.2579	69.2812	large_airport
+OMN	UZ	Zomin	40.01402	68.41103	medium_airport
+KMW	RU	Kostroma	57.7969	41.0194	medium_airport
+IWA	RU	Ivanovo	56.9394	40.9408	medium_airport
+ZIA	RU	Moscow	55.5533	38.15	large_airport
+DME	RU	Moscow	55.4088	37.9063	large_airport
+IAR	RU	Tunoshna	57.5607	40.1574	large_airport
+SVO	RU	Moscow	55.97749	37.38668	large_airport
+VOZ	RU	Voronezh	51.81432	39.23095	medium_airport
+VKO	RU	Moscow	55.5915	37.2615	large_airport
+UCT	RU	Ukhta	63.5669	53.8047	medium_airport
+PEX	RU	Pechora	65.1211	57.1308	medium_airport
+USK	RU	Usinsk	66.0047	57.3672	medium_airport
+VKT	RU	Vorkuta	67.4886	63.9931	medium_airport
+SCW	RU	Syktyvkar	61.647	50.8451	medium_airport
+GOJ	RU	Nizhny Novgorod	56.22735	43.78515	large_airport
+UUA	RU	Bugulma	54.64118	52.80023	medium_airport
+KZN	RU	Kazan	55.6062	49.2787	large_airport
+NBC	RU	Nizhnekamsk	55.5647	52.0925	medium_airport
+CSY	RU	Cheboksary	56.0903	47.3473	medium_airport
+ULV	RU	Ulyanovsk	54.27016	48.22557	medium_airport
+ULY	RU	Cherdakly	54.401	48.8027	medium_airport
+REN	RU	Orenburg	51.79267	55.45723	medium_airport
+OSW	RU	Orsk	51.0725	58.5956	medium_airport
+PEZ	RU	Penza	53.1106	45.0211	medium_airport
+SKX	RU	Saransk	54.12513	45.21226	large_airport
+BWO	RU	Balakovo	51.8583	47.7456	medium_airport
+GSV	RU	Saratov	51.71278	46.17111	large_airport
+UFA	RU	Ufa	54.5575	55.8744	large_airport
+KUF	RU	Samara	53.5049	50.1643	large_airport
+REW	IN	Rewa	24.5034	81.2203	medium_airport
+GDB	IN	Gondia	21.52682	80.29035	medium_airport
+AMD	IN	Ahmedabad	23.0772	72.6347	large_airport
+IXU	IN	Aurangabad	19.86287	75.39631	medium_airport
+BOM	IN	Mumbai	19.0887	72.8679	large_airport
+BHJ	IN	Bhuj	23.2878	69.6702	medium_airport
+IXG	IN	Belgaum	15.8593	74.6183	medium_airport
+BDQ	IN	Vadodara	22.3362	73.2263	large_airport
+BHO	IN	Bhopal	23.2875	77.3374	large_airport
+BHU	IN	Bhavnagar	21.7522	72.1852	medium_airport
+HBX	IN	Hubballi	15.36108	75.0821	medium_airport
+HSR	IN	Rajkot	22.37882	71.03939	large_airport
+IDR	IN	Indore	22.7214	75.80051	large_airport
+JLR	IN	Jabalpur	23.1778	80.052	medium_airport
+JGA	IN	Jamnagar	22.4655	70.0126	medium_airport
+IXY	IN	Kandla	23.1127	70.1003	medium_airport
+HJR	IN	Khajuraho	24.8172	79.9186	medium_airport
+KLH	IN	Kolhapur	16.6647	74.2894	medium_airport
+IXK	IN	Keshod	21.3171	70.2704	medium_airport
+LTU	IN	Latur	18.4115	76.4647	medium_airport
+NDC	IN	Nanded	19.1833	77.3167	medium_airport
+NAG	IN	Nagpur	21.0922	79.0472	large_airport
+ISK	IN	Nashik	20.1191	73.9129	large_airport
+PNQ	IN	Pune	18.5821	73.9197	large_airport
+PBD	IN	Porbandar	21.64952	69.65641	medium_airport
+RPR	IN	Raipur	21.1804	81.7388	medium_airport
+SAG	IN	Kakadi	19.68921	74.37365	large_airport
+STV	IN	Surat	21.11553	72.74325	large_airport
+UDR	IN	Udaipur	24.6177	73.8961	medium_airport
+CMB	LK	Colombo	7.18076	79.8841	large_airport
+BTC	LK	Batticaloa	7.70507	81.67716	medium_airport
+RML	LK	Colombo	6.82164	79.88586	large_airport
+JAF	LK	Jaffna	9.79233	80.0701	large_airport
+KCT	LK	Galle	5.99368	80.3203	medium_airport
+TRR	LK	Trincomalee	8.53916	81.18128	medium_airport
+HRI	LK	Mattala	6.28388	81.12416	medium_airport
+BBM	KH	Battambang	13.0956	103.224	medium_airport
+SAI	KH	Siem Reap	13.36974	104.22383	large_airport
+KOS	KH	Preah Sihanouk	10.57056	103.63207	large_airport
+IXA	IN	Agartala	23.887	91.2404	medium_airport
+IXB	IN	Siliguri	26.6812	88.3286	large_airport
+SHL	IN	Shillong	25.7036	91.9787	medium_airport
+VNS	IN	Varanasi	25.45217	82.86255	large_airport
+BBI	IN	Bhubaneswar	20.25102	85.81475	large_airport
+PAB	IN	Bilaspur	21.9884	82.111	medium_airport
+CCU	IN	Kolkata	22.65401	88.44765	large_airport
+RDP	IN	Durgapur	23.6225	87.243	medium_airport
+DBR	IN	Darbhanga	26.1928	85.9169	medium_airport
+GOP	IN	Gorakhpur	26.7397	83.4497	medium_airport
+GAU	IN	Guwahati	26.10665	91.58523	large_airport
+GAY	IN	Gaya	24.7443	84.9512	medium_airport
+IMF	IN	Imphal	24.76	93.8967	large_airport
+JRH	IN	Jorhat	26.73046	94.17542	medium_airport
+IXS	IN	Silchar	24.9129	92.9787	medium_airport
+AJL	IN	Aizawl (Lengpui)	23.8406	92.6197	medium_airport
+IXI	IN	Lilabari	27.29568	94.09727	medium_airport
+DIB	IN	Dibrugarh	27.4839	95.0169	medium_airport
+DMU	IN	Dimapur	25.8839	93.7711	medium_airport
+PAT	IN	Patna	25.5913	85.088	medium_airport
+IXR	IN	Ranchi	23.3143	85.3217	medium_airport
+TEZ	IN		26.7091	92.7847	medium_airport
+UKE	IN	Bhawanipatna	20.09778	83.18333	medium_airport
+BZL	BD	Barisal	22.801	90.3012	medium_airport
+CXB	BD	Cox's Bazar	21.45752	91.96326	medium_airport
+CGP	BD	Chattogram (Chittagong)	22.2496	91.8133	large_airport
+DAC	BD	Dhaka	23.84335	90.39778	large_airport
+JSR	BD	Jashore (Jessore)	23.1838	89.1608	medium_airport
+RJH	BD	Rajshahi	24.4372	88.6165	medium_airport
+SPD	BD	Saidpur	25.7592	88.9089	medium_airport
+ZYL	BD	Sylhet	24.96399	91.86475	large_airport
+HKG	HK	Hong Kong	22.31184	113.91486	large_airport
+AGR	IN	Agra	27.15798	77.96103	medium_airport
+IXD	IN	Allahabad	25.4401	81.7339	medium_airport
+ATQ	IN	Amritsar	31.7096	74.7973	large_airport
+KUU	IN	Bhuntar	31.8767	77.1544	medium_airport
+BEK	IN	Bareilly	28.4221	79.4508	medium_airport
+IXC	IN	Chandigarh	30.6735	76.7885	large_airport
+KNU	IN	Kanpur	26.4043	80.4101	medium_airport
+DED	IN	Dehradun (Jauligrant)	30.18924	78.17665	medium_airport
+DEL	IN	New Delhi	28.55563	77.09519	large_airport
+DHM	IN	Kangra	32.1649	76.26302	medium_airport
+GWL	IN	Gwalior	26.2933	78.2278	medium_airport
+HSS	IN	Hisar	29.18606	75.74142	large_airport
+HWR	IN	Halwara	30.7485	75.6298	large_airport
+JDH	IN	Jodhpur	26.2511	73.0489	medium_airport
+JAI	IN	Jaipur	26.8242	75.8122	large_airport
+JSA	IN		26.8887	70.865	medium_airport
+IXJ	IN	Jammu	32.68885	74.83815	medium_airport
+KQH	IN	Ajmer (Kishangarh)	26.59101	74.81296	medium_airport
+IXL	IN	Leh	34.1359	77.5465	medium_airport
+LKO	IN	Lucknow	26.7606	80.8893	large_airport
+MZS	IN	Moradabad	28.81746	78.92187	medium_airport
+IXP	IN	Pathankot	32.23361	75.63444	medium_airport
+PGH	IN	Pantnagar	29.0334	79.4737	medium_airport
+SXR	IN	Srinagar	33.9871	74.7742	large_airport
+LPQ	LA	Luang Phabang	19.90427	102.16719	large_airport
+PKZ	LA	Pakse	15.13397	105.77987	large_airport
+VTE	LA	Vientiane	17.98505	102.56669	large_airport
+MFM	MO	Nossa Senhora do Carmo	22.1496	113.592	large_airport
+BWA	NP	Siddharthanagar (Bhairahawa)	27.50464	83.41038	large_airport
+JKR	NP	Janakpur	26.7088	85.9224	medium_airport
+KTM	NP	Kathmandu	27.6966	85.3591	large_airport
+LUA	NP	Lukla	27.68677	86.72948	medium_airport
+KEP	NP	Nepalgunj	28.1036	81.667	medium_airport
+PKR	NP	Pokhara	28.20062	83.9812	medium_airport
+TPJ	NP	Taplejung	27.3509	87.69525	medium_airport
+BIR	NP	Biratnagar	26.4815	87.264	medium_airport
+AGX	IN	Agatti	10.8237	72.176	medium_airport
+BLR	IN	Bengaluru	13.1979	77.7063	large_airport
+VGA	IN	Vijayawada	16.53001	80.80489	large_airport
+CJB	IN	Coimbatore	11.03	77.0434	large_airport
+COK	IN	Kochi	10.15105	76.40084	large_airport
+CCJ	IN	Calicut	11.136	75.95515	large_airport
+CDP	IN	Kadapa	14.51315	78.76918	medium_airport
+GOX	IN	Mopa	15.74426	73.86062	large_airport
+GOI	IN	Vasco da Gama	15.38006	73.83333	large_airport
+HYD	IN	Hyderabad	17.23132	78.42986	large_airport
+CNN	IN	Kannur	11.91634	75.54498	large_airport
+KJB	IN	Orvakal	15.71629	78.16923	medium_airport
+IXM	IN	Madurai	9.83451	78.0934	medium_airport
+IXE	IN	Mangaluru	12.95471	74.88681	large_airport
+MAA	IN	Chennai	12.99001	80.1693	large_airport
+MYQ	IN	Mysore	12.22975	76.65368	medium_airport
+IXZ	IN	Port Blair	11.64019	92.72902	large_airport
+PNY	IN	Puducherry (Pondicherry)	11.968	79.812	medium_airport
+RJA	IN	Madhurapudi	17.1058	81.8132	medium_airport
+TIR	IN	Tirupati	13.63199	79.53987	large_airport
+TRZ	IN	Tiruchirappalli	10.76291	78.71774	large_airport
+TRV	IN	Thiruvananthapuram	8.48189	76.92003	large_airport
+VTZ	IN	Visakhapatnam	17.97151	83.50362	large_airport
+PBH	BT	Paro	27.4032	89.4246	large_airport
+NMF	MV	Noonu Atoll	5.81741	73.4684	medium_airport
+GAN	MV	Gan	-0.69298	73.15263	large_airport
+HAQ	MV	Haa Dhaalu Atoll	6.74324	73.16707	large_airport
+KDO	MV	Kadhdhoo	1.85917	73.5219	medium_airport
+MLE	MV	Malé	4.19183	73.5291	large_airport
+KDM	MV	Huvadhu Atoll	0.48813	72.9969	medium_airport
+VAM	MV	Maamigili	3.47175	72.83263	medium_airport
+DMK	TH	Bangkok	13.9126	100.607	large_airport
+TDX	TH	Laem Ngop	12.2746	102.319	medium_airport
+BKK	TH	Bangkok	13.6811	100.747	large_airport
+UTP	TH	Rayong	12.6799	101.005	large_airport
+CNX	TH	Chiang Mai	18.7668	98.9626	large_airport
+HGN	TH	Mae Hong Son	19.3013	97.9758	medium_airport
+LPT	TH		18.2709	99.5042	medium_airport
+NNT	TH		18.8079	100.783	medium_airport
+CEI	TH	Chiang Rai	19.9523	99.8829	large_airport
+PHY	TH		16.676	101.195	medium_airport
+HHQ	TH	Hua Hin	12.6362	99.9515	medium_airport
+MAQ	TH		16.6999	98.5451	medium_airport
+THS	TH		17.238	99.8182	medium_airport
+PHS	TH	Phitsanulok	16.7829	100.279	medium_airport
+URT	TH	Surat Thani	9.1326	99.1356	medium_airport
+NAW	TH		6.51992	101.743	medium_airport
+CJM	TH	Chumphon	10.7112	99.3617	medium_airport
+NST	TH	Nakhon Si Thammarat	8.53962	99.9447	medium_airport
+KBV	TH	Krabi	8.09559	98.98896	large_airport
+USM	TH	Na Thon (Ko Samui Island)	9.54779	100.062	large_airport
+HKT	TH	Phuket	8.11326	98.3174	large_airport
+UNN	TH	Ranong	9.77762	98.5855	medium_airport
+HDY	TH	Hat Yai	6.93321	100.393	large_airport
+TST	TH	Trang	7.50874	99.6166	medium_airport
+UTH	TH	Udon Thani	17.38619	102.78858	large_airport
+SNO	TH		17.1951	104.119	medium_airport
+PXR	TH	Surin	14.8683	103.498	medium_airport
+KKC	TH	Khon Kaen	16.4666	102.784	medium_airport
+LOE	TH		17.4391	101.722	medium_airport
+BFV	TH	Buriram	15.2295	103.253	medium_airport
+UBP	TH	Ubon Ratchathani	15.2513	104.87	medium_airport
+ROI	TH	Roi Et	16.1168	103.774	medium_airport
+KOP	TH	Nakhon Phanom	17.3838	104.643	medium_airport
+BMV	VN	Buon Ma Thuot	12.6683	108.12	medium_airport
+HPH	VN	Haiphong (Hai An)	20.81743	106.72432	large_airport
+CAH	VN	Ca Mau City	9.17767	105.17778	medium_airport
+CXR	VN	Nha Trang/nha Trang aiurportCam Ranh	11.9982	109.219	large_airport
+VCS	VN	Con Dao	8.73183	106.633	medium_airport
+VCA	VN	Can Tho	10.0834	105.70937	large_airport
+DIN	VN	Dien Bien Phu	21.3975	103.008	medium_airport
+VDH	VN	Dong Hoi	17.515	106.59056	medium_airport
+DLI	VN	Da Lat	11.75056	108.367	medium_airport
+DAD	VN	Da Nang	16.0439	108.199	large_airport
+HAN	VN	Hanoi (Soc Son)	21.2212	105.807	large_airport
+HUI	VN	Huế	16.40058	107.70409	large_airport
+UIH	VN	Quy Nohn	13.955	109.042	medium_airport
+PXU	VN	Pleiku	14.0045	108.017	medium_airport
+PQC	VN	Phu Quoc Island	10.16978	103.99353	large_airport
+VKG	VN	Rach Gia	9.95803	105.13238	medium_airport
+TBB	VN	Tuy Hoa	13.0496	109.334	medium_airport
+SGN	VN	Ho Chi Minh City	10.8188	106.652	large_airport
+VDO	VN	Van Don	21.12069	107.41539	medium_airport
+VII	VN	Vinh	18.7376	105.671	medium_airport
+TVY	MM	Dawei	14.1039	98.2036	medium_airport
+HEH	MM	Heho	20.74714	96.79203	medium_airport
+KET	MM	Kengtung	21.3016	99.636	medium_airport
+KYP	MM	Kyaukpyu	19.4264	93.5348	medium_airport
+KAW	MM	Kawthoung	10.0493	98.538	medium_airport
+LIW	MM	Loikaw	19.6915	97.2148	medium_airport
+LSH	MM	Lashio	22.9779	97.7522	medium_airport
+MDL	MM	Mandalay	21.7022	95.9779	large_airport
+MGZ	MM	Mkeik	12.4398	98.6215	medium_airport
+MYT	MM	Myitkyina	25.3836	97.3519	medium_airport
+MOG	MM	Mong Hsat	20.5168	99.2568	medium_airport
+NYT	MM	Naypyitaw	19.6235	96.201	large_airport
+PBU	MM	Putao	27.3299	97.4263	medium_airport
+AKY	MM	Sittwe	20.13317	92.87069	medium_airport
+SNW	MM	Thandwe	18.4607	94.3001	medium_airport
+THL	MM	Tachileik	20.4838	99.9354	medium_airport
+RGN	MM	Yangon	16.9073	96.1332	large_airport
+UPG	ID	Makassar	-5.07554	119.5537	large_airport
+BIK	ID	Biak	-1.19002	136.108	medium_airport
+TIM	ID	Timika	-4.52978	136.88739	medium_airport
+BMU	ID	Bima	-8.53718	118.685	medium_airport
+DPS	ID	Kuta, Badung	-8.74841	115.16712	large_airport
+LOP	ID	Mataram (Pujut, Lombok Tengah)	-8.75996	116.27817	large_airport
+TTE	ID	Ternate	0.83101	127.38161	medium_airport
+TRT	ID	Toraja	-3.18436	119.9191	medium_airport
+PLW	ID	Palu	-0.91646	119.90865	medium_airport
+PKY	ID	Palangkaraya	-2.22715	113.94339	medium_airport
+YIA	ID	Yogyakarta	-7.90534	110.05726	large_airport
+CXP	ID	Cilacap	-7.64506	109.034	medium_airport
+DJJ	ID	Sentani	-2.57963	140.51986	large_airport
+OKL	ID	Oksibil	-4.9071	140.6277	medium_airport
+MKQ	ID	Merauke	-8.5239	140.41969	medium_airport
+TMH	ID	Tanah Merah	-6.09669	140.30352	medium_airport
+BPN	ID	Balikpapan	-1.26834	116.89452	large_airport
+TRK	ID	Tarakan	3.32515	117.56417	medium_airport
+AAP	ID	Samarinda	-0.37448	117.25013	medium_airport
+NAH	ID	Tabukan Utara, Sangihe Islands	3.68478	125.52716	medium_airport
+MDC	ID	Manado	1.54859	124.92625	large_airport
+TJG	ID	Tanta-Tabalong	-2.21656	115.436	medium_airport
+BDJ	ID	Banjarbaru	-3.44011	114.76121	large_airport
+LUV	ID	Langgur	-5.76028	132.75944	medium_airport
+NAM	ID	Namniwel	-3.14316	126.97647	medium_airport
+AMQ	ID	Ambon	-3.71026	128.089	large_airport
+BEJ	ID	Tanjung Redeb - Borneo Island	2.14776	117.43071	medium_airport
+MLG	ID	Malang	-7.9291	112.71423	medium_airport
+JOG	ID	Yogyakarta	-7.78818	110.432	medium_airport
+SOC	ID	Surakarta	-7.51604	110.75749	large_airport
+SUB	ID	Surabaya	-7.37983	112.787	large_airport
+SRG	ID	Semarang	-6.97073	110.37324	large_airport
+FKQ	ID	Fakfak	-2.92051	132.26701	medium_airport
+KNG	ID	Kaimana	-3.6446	133.69512	medium_airport
+MKW	ID	Manokwari	-0.89183	134.049	medium_airport
+SOQ	ID	Sorong	-0.894	131.287	medium_airport
+KOE	ID	Kupang	-10.1716	123.671	medium_airport
+WMX	ID	Wamena	-4.09732	138.95242	medium_airport
+WNI	ID	Wangi-wangi Island	-5.29212	123.63623	medium_airport
+KXB	ID	Kolaka	-4.33816	121.52405	medium_airport
+BTU	MY	Bintulu	3.12385	113.02	medium_airport
+KCH	MY	Kuching	1.48736	110.35286	large_airport
+LMN	MY	Limbang	4.8083	115.01	medium_airport
+MKM	MY	Mukah	2.88194	112.04333	medium_airport
+MUR	MY	Marudi	4.17873	114.33032	medium_airport
+MYY	MY	Miri	4.32201	113.987	medium_airport
+SBW	MY	Sibu	2.2616	111.985	medium_airport
+BBN	MY	Bario	3.73465	115.47855	medium_airport
+LDU	MY	Lahad Datu	5.03241	118.32376	medium_airport
+BKI	MY	Kota Kinabalu	5.93274	116.04932	large_airport
+LBU	MY	Labuan	5.30167	115.24833	medium_airport
+SDK	MY	Sandakan	5.9009	118.059	medium_airport
+TWU	MY	Tawau	4.31338	118.12152	medium_airport
+MZV	MY	Mulu	4.04833	114.805	medium_airport
+BWN	BN	Bandar Seri Begawan	4.9442	114.928	large_airport
+PKU	ID	Pekanbaru	0.45865	101.44432	medium_airport
+DUM	ID	Dumai	1.60903	101.43349	medium_airport
+KJT	ID	Kertajati	-6.64738	108.16556	medium_airport
+BDO	ID	Bandung	-6.90063	107.576	medium_airport
+BTH	ID	Batam	1.12103	104.119	large_airport
+TNJ	ID	Tanjung Pinang-Bintan Island	0.92397	104.53341	medium_airport
+HLP	ID	Jakarta	-6.26699	106.89032	large_airport
+CGK	ID	Jakarta	-6.12557	106.656	large_airport
+TKG	ID	Bandar Lampung	-5.2468	105.18253	medium_airport
+GNS	ID	Gunungsitoli	1.16627	97.7052	medium_airport
+KNO	ID	Beringin	3.63785	98.87057	large_airport
+FLZ	ID	Sibolga (Pinangsori)	1.55713	98.88715	medium_airport
+LSR	ID	Kutacane	3.39146	97.86373	medium_airport
+NPO	ID	Nanga Pinoh-Borneo Island	-0.34864	111.74616	medium_airport
+KTG	ID	Ketapang	-1.81716	109.96347	medium_airport
+NTX	ID	Ranai-Natuna Besar Island	3.90871	108.388	medium_airport
+PNK	ID	Pontianak	-0.15226	109.40449	large_airport
+PSU	ID	Putussibau-Borneo Island	0.83458	112.94022	medium_airport
+SQG	ID	Sintang	-0.04521	111.45805	medium_airport
+PGK	ID	Pangkal Pinang	-2.1622	106.139	medium_airport
+BKS	ID	Bengkulu	-3.8637	102.339	medium_airport
+PLM	ID	Palembang	-2.89765	104.69815	medium_airport
+PDO	ID	Talang Gudang-Sumatra Island	-3.28607	103.88	medium_airport
+PDG	ID	Padang (Katapiang)	-0.78596	100.28038	large_airport
+MEQ	ID	Kuala Pesisir	4.041	96.25331	medium_airport
+TXE	ID	Takengon	4.72113	96.85194	medium_airport
+BTJ	ID	Banda Aceh	5.52509	95.41997	large_airport
+TOD	MY	Tioman Island	2.81818	104.16	medium_airport
+AOR	MY	Alor Satar	6.18967	100.398	medium_airport
+KBR	MY	Kota Baharu	6.16685	102.293	medium_airport
+KUA	MY	Kuantan	3.77539	103.209	medium_airport
+IPH	MY	Ipoh	4.56733	101.09164	large_airport
+JHB	MY	Johor Bahru	1.64131	103.67	large_airport
+KUL	MY	Sepang	2.74558	101.71	large_airport
+LGK	MY	Langkawi	6.32973	99.7287	large_airport
+MKZ	MY	Malacca	2.26561	102.25278	medium_airport
+TGG	MY	Kuala Terengganu	5.38264	103.103	medium_airport
+PEN	MY	Penang	5.2963	100.27618	large_airport
+SZB	MY	Subang	3.13058	101.549	large_airport
+UAI	TL	Suai	-9.30186	125.2863	medium_airport
+DIL	TL	Dili	-8.54656	125.52451	large_airport
+BCH	TL	Baucau	-8.48648	126.39998	medium_airport
+OEC	TL	Oecussi-Ambeno	-9.19842	124.33787	large_airport
+XSP	SG	Seletar	1.41555	103.86673	medium_airport
+SIN	SG	Singapore	1.35019	103.994	large_airport
+ALH	AU	Albany	-34.94333	117.80889	medium_airport
+ARM	AU	Armidale	-30.5281	151.617	medium_airport
+AYQ	AU	Yulara	-25.18591	130.97703	medium_airport
+BCI	AU	Barcaldine	-23.56627	145.30209	medium_airport
+ASP	AU	Alice Springs	-23.80659	133.90343	medium_airport
+BNE	AU	Brisbane	-27.3842	153.117	large_airport
+OOL	AU	Gold Coast	-28.16596	153.50664	large_airport
+BKQ	AU	Blackall	-24.43168	145.42972	medium_airport
+CNS	AU	Cairns	-16.87892	145.74948	large_airport
+CTL	AU	Charleville	-26.4133	146.26199	medium_airport
+BVI	AU		-25.8975	139.34801	medium_airport
+BHQ	AU	Broken Hill	-32.0014	141.472	medium_airport
+HTI	AU	Hamilton Island	-20.3581	148.952	medium_airport
+BEU	AU	Bedourie	-24.3461	139.46001	medium_airport
+BRK	AU		-30.0392	145.952	medium_airport
+ISA	AU	Mount Isa	-20.66638	139.48847	medium_airport
+MKY	AU	Mackay	-21.17082	149.18259	medium_airport
+BNK	AU	Ballina	-28.83324	153.56147	medium_airport
+OKY	AU		-27.40926	151.73673	medium_airport
+BQL	AU		-22.9133	139.89999	medium_airport
+PPP	AU	Proserpine	-20.49442	148.55358	medium_airport
+ROK	AU	Rockhampton	-23.38002	150.47536	medium_airport
+BME	AU	Broome	-17.94919	122.2283	large_airport
+MCY	AU	Maroochydore	-26.59332	153.08319	large_airport
+BHS	AU	Bathurst	-33.40682	149.65116	medium_airport
+TSV	AU	Townsville	-19.2529	146.76651	medium_airport
+BDB	AU	Bundaberg	-24.90504	152.32261	medium_airport
+WEI	AU	Weipa	-12.67749	141.92262	medium_airport
+WTB	AU	Toowoomba	-27.55833	151.79334	large_airport
+CVQ	AU	Carnarvon	-24.88434	113.66639	medium_airport
+CAZ	AU		-31.5383	145.79401	medium_airport
+CPD	AU	Coober Pedy	-29.03831	134.72217	medium_airport
+CNJ	AU	Cloncurry	-20.6686	140.504	medium_airport
+CED	AU		-32.1306	133.71001	medium_airport
+CFS	AU	Coffs Harbour	-30.3206	153.116	medium_airport
+CTN	AU		-15.44365	145.18322	medium_airport
+CMA	AU		-28.03	145.62199	medium_airport
+CNB	AU		-30.98095	148.37783	medium_airport
+CUQ	AU	Coen	-13.76113	143.11331	medium_airport
+OOM	AU	Cooma	-36.30045	148.97241	medium_airport
+DPO	AU	Devonport	-41.1697	146.42999	medium_airport
+ELC	AU	Elcho Island	-12.0194	135.571	medium_airport
+EMD	AU	Emerald	-23.5675	148.179	medium_airport
+EPR	AU	Esperance	-33.6844	121.823	medium_airport
+FIZ	AU		-18.1836	125.55978	medium_airport
+GET	AU	Moonyoonooka	-28.7961	114.707	medium_airport
+GLT	AU	Gladstone	-23.86976	151.22544	medium_airport
+GTE	AU	Groote Eylandt	-13.97241	136.45855	medium_airport
+GFF	AU	Griffith	-34.2508	146.067	medium_airport
+HVB	AU	Hervey Bay	-25.32013	152.88066	medium_airport
+HID	AU	Horn	-10.58564	142.29277	medium_airport
+MHU	AU	Mount Hotham	-37.0475	147.334	medium_airport
+KNS	AU		-39.8775	143.87801	medium_airport
+KWM	AU	Kowanyama	-15.48537	141.75257	medium_airport
+KGC	AU		-35.7139	137.521	medium_airport
+LNO	AU	Leonora	-28.8781	121.315	medium_airport
+IRG	AU	Lockhart River	-12.7869	143.30499	medium_airport
+LSY	AU	Lismore	-28.83069	153.25842	medium_airport
+LHG	AU		-29.45286	147.97715	medium_airport
+LRE	AU	Longreach	-23.43202	144.27749	medium_airport
+LER	AU		-27.8433	120.703	medium_airport
+AVV	AU	Geelong/Melbourne	-38.04027	144.4672	large_airport
+ABX	AU	East Albury	-36.06676	146.95915	medium_airport
+MKR	AU		-26.6117	118.548	medium_airport
+MEB	AU	Essendon Fields	-37.7281	144.90199	medium_airport
+MIM	AU	Merimbula	-36.9086	149.901	medium_airport
+MNG	AU	Maningrida	-12.0561	134.23399	medium_airport
+HBA	AU	Hobart (Cambridge)	-42.83703	147.51302	large_airport
+MQL	AU	Mildura	-34.2292	142.086	medium_airport
+LST	AU	Launceston (Western Junction)	-41.54494	147.21078	medium_airport
+MBW	AU	Melbourne	-37.97776	145.0998	medium_airport
+MEL	AU	Melbourne	-37.67073	144.8379	large_airport
+MMG	AU		-28.1161	117.842	medium_airport
+MRZ	AU	Moree	-29.4989	149.845	medium_airport
+MOV	AU	Moranbah	-22.0578	148.077	medium_airport
+MYA	AU	Moruya	-35.8978	150.144	medium_airport
+MGB	AU	Mount Gambier	-37.74438	140.78056	medium_airport
+NRA	AU	Narrandera	-34.7022	146.51199	medium_airport
+NAA	AU	Narrabri	-30.3192	149.827	medium_airport
+NTN	AU	Normanton	-17.68409	141.06966	medium_airport
+ZNE	AU	Newman	-23.4178	119.803	medium_airport
+ADL	AU	Adelaide	-34.94751	138.53339	large_airport
+PUG	AU		-32.5069	137.717	medium_airport
+PBO	AU	Paraburdoo	-23.1711	117.745	medium_airport
+CCK	CC	West Island	-12.19222	96.8341	large_airport
+DRW	AU	Darwin	-12.41497	130.88185	large_airport
+GOV	AU	Nhulunbuy	-12.2694	136.81799	medium_airport
+KTA	AU	Karratha	-20.7122	116.773	medium_airport
+KGI	AU	Broadwood	-30.79154	121.46459	medium_airport
+PKE	AU	Parkes	-33.1314	148.239	medium_airport
+KNX	AU	Kununurra	-15.7781	128.70799	medium_airport
+PLO	AU	Port Lincoln	-34.6053	135.88	medium_airport
+LEA	AU	Exmouth	-22.2352	114.09002	medium_airport
+PQQ	AU	Port Macquarie	-31.4358	152.86301	medium_airport
+PTJ	AU		-38.3181	141.47099	medium_airport
+PHE	AU	Port Hedland	-20.38279	118.62979	large_airport
+PER	AU	Perth	-31.9403	115.967	large_airport
+XCH	CX	Flying Fish Cove	-10.45039	105.6911	medium_airport
+ULP	AU		-26.60918	144.25375	medium_airport
+RMA	AU	Roma	-26.545	148.77499	medium_airport
+CBR	AU	Canberra	-35.3069	149.19501	medium_airport
+DBO	AU	Dubbo	-32.2167	148.575	medium_airport
+MJK	AU	Denham	-25.89729	113.5758	medium_airport
+SNB	AU	Milikapiti	-11.41767	130.64848	medium_airport
+NLK	NF	Burnt Pine	-29.04176	167.93947	medium_airport
+SYD	AU	Sydney (Mascot)	-33.9461	151.177	large_airport
+TMW	AU	Tamworth	-31.0779	150.84548	medium_airport
+WGA	AU	Forest Hill	-35.16348	147.46832	medium_airport
+XTG	AU	Thargomindah	-27.98637	143.81206	medium_airport
+THG	AU	Biloela	-24.49486	150.57797	medium_airport
+TCA	AU	Tennant Creek	-19.6344	134.183	medium_airport
+WNR	AU	Windorah	-25.41064	142.66843	medium_airport
+WYA	AU	Whyalla	-33.0589	137.51401	medium_airport
+WGE	AU		-30.0328	148.12601	medium_airport
+NTL	AU	Williamtown	-32.79611	151.83503	large_airport
+WUN	AU		-26.63269	120.22191	medium_airport
+WIN	AU		-22.3636	143.086	medium_airport
+BWT	AU	Burnie	-40.99704	145.726	medium_airport
+PEK	CN	Beijing	40.07735	116.5967	large_airport
+PKX	CN	Beijing	39.50129	116.41397	large_airport
+CDE	CN	Chengde	41.1225	118.07389	medium_airport
+CIF	CN	Chifeng	42.15972	118.84097	medium_airport
+BPE	CN	Qinhuangdao (Changli)	39.66638	119.06138	medium_airport
+DSN	CN	Ordos	39.49351	109.8599	large_airport
+DAT	CN	Datong	40.06139	113.48051	large_airport
+ERL	CN	Erenhot	43.42408	112.09108	medium_airport
+YIE	CN	Arxan	47.3106	119.9117	medium_airport
+HDG	CN	Handan	36.52482	114.42413	medium_airport
+HUO	CN	Holingol	45.48722	119.40722	medium_airport
+HLD	CN	Hailar	49.20862	119.8223	large_airport
+LFQ	CN	Linfen (Yaodu)	36.13263	111.64124	medium_airport
+LLV	CN	Lüliang	37.68333	111.14278	medium_airport
+NZH	CN	Manzhouli	49.56667	117.33	medium_airport
+BAV	CN	Baotou	40.56	109.997	large_airport
+SZH	CN	Shuozhou	39.27324	112.69155	medium_airport
+SJW	CN	Shijiazhuang	38.2807	114.697	large_airport
+TSN	CN	Tianjin	39.1244	117.346	large_airport
+TGO	CN	Tongliao	43.5567	122.2	medium_airport
+UCB	CN	Ulanqab	41.13027	113.10727	medium_airport
+WUA	CN	Wuhai	39.7934	106.7993	medium_airport
+XIL	CN	Xilinhot	43.9156	115.964	medium_airport
+YCU	CN	Yuncheng (Yanhu)	35.11782	111.03402	large_airport
+TYN	CN	Taiyuan	37.7469	112.628	large_airport
+RLK	CN	Bayannur	40.92636	107.74093	medium_airport
+ZQZ	CN	Zhangjiakou	40.73866	114.9334	medium_airport
+NZL	CN	Zhalantun	47.86594	122.76866	medium_airport
+BHY	CN	Beihai	21.53866	109.29368	medium_airport
+AEB	CN	Baise (Tianyang)	23.7206	106.96	medium_airport
+CGD	CN	Changde (Dingcheng)	28.9189	111.64	medium_airport
+HJJ	CN	Huaihua	27.44309	109.70467	medium_airport
+HCZ	CN	Chenzhou	25.75342	112.8454	medium_airport
+DYG	CN	Zhangjiajie (Yongding)	29.10475	110.44279	large_airport
+FUO	CN	Foshan (Nanhai)	23.0825	113.07083	medium_airport
+CAN	CN	Guangzhou (Huadu)	23.3924	113.299	large_airport
+CSX	CN	Changsha (Changsha)	28.1892	113.22	large_airport
+HCJ	CN	Hechi (Jinchengjiang)	24.80434	107.71082	medium_airport
+HNY	CN	Hengyang	26.72208	112.61796	medium_airport
+HUZ	CN	Huizhou (Pingtan)	23.05	114.6	medium_airport
+KWL	CN	Guilin (Lingui)	25.21983	110.03955	large_airport
+LLF	CN	Yongzhou	26.33866	111.61004	medium_airport
+NNG	CN	Nanning (Jiangnan)	22.59807	108.18192	large_airport
+SWA	CN	Jieyang (Rongcheng)	23.552	116.5033	large_airport
+ZUH	CN	Zhuhai (Jinwan)	22.0064	113.376	large_airport
+WGN	CN	Shaoyang (Wugang)	26.80612	110.64104	medium_airport
+SZX	CN	Shenzhen	22.63947	113.80326	large_airport
+WUZ	CN	Tangbu	23.40316	111.09331	medium_airport
+YLX	CN	Yulin	22.43304	110.12	medium_airport
+YYA	CN	Yueyang (Yueyanglou)	29.3117	113.28157	medium_airport
+LZH	CN	Liuzhou (Liujiang)	24.2075	109.391	medium_airport
+ZHA	CN	Zhanjiang	21.48167	110.59028	large_airport
+CGO	CN	Zhengzhou	34.5265	113.84916	large_airport
+EHU	CN	Ezhou	30.34118	115.03926	large_airport
+ENH	CN	Enshi (Enshi)	30.3203	109.485	medium_airport
+WUH	CN	Wuhan (Huangpi)	30.7748	114.21372	large_airport
+SHS	CN	Jingzhou (Shashi)	30.29281	112.44854	medium_airport
+LYA	CN	Luoyang (Laocheng)	34.7411	112.388	large_airport
+HPG	CN	Shennongjia (Hongping)	31.626	110.34	medium_airport
+WDS	CN	Shiyan (Maojian)	32.59289	110.9063	medium_airport
+XFN	CN	Xiangyang (Xiangzhou)	32.15222	112.29167	medium_airport
+XAI	CN	Xinyang	32.54082	114.07914	medium_airport
+YIH	CN	Yichang (Xiaoting)	30.55413	111.48256	medium_airport
+HAK	CN	Haikou (Meilan)	19.9349	110.459	large_airport
+BAR	CN	Qionghai (Basuo)	19.14095	110.45277	medium_airport
+SYX	CN	Sanya (Tianya)	18.3029	109.412	large_airport
+RGO	KP	Hoemun-ri	41.42854	129.64756	medium_airport
+FNJ	KP	Pyongyang	39.2241	125.67	large_airport
+DSO	KP	Sŏndŏng-ni	39.7452	127.474	medium_airport
+WOS	KP	Wonsan	39.16522	127.48793	medium_airport
+DNH	CN	Dunhuang	40.16195	94.81283	large_airport
+HXD	CN	Delingha	37.12529	97.26866	medium_airport
+GMQ	CN	Golog (Maqên)	34.41807	100.30114	medium_airport
+GOQ	CN	Golmud	36.4006	94.7861	medium_airport
+GYU	CN	Guyuan (Yuanzhou)	36.07889	106.21694	medium_airport
+HTT	CN	Mengnai	38.20164	90.83784	medium_airport
+HZG	CN	Hanzhong (Chenggu)	33.13353	107.20382	medium_airport
+INC	CN	Yinchuan	38.32276	106.39321	large_airport
+JIC	CN	Jinchang	38.54222	102.34833	medium_airport
+JGN	CN	Jiayuguan	39.85905	98.33934	large_airport
+LHW	CN	Lanzhou (Yongdeng)	36.5152	103.62	large_airport
+LNL	CN	Longnan (Cheng)	33.78992	105.79001	medium_airport
+IQN	CN	Qingyang (Xifeng)	35.80264	107.5989	medium_airport
+THQ	CN	Tianshui (Maiji)	34.5601	105.86034	medium_airport
+GXH	CN	Gannan (Xiahe)	34.81901	102.62226	medium_airport
+XNN	CN	Haidong (Huzhu Tu Autonomous County)	36.52775	102.04022	large_airport
+XIY	CN	Xi'an	34.44221	108.76238	large_airport
+ENY	CN	Yan'an (Baota)	36.47941	109.46408	medium_airport
+UYN	CN	Yulin	38.35971	109.59093	medium_airport
+YUS	CN	Yushu (Batang)	32.83639	97.03639	medium_airport
+ZHY	CN	Zhongwei (Shapotou)	37.57312	105.15445	medium_airport
+YZY	CN	Zhangye (Ganzhou)	38.8019	100.675	medium_airport
+AVK	MN	Arvaikheer	46.2503	102.802	medium_airport
+LTI	MN	Altai	46.3764	96.2211	medium_airport
+BYN	MN	Bayankhongor	46.1633	100.704	medium_airport
+UGA	MN	Bulgan	48.855	103.476	medium_airport
+COQ	MN		48.13538	114.64723	medium_airport
+UBN	MN	Ulaanbaatar (Sergelen)	47.64692	106.81983	large_airport
+DLZ	MN	Dalanzadgad	43.60863	104.36773	medium_airport
+HVD	MN	Khovd	47.9541	91.6282	medium_airport
+MXV	MN	Mörön	49.66368	100.10003	medium_airport
+ULO	MN	Ulaangom	50.06659	91.93827	medium_airport
+ULG	MN	Ölgii	48.9933	89.9225	medium_airport
+BSD	CN	Baoshan (Longyang)	25.0533	99.1683	medium_airport
+CWJ	CN	Lincang (Cangyuan)	23.27633	99.37317	medium_airport
+DLU	CN	Dali (Xiaguan)	25.6494	100.319	medium_airport
+DIG	CN	Diqing (Shangri-La)	27.7936	99.6772	medium_airport
+JHG	CN	Jinghong (Gasa)	21.97465	100.76222	large_airport
+JMJ	CN	Pu'er (Lancang)	22.41773	99.78401	medium_airport
+LNJ	CN	Lincang	23.7381	100.025	medium_airport
+LJG	CN	Lijiang	26.67748	100.24494	large_airport
+LUM	CN	Dehong (Mangshi)	24.4011	98.5317	medium_airport
+KMG	CN	Kunming	25.11031	102.93674	large_airport
+XMN	CN	Xiamen	24.54389	118.12745	large_airport
+AQG	CN	Anqing	30.5822	117.05	medium_airport
+CZX	CN	Changzhou	31.92048	119.77546	medium_airport
+KHN	CN	Nanchang	28.86482	115.90271	large_airport
+DOY	CN	Dongying (Kenli)	37.50137	118.78986	medium_airport
+FUG	CN	Yingzhou, Fuyang	32.88216	115.73436	medium_airport
+FOC	CN	Fuzhou (Changle)	25.92925	119.67252	large_airport
+HGH	CN	Hangzhou	30.23609	120.42887	large_airport
+HZA	CN	Heze (Dingtao)	35.21297	115.73675	medium_airport
+JDZ	CN	Jingdezhen	29.3386	117.176	medium_airport
+JNG	CN	Jining	35.64736	116.74327	medium_airport
+TNA	CN	Jinan (Licheng)	36.8572	117.216	large_airport
+JUZ	CN	Quzhou (Kezheng)	28.96613	118.89879	medium_airport
+LYG	CN	Lianyungang	34.41406	119.17899	large_airport
+LCX	CN	Longyan (Liancheng)	25.67592	116.74591	medium_airport
+HYN	CN	Taizhou (Luqiao)	28.5622	121.429	medium_airport
+LYI	CN	Linyi (Hedong)	35.05292	118.41183	medium_airport
+NGB	CN	Ningbo	29.8267	121.462	large_airport
+NKG	CN	Nanjing	31.73503	118.86595	large_airport
+NTG	CN	Nantong (Tongzhou)	32.07357	120.98008	medium_airport
+HFE	CN	Hefei	31.98779	116.9769	large_airport
+PVG	CN	Shanghai (Pudong)	31.1434	121.805	large_airport
+TAO	CN	Qingdao (Jiaozhou)	36.36195	120.08817	large_airport
+JJN	CN	Quanzhou	24.79585	118.5886	large_airport
+RIZ	CN	Rizhao (Donggang)	35.40503	119.3244	medium_airport
+HIA	CN	Huai'an	33.79271	119.12666	large_airport
+SQJ	CN	Sanming (Sha)	26.4263	117.8336	medium_airport
+SQD	CN	Shangrao (Hengfeng)	28.3797	117.9643	medium_airport
+SHA	CN	Shanghai (Minhang)	31.1981	121.33426	large_airport
+TXN	CN	Huangshan	29.7333	118.256	large_airport
+WHA	CN	Wuhu	31.1045	118.66687	medium_airport
+WEF	CN	Weifang (Kuiwen)	36.6467	119.119	medium_airport
+WEH	CN	Weihai	37.1871	122.229	medium_airport
+WUX	CN	Wuxi	31.49695	120.43038	large_airport
+WUS	CN	Wuyishan	27.7019	118.001	medium_airport
+WNZ	CN	Wenzhou (Longwan)	27.91057	120.85346	large_airport
+XUZ	CN	Xuzhou	34.05906	117.55528	medium_airport
+YTY	CN	Yangzhou	32.5634	119.7198	medium_airport
+YIC	CN	Yichun	27.8025	114.3062	medium_airport
+YNZ	CN	Yancheng (Tinghu)	33.42832	120.20545	large_airport
+YNT	CN	Yantai	37.65972	120.97812	large_airport
+YIW	CN	Yiwu/Jinhua	29.3421	120.03116	large_airport
+HSN	CN	Zhoushan	29.93387	122.36231	large_airport
+NGQ	CN	Shiquanhe	32.09794	80.05397	medium_airport
+AVA	CN	Anshun (Xixiu)	26.26056	105.87333	medium_airport
+BPX	CN	Bangda	30.5536	97.1083	medium_airport
+BFJ	CN	Bijie	27.26707	105.4721	medium_airport
+CKG	CN	Chongqing	29.71225	106.65189	large_airport
+DZH	CN	Dazhou (Dachuan)	31.04882	107.43565	medium_airport
+DCY	CN	Garzê (Daocheng)	29.31632	100.06032	medium_airport
+GYS	CN	Guangyuan (Lizhou)	32.39025	105.69457	medium_airport
+KWE	CN	Guiyang (Nanming)	26.54181	106.80402	large_airport
+JZH	CN	Ngawa (Songpan)	32.85333	103.68222	medium_airport
+KGT	CN	Garzê (Kangding)	30.14246	101.73872	medium_airport
+KJH	CN	Kaili  (Huangping)	26.972	107.988	medium_airport
+LXA	CN	Shannan (Gonggar)	29.298	90.91195	large_airport
+LZO	CN	Luzhou (Yunlong)	29.03036	105.46841	medium_airport
+WMT	CN	Zunyi	27.96184	106.43542	medium_airport
+MIG	CN	Mianyang (Fucheng)	31.4281	104.741	medium_airport
+HZH	CN	Liping	26.32217	109.1499	medium_airport
+LZY	CN	Nyingchi (Mainling)	29.3033	94.3353	medium_airport
+LPF	CN	Liupanshui (Zhongshan)	26.60942	104.979	medium_airport
+JIQ	CN	Qianjiang	29.51333	108.83111	medium_airport
+RKZ	CN	Xigazê (Samzhubzê)	29.35088	89.29916	large_airport
+TCZ	CN	Baoshan (Tengchong)	24.93806	98.48583	medium_airport
+TFU	CN	Chengdu (Jianyang)	30.31252	104.44128	large_airport
+TEN	CN	Tongren (Daxing)	27.88333	109.30889	medium_airport
+CTU	CN	Chengdu (Shuangliu)	30.55826	103.94597	large_airport
+CQW	CN	Wulong	29.46566	107.69366	medium_airport
+XIC	CN	Liangshan (Xichang)	27.9891	102.184	medium_airport
+YBP	CN	Yibin (Cuiping)	28.85843	104.52616	medium_airport
+ACX	CN	Xingyi	25.08342	104.9608	medium_airport
+PZI	CN	Panzhihua (Renhe)	26.54	101.79852	medium_airport
+ZYI	CN	Zunyi	27.81072	107.24719	medium_airport
+AKU	CN	Aksu (Onsu)	41.2625	80.2917	medium_airport
+AAT	CN	Altay	47.74989	88.08581	medium_airport
+BPL	CN	Bole	44.89546	82.30007	medium_airport
+IQM	CN	Qiemo	38.23452	85.46546	medium_airport
+FYN	CN	Fuyun	46.80417	89.51201	medium_airport
+HMI	CN	Hami	42.8414	93.6692	medium_airport
+KRL	CN	Korla	41.61498	86.14082	medium_airport
+KJI	CN	Burqin	48.2223	86.9959	medium_airport
+NLT	CN	Xinyuan	43.4318	83.3786	medium_airport
+RQA	CN	Ruoqiang Town	38.97472	88.00833	medium_airport
+QSZ	CN	Shache	38.24542	77.05615	medium_airport
+KHG	CN	Kashgar	39.54227	76.02023	large_airport
+TLQ	CN	Turpan	43.0308	89.0987	medium_airport
+HTN	CN	Hotan	37.0385	79.8649	medium_airport
+URC	CN	Ürümqi	43.91358	87.47937	large_airport
+YIN	CN	Ili (Yining / Ghulja)	43.9558	81.3303	medium_airport
+AOG	CN	Anshan	41.1053	122.854	medium_airport
+DBC	CN	Baicheng	45.50528	123.01972	medium_airport
+NBS	CN	Baishan	42.06694	127.60222	medium_airport
+CGQ	CN	Changchun	43.9962	125.685	large_airport
+CHG	CN	Shuangta, Chaoyang	41.5381	120.435	medium_airport
+DDG	CN	Dandong (Zhenxing)	40.02545	124.28669	medium_airport
+DTU	CN	Heihe	48.44104	126.12837	medium_airport
+FYJ	CN	Fuyuan	48.19722	134.36298	medium_airport
+HRB	CN	Harbin	45.6234	126.25	large_airport
+HEK	CN	Heihe	50.17162	127.30888	medium_airport
+JGD	CN	Jiagedaqi	50.37139	124.1175	medium_airport
+JMU	CN	Jiamusi	46.84279	130.46426	medium_airport
+JSJ	CN	Jiansanjiang	47.10825	132.65792	medium_airport
+JXA	CN	Jixi	45.293	131.193	medium_airport
+JNZ	CN	Jinzhou (Linghai)	40.93603	121.27711	medium_airport
+LDS	CN	Yichun	47.75206	129.01913	medium_airport
+MDG	CN	Mudanjiang	44.52517	129.56863	medium_airport
+OHE	CN	Mohe	52.91687	122.42276	medium_airport
+NDG	CN	Qiqihar	47.22997	123.91418	large_airport
+YSQ	CN	Qian Gorlos Mongol Autonomous County	44.93114	124.55212	medium_airport
+DLC	CN	Dalian (Ganjingzi)	38.96572	121.53848	large_airport
+TNH	CN	Tonghua	42.04843	125.73396	medium_airport
+SHE	CN	Shenyang	41.6398	123.48367	large_airport
+YNJ	CN	Yanji	42.8828	129.451	medium_airport
+YKH	CN	Yingkou (Laobian)	40.54252	122.3586	medium_airport
