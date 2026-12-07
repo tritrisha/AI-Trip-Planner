@@ -11,6 +11,7 @@ from pydantic import BaseModel, Field, ValidationError
 from .places import local_places, normalize, search_cities
 from .planning import destination, draft, verify
 from .retrieval import retrieve
+from .schedule_cache import schedule_cache
 from .schemas import Day, SearchRequest, Short, TripRequest
 
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta"
@@ -254,12 +255,27 @@ def schedule_content(message, plan, profile):
     return json.dumps(data, ensure_ascii=False), trek_index
 
 
-def generate_schedule(api_format, message, plan, profile):
+def generate_schedule(api_format, message, plan, profile, *, account_id=None):
     connection = openai_connection() if api_format == "openai" else gemini_connection()
     if connection is None:
         return None
     content, trek_index = schedule_content(message, plan, profile)
     endpoint, headers, *model = connection
+    cache_key = vector = None
+    if account_id:
+        context = json.loads(content)
+        del context["description"]
+        context.update(provider=endpoint, model=model, instructions=SCHEDULE_INSTRUCTIONS,
+                       plan={key: value for key, value in plan.items() if key != "query"})
+        schedule, cache_key, vector = schedule_cache.probe(account_id, context, message)
+        if schedule is not None:
+            try:
+                verified = verify({**plan, "schedule": schedule, "schedule_origin": "ai"})
+                logger.info("AI schedule cache hit")
+                return verified
+            except HTTPException:
+                logger.info("Cached AI schedule failed validation")
+
     if api_format == "openai":
         payload = {
             "model": model[0], "response_format": {"type": "json_object"},
@@ -322,7 +338,10 @@ def generate_schedule(api_format, message, plan, profile):
                         schedule[index] = plan["schedule"][index]
                 if trek_stages and schedule == plan["schedule"]:
                     raise ValueError("AI did not adapt the trek stages")
-                return verify({**plan, "schedule": schedule, "schedule_origin": "ai"})
+                verified = verify({**plan, "schedule": schedule, "schedule_origin": "ai"})
+                if cache_key is not None:
+                    schedule_cache.store(cache_key, vector, verified["schedule"])
+                return verified
             except (HTTPException, ValidationError, TypeError, ValueError, KeyError, IndexError) as error:
                 if isinstance(error, ValidationError):
                     reason = ", ".join(sorted({item["type"] for item in error.errors(include_input=False)}))
@@ -410,7 +429,7 @@ def described_trip(message, request):
     except ValidationError as error:
         raise HTTPException(422, "Use a trip length of 1–14 days, valid dates, and a positive INR budget.") from error
 
-def respond(message, request, current, profile, history):
+def respond(message, request, current, profile, history, *, account_id=None):
     if current and not current.get("destination_id"):
         return {"mode": "local", "message": "Edit the activities directly for this destination.", "itinerary": None}
     plan_request = request if current else described_trip(message, request)
@@ -422,7 +441,7 @@ def respond(message, request, current, profile, history):
     if not current:
         trip_profile = {**profile, "pace": "relaxed"} if re.search(r"\b(?:relaxed|slow) (?:pace|trek|hike|trip)\b", message, re.IGNORECASE) else profile
         plan = draft(plan_request, trip_profile, history)
-        generated = generate_schedule(api_format, message, plan, trip_profile)
+        generated = generate_schedule(api_format, message, plan, trip_profile, account_id=account_id)
         if generated is not None:
             return {"mode": api_format, "message": "AI-generated itinerary, ready to edit.", "itinerary": generated}
         return {"mode": "local", "message": "AI scheduling was unavailable. Showing an editable local itinerary.",

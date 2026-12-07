@@ -118,6 +118,5 @@ export default function WorldMap({ selection, onSelect, onDetails, favoriteIds, 
         </div>}
       </div>
     </div>
-    <p className="map-data-credit">Place lookup by <a href="https://www.geonames.org/" target="_blank" rel="noreferrer">GeoNames</a></p>
   </section>;
 }

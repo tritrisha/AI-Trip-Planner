@@ -156,12 +156,21 @@ def test_ai_schedule_uses_description_and_verified_trek(monkeypatch):
                 "choices": [{"message": {"content": codec.dumps({"days": days})}}],
             })
 
+    from backend.app.schedule_cache import ScheduleCache
+
     monkeypatch.setattr(agent.httpx, "Client", Provider)
-    response = agent.respond(description, request, None, {}, {})
+    monkeypatch.setattr(agent, "schedule_cache", ScheduleCache())
+    response = agent.respond(description, request, None, {}, {}, account_id="member")
     assert response["mode"] == "openai"
     assert response["itinerary"]["schedule_origin"] == "ai"
     assert response["itinerary"]["schedule"][1]["evening"] == "Leave the final evening free to recover."
     assert response["itinerary"]["trek"]["name"] == "Triund Trek"
+
+    def unexpected_provider(*args, **kwargs):
+        raise AssertionError("A cache hit should bypass the LLM provider")
+
+    monkeypatch.setattr(agent.httpx, "Client", unexpected_provider)
+    assert agent.respond(description, request, None, {}, {}, account_id="member") == response
 
 
 def test_invalid_ai_schedule_falls_back_to_local(monkeypatch):
@@ -170,7 +179,7 @@ def test_invalid_ai_schedule_falls_back_to_local(monkeypatch):
 
     cities = {item["id"]: item for item in load_catalog()}
     monkeypatch.setattr(planning, "destination", cities.__getitem__)
-    monkeypatch.setattr(agent, "generate_schedule", lambda *args: None)
+    monkeypatch.setattr(agent, "generate_schedule", lambda *args, **kwargs: None)
     response = agent.respond("Spend the afternoons sightseeing.", TripRequest(destination_id="jaipur"), None, {}, {})
     assert response["mode"] == "local"
     assert response["itinerary"]["schedule_origin"] == "local"

@@ -55,9 +55,6 @@ h2{font:500 clamp(34px,4.5vw,49px)/1.08 Georgia,serif;letter-spacing:-.052em}
 .card-bottom strong{color:var(--ink);font-size:17px}
 .text-button{display:inline-flex;align-items:center;gap:6px;background:transparent;border:0;padding:0;font-size:13px;color:var(--accent);font-weight:750;text-align:left}
 .footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:20px 0 26px;color:var(--muted);font-size:13px}
-.service{display:flex;align-items:center;gap:6px}
-.service i{width:8px;height:8px;border-radius:50%;background:#ae7c44}
-.service i.online{background:#268466}
 dialog{width:min(590px,calc(100% - 28px));max-height:calc(100% - 32px);padding:0;border:1px solid var(--line);border-radius:19px;background:var(--paper);color:var(--ink);overscroll-behavior:contain}
 dialog::backdrop{background:#20302365}
 .dialog-body{position:relative;padding:31px}
@@ -174,8 +171,6 @@ legend{font-weight:700}
 .world-map-details h3,.world-map-empty h3{font:500 32px/1.05 Georgia,serif;letter-spacing:-.045em;margin-top:8px}
 .world-map-empty{max-width:220px;padding-top:11px}
 .world-map-empty .brand-icon{margin-bottom:11px}
-.map-data-credit{font-size:12px;color:var(--muted);text-align:right;margin:5px 0}
-.map-data-credit a{text-decoration:underline}
 .map-trip-footer{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin:15px 0 24px}
 .map-trip-footer .planner-note{display:flex;align-items:center;gap:5px;margin:0}
 .map-trip-footer .primary{min-width:148px}

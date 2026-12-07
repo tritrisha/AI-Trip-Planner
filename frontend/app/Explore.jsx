@@ -84,7 +84,6 @@ export default function Home() {
   const [savedTrips, setSavedTrips] = useState([]);
   const [visitedIds, setVisitedIds] = useState([]);
   const [profile, setProfile] = useState(defaultProfile);
-  const [health, setHealth] = useState('checking');
   const [form, setForm] = useState({ originCity: null, destinationCity: null, budget: 12000, days: 3, startDate: '', endDate: '' });
   const [trip, setTrip] = useState(null);
   const [message, setMessage] = useState('');
@@ -101,7 +100,6 @@ export default function Home() {
     setOlderSearches(null);
     setVisitedIds(readSaved('tripwise:visited', []));
     setProfile(readSaved('tripwise:profile', defaultProfile));
-    api('/health').then(result => setHealth(result.status)).catch(() => setHealth('unavailable'));
     const incoming = new URLSearchParams(window.location.hash.slice(1)).get('join');
     if (incoming) {
       setPendingInvite(incoming);
@@ -474,7 +472,6 @@ export default function Home() {
 
       <footer className="shell footer">
         <span>TripWise AI</span>
-        <span className="service"><i className={health === 'ok' ? 'online' : ''} />{health === 'ok' ? 'Backend connected' : health === 'checking' ? 'Checking backend' : 'Backend unavailable'}</span>
       </footer>
 
       <dialog ref={dialog} onClose={() => setPanel(null)} aria-labelledby="dialog-title" onClick={event => { if (event.target === dialog.current) setPanel(null); }}>

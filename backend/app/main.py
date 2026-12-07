@@ -241,7 +241,8 @@ def chat(data: ChatRequest, request: Request, user=Depends(authenticate)):
         require_user(user)
         with engine.connect() as connection:
             current = stored_trip(connection, data.itinerary_id, user)
-    return respond(data.message, data.request, current, read_profile(user), user_history(user))
+    return respond(data.message, data.request, current, read_profile(user), user_history(user),
+                   account_id=user["id"] if user else None)
 
 
 @app.get("/destinations/{destination_id}/weather")
